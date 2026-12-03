@@ -5,50 +5,50 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [tgstation](https://github.com/tgstation/tgstation) | 1946 | 5361 | DM | 2395 | The /tg/station branch of SS13. | 2026-12-02T01:06:19Z |
-| 2 | [Paradise](https://github.com/ParadiseSS13/Paradise) | 451 | 1327 | DM | 897 | Paradise Station's GitHub main repository. | 2026-12-01T22:48:15Z |
+| 1 | [tgstation](https://github.com/tgstation/tgstation) | 1946 | 5363 | DM | 2395 | The /tg/station branch of SS13. | 2026-12-03T01:08:45Z |
+| 2 | [Paradise](https://github.com/ParadiseSS13/Paradise) | 451 | 1327 | DM | 893 | Paradise Station's GitHub main repository. | 2026-12-03T03:37:37Z |
 | 3 | [Baystation12](https://github.com/Baystation12/Baystation12) | 423 | 1686 | DM | 105 | Baystation's flavor of Space Station 13 | 2026-12-02T00:05:07Z |
-| 4 | [goonstation](https://github.com/goonstation/goonstation) | 412 | 1838 | DM | 3405 | Repository for the Goonstation branch of SS13 | 2026-12-02T02:37:41Z |
-| 5 | [vgstation13](https://github.com/vgstation-coders/vgstation13) | 275 | 553 | DM | 3213 | Butts | 2026-12-01T18:55:18Z |
-| 6 | [BeeStation-Hornet](https://github.com/BeeStation/BeeStation-Hornet) | 217 | 733 | DM | 334 | 99.95% station. 0.05% bees | 2026-12-02T01:04:39Z |
-| 7 | [Paradise](https://github.com/ss220-space/Paradise) | 214 | 498 | DM | 0 | Основной репозиторий SS1984 | 2026-12-01T23:46:03Z |
+| 4 | [goonstation](https://github.com/goonstation/goonstation) | 412 | 1837 | DM | 3407 | Repository for the Goonstation branch of SS13 | 2026-12-03T04:02:51Z |
+| 5 | [vgstation13](https://github.com/vgstation-coders/vgstation13) | 275 | 553 | DM | 3211 | Butts | 2026-12-02T10:12:21Z |
+| 6 | [BeeStation-Hornet](https://github.com/BeeStation/BeeStation-Hornet) | 217 | 733 | DM | 335 | 99.95% station. 0.05% bees | 2026-12-03T03:05:47Z |
+| 7 | [Paradise](https://github.com/ss220-space/Paradise) | 214 | 498 | DM | 0 | Основной репозиторий SS1984 | 2026-12-03T03:38:13Z |
 | 8 | [blog](https://github.com/erbing/blog) | 205 | 40 | DM | 0 | 前端基础积累 / 新技术 / Vue / React / H5 / 奇怪的BUG / 面试 / 招聘 | 2020-04-01T16:58:50Z |
-| 9 | [TerraGov-Marine-Corps](https://github.com/tgstation/TerraGov-Marine-Corps) | 190 | 928 | DM | 174 | TGMC: TerraGov Marine Corps, a SS13 mod | 2026-12-02T00:00:24Z |
-| 10 | [cmss13](https://github.com/cmss13-devs/cmss13) | 172 | 949 | DM | 701 | Contains the code for CM-SS13 | 2026-12-01T21:00:32Z |
-| 11 | [Aurora.3](https://github.com/Aurorastation/Aurora.3) | 162 | 564 | DM | 89 | The code for Aurorastation's new base, forked from Baystation12. | 2026-12-01T15:37:23Z |
+| 9 | [TerraGov-Marine-Corps](https://github.com/tgstation/TerraGov-Marine-Corps) | 190 | 928 | DM | 174 | TGMC: TerraGov Marine Corps, a SS13 mod | 2026-12-03T00:00:26Z |
+| 10 | [cmss13](https://github.com/cmss13-devs/cmss13) | 172 | 949 | DM | 700 | Contains the code for CM-SS13 | 2026-12-02T22:52:43Z |
+| 11 | [Aurora.3](https://github.com/Aurorastation/Aurora.3) | 162 | 564 | DM | 89 | The code for Aurorastation's new base, forked from Baystation12. | 2026-12-02T21:12:34Z |
 | 12 | [TauCetiClassic](https://github.com/TauCetiStation/TauCetiClassic) | 161 | 440 | DM | 1441 | Франкенштейн жив | 2026-12-01T03:22:26Z |
 | 13 | [CEV-Eris](https://github.com/discordia-space/CEV-Eris) | 157 | 527 | DM | 371 | Death is our destination | 2026-05-22T12:23:10Z |
 | 14 | [Yogstation](https://github.com/yogstation13/Yogstation) | 146 | 456 | DM | 698 | Discord: https://discord.gg/yogs13 Forums: https://forums.yogstation.net | 2025-05-22T03:20:58Z |
-| 15 | [Shiptest](https://github.com/shiptest-ss13/Shiptest) | 129 | 673 | DM | 264 | The Shiptest Codebase | 2026-12-01T15:08:12Z |
+| 15 | [Shiptest](https://github.com/shiptest-ss13/Shiptest) | 129 | 674 | DM | 264 | The Shiptest Codebase | 2026-12-02T20:51:44Z |
 | 16 | [NSV13](https://github.com/BeeStation/NSV13) | 124 | 277 | DM | 86 | NSV13, a Ship-to-ship Combat SS13 Server | 2026-11-14T16:46:45Z |
-| 17 | [Skyrat-tg](https://github.com/Skyrat-SS13/Skyrat-tg) | 116 | 640 | DM | 272 | A Skyrat downstream of /tg/station SS13. | 2026-10-30T04:17:52Z |
-| 18 | [VOREStation](https://github.com/VOREStation/VOREStation) | 108 | 464 | DM | 189 | The codebase used by the VORE SS13 server, based on Polaris SS13. | 2026-12-01T15:29:02Z |
+| 17 | [Skyrat-tg](https://github.com/Skyrat-SS13/Skyrat-tg) | 116 | 640 | DM | 272 | A Skyrat downstream of /tg/station SS13. | 2026-12-03T02:18:53Z |
+| 18 | [VOREStation](https://github.com/VOREStation/VOREStation) | 108 | 463 | DM | 189 | The codebase used by the VORE SS13 server, based on Polaris SS13. | 2026-12-03T01:18:27Z |
 | 19 | [OnyxBay](https://github.com/ChaoticOnyx/OnyxBay) | 102 | 222 | DM | 1645 | Main repository with actual Space Station 13 sources. Branch of Baystation 12. | 2026-06-19T09:03:09Z |
-| 20 | [Monkestation2.0](https://github.com/Monkestation/Monkestation2.0) | 98 | 549 | DM | 1666 | A monkestation rebase to TG code | 2026-12-01T22:32:55Z |
-| 21 | [Bubberstation](https://github.com/Bubberstation/Bubberstation) | 87 | 548 | DM | 434 | Bubberstation SS13 | 2026-12-02T03:30:51Z |
+| 20 | [Monkestation2.0](https://github.com/Monkestation/Monkestation2.0) | 98 | 549 | DM | 1595 | A monkestation rebase to TG code | 2026-12-03T01:19:18Z |
+| 21 | [Bubberstation](https://github.com/Bubberstation/Bubberstation) | 87 | 548 | DM | 434 | Bubberstation SS13 | 2026-12-03T02:32:35Z |
 | 22 | [EventStoryLine](https://github.com/tommasoc80/EventStoryLine) | 83 | 23 | DM | 3 | Event StoryLine Corpus - annotated data, baselines and evaluation scripts, evaluation data. | 2023-09-23T17:01:26Z |
 | 23 | [goonstation-2016](https://github.com/goonstation/goonstation-2016) | 79 | 241 | DM | 1 | Public release of Goonstation from March 2016 (Archived) | 2020-02-19T14:54:01Z |
 | 24 | [citadel-main](https://github.com/citadel-station/citadel-main) | 79 | 379 | DM | 281 | Repo for the original Citadel Station build that originated from /tg/ code. | 2026-07-25T18:54:45Z |
 | 25 | [Polaris](https://github.com/PolarisSS13/Polaris) | 71 | 302 | DM | 286 |  Polaris - A version of Spacestation13, forked from Baystation12. | 2026-07-03T09:02:42Z |
-| 26 | [Azure-Peak](https://github.com/Azure-Peak/Azure-Peak) | 67 | 764 | DM | 118 | Medieval Fantasy Game based on SS13. | 2026-12-01T17:51:50Z |
-| 27 | [S.P.L.U.R.T-tg](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg) | 66 | 423 | DM | 97 | SPLURT but with tgcode, basically | 2026-11-30T18:09:38Z |
+| 26 | [Azure-Peak](https://github.com/Azure-Peak/Azure-Peak) | 67 | 763 | DM | 118 | Medieval Fantasy Game based on SS13. | 2026-12-02T20:19:04Z |
+| 27 | [S.P.L.U.R.T-tg](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg) | 66 | 423 | DM | 99 | SPLURT but with tgcode, basically | 2026-12-02T20:34:59Z |
 | 28 | [FTL13](https://github.com/FTL13/FTL13) | 64 | 160 | DM | 1 | FTL in SS13! | 2019-05-10T21:04:26Z |
 | 29 | [Nebula](https://github.com/NebulaSS13/Nebula) | 60 | 257 | DM | 42 | A general purpose SS13/Baystation12 fork. | 2026-12-01T13:08:25Z |
-| 30 | [NovaSector](https://github.com/NovaSector/NovaSector) | 59 | 569 | DM | 553 | A Nova Sector downstream of /tg/station SS13. | 2026-12-01T03:12:47Z |
-| 31 | [sojourn-station](https://github.com/sojourn-13/sojourn-station) | 53 | 288 | DM | 25 | None | 2026-12-01T07:55:31Z |
+| 30 | [NovaSector](https://github.com/NovaSector/NovaSector) | 59 | 570 | DM | 553 | A Nova Sector downstream of /tg/station SS13. | 2026-12-02T22:41:49Z |
+| 31 | [sojourn-station](https://github.com/sojourn-13/sojourn-station) | 53 | 288 | DM | 25 | None | 2026-12-03T02:09:53Z |
 | 32 | [fulpstation](https://github.com/fulpstation/fulpstation) | 49 | 161 | DM | 3 | Fulp downstream of TG | 2026-11-23T12:54:27Z |
 | 33 | [learningai](https://github.com/JackBlogs/learningai) | 48 | 6 | DM | 0 | 完备的AI学习路线 | 2026-11-11T16:48:26Z |
-| 34 | [Civ13](https://github.com/Civ13/Civ13) | 48 | 178 | DM | 3 | Historical SS13 | 2026-12-02T03:56:37Z |
+| 34 | [Civ13](https://github.com/Civ13/Civ13) | 48 | 178 | DM | 2 | Historical SS13 | 2026-12-03T03:56:04Z |
 | 35 | [Ratwood-Keep](https://github.com/Rotwood-Vale/Ratwood-Keep) | 45 | 358 | DM | 6 | Ratwood \| Anthro-Allowed Renaissance-Punk Roleplay | 2025-08-15T23:42:57Z |
-| 36 | [Foundation-19](https://github.com/Foundation-19/Foundation-19) | 45 | 189 | DM | 76 | SCP themed version of SS13. Contains technical debt and legacy code. | 2026-12-01T20:31:26Z |
+| 36 | [Foundation-19](https://github.com/Foundation-19/Foundation-19) | 45 | 189 | DM | 76 | SCP themed version of SS13. Contains technical debt and legacy code. | 2026-12-02T23:02:39Z |
 | 37 | [burgerstation](https://github.com/BurgerLUA/burgerstation) | 45 | 125 | DM | 50 | My main project. This is the repository for the upcoming BYOND game Burgerstation. Currently in development. | 2026-08-17T01:03:37Z |
-| 38 | [CHOMPStation2](https://github.com/CHOMPStation2/CHOMPStation2) | 43 | 218 | DM | 20 | An update of Space Station 13 CHOMPStation using code derived from YawnWider, which is derived from VOREStation, which is derived from Polaris | 2026-12-01T14:11:43Z |
-| 39 | [dom5inspector](https://github.com/larzm42/dom5inspector) | 43 | 32 | DM | 6 | Dominions 5 data and mod browser. | 2024-01-15T18:26:58Z |
-| 40 | [Ratwood-2.0](https://github.com/Rotwood-Vale/Ratwood-2.0) | 42 | 371 | DM | 116 | None | 2026-12-01T20:27:01Z |
+| 38 | [CHOMPStation2](https://github.com/CHOMPStation2/CHOMPStation2) | 43 | 218 | DM | 20 | An update of Space Station 13 CHOMPStation using code derived from YawnWider, which is derived from VOREStation, which is derived from Polaris | 2026-12-03T01:18:34Z |
+| 39 | [Ratwood-2.0](https://github.com/Rotwood-Vale/Ratwood-2.0) | 43 | 371 | DM | 115 | None | 2026-12-03T01:32:17Z |
+| 40 | [dom5inspector](https://github.com/larzm42/dom5inspector) | 43 | 32 | DM | 6 | Dominions 5 data and mod browser. | 2024-01-15T18:26:58Z |
 | 41 | [cmss13-pve](https://github.com/cmss13-devs/cmss13-pve) | 40 | 264 | DM | 27 | None | 2026-11-26T05:43:08Z |
 | 42 | [lobotomy-corp13](https://github.com/vlggms/lobotomy-corp13) | 40 | 188 | DM | 28 | None | 2026-11-20T22:03:39Z |
 | 43 | [EuropaStation](https://github.com/Yonaguni/EuropaStation) | 39 | 64 | DM | 11 | A planet-based SS13 codebase. | 2019-03-26T03:00:10Z |
-| 44 | [citadel-rp](https://github.com/citadel-station/citadel-rp) | 39 | 287 | DM | 6 | Code for the Citadel Station RP server that originated from Virgo/Polaris. | 2026-12-01T18:26:07Z |
+| 44 | [citadel-rp](https://github.com/citadel-station/citadel-rp) | 39 | 287 | DM | 6 | Code for the Citadel Station RP server that originated from Virgo/Polaris. | 2026-12-02T22:09:32Z |
 | 45 | [HippieStationdeprecated2020](https://github.com/HippieStation/HippieStationdeprecated2020) | 39 | 43 | DM | 175 | The Hippie Station branch of SS13 | 2022-03-11T23:30:08Z |
 | 46 | [yogstation-2017-](https://github.com/yogstation13/yogstation-2017-) | 37 | 111 | DM | 0 | Yogstation13's master code source. [OLD - GO TO https://github.com/yogstation13/Yogstation-TG FOR THE NEW VERSION] | 2019-05-20T11:11:03Z |
 | 47 | [Baystation12](https://github.com/infinitystation/Baystation12) | 36 | 172 | DM | 49 | None | 2023-03-29T13:14:26Z |
@@ -56,14 +56,14 @@
 | 49 | [BLACKSTONE](https://github.com/Blackstone-SS13/BLACKSTONE) | 33 | 172 | DM | 79 | None | 2024-06-24T08:17:41Z |
 | 50 | [Pre-Open-SS13-Host-Files-and-Source](https://github.com/Glloyd/Pre-Open-SS13-Host-Files-and-Source) | 33 | 15 | DM | 0 | SS13 host files and source from before Open SS13. More info in the ReadMe | 2017-03-30T02:55:57Z |
 | 51 | [daedalusdock](https://github.com/DaedalusDock/daedalusdock) | 30 | 84 | DM | 52 | Daedalus Dock's gameserver code | 2026-11-23T19:42:54Z |
-| 52 | [OpenKeep](https://github.com/Darkrp-community/OpenKeep) | 30 | 555 | DM | 33 | Open source repository for StoneKeep | 2026-11-28T20:28:30Z |
+| 52 | [OpenKeep](https://github.com/Darkrp-community/OpenKeep) | 30 | 556 | DM | 33 | Open source repository for StoneKeep | 2026-11-28T20:28:30Z |
 | 53 | [mojave-sun-13](https://github.com/Mojave-Sun/mojave-sun-13) | 29 | 110 | DM | 23 | Join our Discord at: https://discord.gg/ms13 for tests, questions, or to help with development | 2025-10-18T01:48:38Z |
-| 54 | [Agents](https://github.com/SoarGroup/Agents) | 29 | 12 | DM | 0 | A large collection of example and demo Soar agents for a variety of domains and problems. | 2026-09-14T18:15:38Z |
-| 55 | [Persistent-Bay](https://github.com/Persistent-SS13/Persistent-Bay) | 29 | 94 | DM | 1 | A fork of baycode that saves and loads characters and the station. | 2023-10-03T15:22:00Z |
-| 56 | [onesaitplatform-revolution](https://github.com/onesaitplatform/onesaitplatform-revolution) | 29 | 128 | DM | 0 | Onesait Platform revolution is an initiative of MINSAIT to activate the group of developers of its staff through a competition consisting of 2 phases: an initial that is developed individually and one in teams. | 2019-09-15T21:27:54Z |
-| 57 | [IS12-Warfare](https://github.com/Project-IS12/IS12-Warfare) | 29 | 103 | DM | 3 | The official IS12 Warfare repo. | 2026-11-25T17:47:35Z |
-| 58 | [Lili-station](https://github.com/Derven/Lili-station) | 29 | 10 | DM | 3 | Isometric space station 13 | 2020-09-08T14:47:15Z |
-| 59 | [FluffySTG](https://github.com/Fluffy-Frontier/FluffySTG) | 28 | 89 | DM | 0 | None | 2026-12-01T11:25:05Z |
+| 54 | [FluffySTG](https://github.com/Fluffy-Frontier/FluffySTG) | 29 | 89 | DM | 0 | None | 2026-12-01T11:25:05Z |
+| 55 | [Agents](https://github.com/SoarGroup/Agents) | 29 | 12 | DM | 0 | A large collection of example and demo Soar agents for a variety of domains and problems. | 2026-09-14T18:15:38Z |
+| 56 | [Persistent-Bay](https://github.com/Persistent-SS13/Persistent-Bay) | 29 | 94 | DM | 1 | A fork of baycode that saves and loads characters and the station. | 2023-10-03T15:22:00Z |
+| 57 | [onesaitplatform-revolution](https://github.com/onesaitplatform/onesaitplatform-revolution) | 29 | 128 | DM | 0 | Onesait Platform revolution is an initiative of MINSAIT to activate the group of developers of its staff through a competition consisting of 2 phases: an initial that is developed individually and one in teams. | 2019-09-15T21:27:54Z |
+| 58 | [IS12-Warfare](https://github.com/Project-IS12/IS12-Warfare) | 29 | 103 | DM | 3 | The official IS12 Warfare repo. | 2026-11-25T17:47:35Z |
+| 59 | [Lili-station](https://github.com/Derven/Lili-station) | 29 | 10 | DM | 3 | Isometric space station 13 | 2020-09-08T14:47:15Z |
 | 60 | [nvmrc](https://github.com/dgjklh/nvmrc) | 28 | 1 | DM | 0 | None | 2025-02-14T21:04:44Z |
 | 61 | [HippieStation13-1](https://github.com/HippieStationArchive/HippieStation13-1) | 28 | 91 | DM | 140 | https://github.com/HippieStation/HippieStation13 | 2017-05-25T05:51:32Z |
 | 62 | [goonstation-2020](https://github.com/goonstation/goonstation-2020) | 27 | 62 | DM | 0 | Public release of Goonstation from January 2020 (Archived) | 2020-04-01T15:05:48Z |
@@ -95,11 +95,11 @@
 | 88 | [Nebula](https://github.com/PersistentSS13/Nebula) | 17 | 54 | DM | 34 | A Persistent fork of Nebula | 2025-03-16T01:07:44Z |
 | 89 | [UristMcStation](https://github.com/UristMcStation/UristMcStation) | 17 | 65 | DM | 64 | Urist McStation's BS12 branch. Come play at byond://192.223.30.108:58137 | 2025-09-25T06:08:31Z |
 | 90 | [PeARS](https://github.com/minimalparts/PeARS) | 17 | 21 | DM | 8 | Archive repository for the PeARS project. Please head over to https://github.com/PeARSearch/PeARS-orchard for the latest version. | 2017-06-10T10:57:14Z |
-| 91 | [Pentest](https://github.com/PentestSS13/Pentest) | 17 | 65 | DM | 93 | The main ss13 codebase for Pentest, a Shiptest fork! | 2026-11-30T06:20:43Z |
+| 91 | [Pentest](https://github.com/PentestSS13/Pentest) | 17 | 65 | DM | 93 | The main ss13 codebase for Pentest, a Shiptest fork! | 2026-12-02T20:13:41Z |
 | 92 | [pylintrc](https://github.com/damdonik/pylintrc) | 16 | 1 | DM | 0 | None | 2025-02-14T20:57:26Z |
 | 93 | [SS13-SCP13](https://github.com/SS13-SCP13/SS13-SCP13) | 16 | 64 | DM | 12 | SCP13 is a full conversion of Baystation12 towards the malleable universe of the SCP Foundation. | 2018-12-26T17:22:59Z |
 | 94 | [Jenkinsfile](https://github.com/damdonik/Jenkinsfile) | 16 | 3 | DM | 0 | None | 2025-03-13T19:37:38Z |
-| 95 | [map_depot](https://github.com/tgstation/map_depot) | 16 | 48 | DM | 0 | Store unused /tg/station maps here, so we can learn from our mistakes and hope for the future. | 2026-12-01T01:43:08Z |
+| 95 | [map_depot](https://github.com/tgstation/map_depot) | 16 | 48 | DM | 0 | Store unused /tg/station maps here, so we can learn from our mistakes and hope for the future. | 2026-12-02T10:40:27Z |
 | 96 | [ProcessScheduler](https://github.com/goonstation/ProcessScheduler) | 15 | 10 | DM | 3 | A BYOND SS13 Process Scheduler | 2020-03-22T03:44:19Z |
 | 97 | [40K-Eipharius](https://github.com/WoodenTucker/40K-Eipharius) | 15 | 98 | DM | 4 | None | 2026-07-18T17:39:47Z |
 | 98 | [coyote-bayou](https://github.com/ARF-SS13/coyote-bayou) | 15 | 151 | DM | 0 | None | 2026-06-23T16:29:04Z |
