@@ -5,19 +5,19 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7227 | 295 | R | 3 | Friends don't let friends make certain types of data visualization - What are they and why are they bad.  | 2025-09-03T15:32:50Z |
+| 1 | [FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7228 | 295 | R | 3 | Friends don't let friends make certain types of data visualization - What are they and why are they bad.  | 2025-09-03T15:32:50Z |
 | 2 | [ggplot2](https://github.com/tidyverse/ggplot2) | 7032 | 2131 | R | 81 | An implementation of the Grammar of Graphics in R | 2026-12-04T13:20:46Z |
 | 3 | [awesome-R](https://github.com/qinwf/awesome-R) | 6548 | 1509 | R | 6 | A curated list of awesome R packages, frameworks and software. | 2025-09-18T16:46:19Z |
 | 4 | [shiny](https://github.com/rstudio/shiny) | 5709 | 1892 | R | 799 | Easy interactive web applications with R | 2026-12-02T19:06:02Z |
-| 5 | [r4ds](https://github.com/hadley/r4ds) | 5217 | 4450 | R | 24 | R for data science: a book | 2026-10-23T22:26:12Z |
+| 5 | [r4ds](https://github.com/hadley/r4ds) | 5218 | 4451 | R | 24 | R for data science: a book | 2026-10-23T22:26:12Z |
 | 6 | [dplyr](https://github.com/tidyverse/dplyr) | 5089 | 2111 | R | 88 | dplyr: A grammar of data manipulation | 2026-11-02T15:18:37Z |
-| 7 | [swirl_courses](https://github.com/swirldev/swirl_courses) | 4625 | 7186 | R | 146 | :mortar_board: A collection of interactive courses for the swirl R package. | 2024-01-10T17:38:19Z |
+| 7 | [swirl_courses](https://github.com/swirldev/swirl_courses) | 4626 | 7184 | R | 146 | :mortar_board: A collection of interactive courses for the swirl R package. | 2024-01-10T17:38:19Z |
 | 8 | [awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) | 4160 | 643 | R | 13 | A curated list of awesome network analysis resources. | 2026-08-20T13:22:11Z |
 | 9 | [stat_rethinking_2022](https://github.com/rmcelreath/stat_rethinking_2022) | 4105 | 432 | R | 11 | Statistical Rethinking course winter 2022 | 2022-03-15T15:07:26Z |
-| 10 | [data.table](https://github.com/Rdatatable/data.table) | 3931 | 1062 | R | 837 | R's data.table package extends data.frame: | 2026-12-04T18:22:19Z |
-| 11 | [ML_for_Hackers](https://github.com/johnmyleswhite/ML_for_Hackers) | 3730 | 2169 | R | 23 | Code accompanying the book "Machine Learning for Hackers" | 2019-05-26T16:52:29Z |
+| 10 | [data.table](https://github.com/Rdatatable/data.table) | 3931 | 1062 | R | 836 | R's data.table package extends data.frame: | 2026-12-05T08:53:49Z |
+| 11 | [ML_for_Hackers](https://github.com/johnmyleswhite/ML_for_Hackers) | 3730 | 2168 | R | 23 | Code accompanying the book "Machine Learning for Hackers" | 2019-05-26T16:52:29Z |
 | 12 | [AnomalyDetection](https://github.com/twitter/AnomalyDetection) | 3604 | 758 | R | 62 | Anomaly Detection with R | 2019-08-30T19:49:16Z |
-| 13 | [rmarkdown](https://github.com/rstudio/rmarkdown) | 3073 | 990 | R | 236 | Dynamic Documents for R | 2026-12-04T22:04:40Z |
+| 13 | [rmarkdown](https://github.com/rstudio/rmarkdown) | 3074 | 990 | R | 236 | Dynamic Documents for R | 2026-12-04T22:04:40Z |
 | 14 | [seurat](https://github.com/satijalab/seurat) | 2825 | 1002 | R | 182 | R toolkit for single cell genomics | 2026-11-30T15:13:58Z |
 | 15 | [plotly.R](https://github.com/plotly/plotly.R) | 2686 | 643 | R | 718 | An interactive graphing library for R | 2026-07-25T00:33:15Z |
 | 16 | [patchwork](https://github.com/thomasp85/patchwork) | 2622 | 170 | R | 76 | The Composer of ggplots | 2025-08-25T10:11:42Z |
@@ -25,8 +25,8 @@
 | 18 | [knitr](https://github.com/yihui/knitr) | 2474 | 875 | R | 2 | A general-purpose tool for dynamic report generation in R | 2026-11-02T19:02:26Z |
 | 19 | [rethinking](https://github.com/rmcelreath/rethinking) | 2440 | 632 | R | 226 | Statistical Rethinking course and book package | 2026-11-20T10:54:05Z |
 | 20 | [stat_rethinking_2023](https://github.com/rmcelreath/stat_rethinking_2023) | 2385 | 268 | R | 12 | Statistical Rethinking Course for Jan-Mar 2023 | 2023-11-28T12:15:06Z |
-| 21 | [ggstatsplot](https://github.com/IndrajeetPatil/ggstatsplot) | 2210 | 199 | R | 1 | Enhancing {ggplot2} plots with statistical analysis 📊📣 | 2026-12-03T10:35:54Z |
-| 22 | [rayshader](https://github.com/tylermorganwall/rayshader) | 2204 | 222 | R | 2 | R Package for 2D and 3D mapping and data visualization | 2026-12-05T03:23:30Z |
+| 21 | [ggstatsplot](https://github.com/IndrajeetPatil/ggstatsplot) | 2210 | 199 | R | 1 | Enhancing {ggplot2} plots with statistical analysis 📊📣 | 2026-12-05T09:22:02Z |
+| 22 | [rayshader](https://github.com/tylermorganwall/rayshader) | 2204 | 222 | R | 2 | R Package for 2D and 3D mapping and data visualization | 2026-12-05T18:47:28Z |
 | 23 | [labs](https://github.com/genomicsclass/labs) | 2183 | 1948 | R | 19 | Rmd source files for the HarvardX series PH525x | 2024-02-12T12:55:39Z |
 | 24 | [wesanderson](https://github.com/karthik/wesanderson) | 2180 | 152 | R | 15 | A Wes Anderson color palette for R | 2026-11-10T19:55:37Z |
 | 25 | [gt](https://github.com/rstudio/gt) | 2164 | 229 | R | 249 | Easily generate information-rich, publication-quality tables from R | 2026-10-15T13:30:52Z |
@@ -54,9 +54,9 @@
 | 47 | [rvest](https://github.com/tidyverse/rvest) | 1525 | 350 | R | 8 | Simple web scraping for R | 2026-12-01T05:54:45Z |
 | 48 | [tofsims](https://github.com/fossasia/tofsims) | 1486 | 6 | R | 0 | None | 2017-11-29T19:16:12Z |
 | 49 | [janitor](https://github.com/sfirke/janitor) | 1462 | 135 | R | 25 | simple tools for data cleaning in R | 2026-12-03T03:52:49Z |
-| 50 | [sf](https://github.com/r-spatial/sf) | 1461 | 309 | R | 57 | Simple Features for R | 2026-12-04T22:52:27Z |
+| 50 | [sf](https://github.com/r-spatial/sf) | 1461 | 310 | R | 57 | Simple Features for R | 2026-12-05T12:22:20Z |
 | 51 | [tidyr](https://github.com/tidyverse/tidyr) | 1447 | 420 | R | 46 | Tidy Messy Data | 2026-06-02T17:43:26Z |
-| 52 | [brms](https://github.com/paul-buerkner/brms) | 1444 | 232 | R | 149 | brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan | 2026-12-04T07:42:28Z |
+| 52 | [brms](https://github.com/paul-buerkner/brms) | 1444 | 233 | R | 149 | brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan | 2026-12-04T07:42:28Z |
 | 53 | [plumber](https://github.com/rstudio/plumber) | 1441 | 258 | R | 120 | Turn your R code into a web API. | 2026-02-09T15:10:26Z |
 | 54 | [rnaseq_tutorial](https://github.com/griffithlab/rnaseq_tutorial) | 1437 | 612 | R | 6 | Informatics for RNA-seq: A web resource for analysis on the cloud. Educational tutorials and working pipelines for RNA-seq analysis including an introduction to: cloud computing, critical file formats, reference genomes, gene annotation, expression, differential expression, alternative splicing, data visualization, and interpretation. | 2023-05-31T18:45:10Z |
 | 55 | [purrr](https://github.com/tidyverse/purrr) | 1411 | 297 | R | 11 | A functional programming toolkit for R | 2026-12-01T04:40:41Z |
@@ -66,24 +66,24 @@
 | 59 | [drake](https://github.com/ropensci/drake) | 1344 | 128 | R | 0 | An R-focused pipeline toolkit for reproducibility and high-performance computing | 2024-12-04T11:25:31Z |
 | 60 | [tensorflow](https://github.com/rstudio/tensorflow) | 1342 | 314 | R | 40 | TensorFlow for R | 2026-11-12T12:35:39Z |
 | 61 | [lintr](https://github.com/r-lib/lintr) | 1302 | 202 | R | 227 | Static Code Analysis for R | 2026-12-02T22:07:07Z |
-| 62 | [MetBrewer](https://github.com/BlakeRMills/MetBrewer) | 1292 | 89 | R | 8 | Color palette package in R inspired by works at the Metropolitan Museum of Art in New York | 2025-01-03T16:52:43Z |
+| 62 | [MetBrewer](https://github.com/BlakeRMills/MetBrewer) | 1293 | 89 | R | 8 | Color palette package in R inspired by works at the Metropolitan Museum of Art in New York | 2025-01-03T16:52:43Z |
 | 63 | [ggpubr](https://github.com/kassambara/ggpubr) | 1287 | 180 | R | 10 | 'ggplot2' Based Publication Ready Plots | 2026-07-31T19:58:26Z |
 | 64 | [vitae](https://github.com/mitchelloharawild/vitae) | 1276 | 244 | R | 28 | R Markdown Résumés and CVs | 2026-08-21T13:32:06Z |
 | 65 | [ggrepel](https://github.com/slowkow/ggrepel) | 1265 | 95 | R | 23 | :round_pushpin: Repel overlapping text labels away from each other in your ggplot2 figures. | 2026-10-09T13:15:41Z |
-| 66 | [r-source](https://github.com/wch/r-source) | 1264 | 330 | R | 0 | Read-only mirror of R source code from https://svn.r-project.org/R/, updated hourly. See the build instructions on the wiki page. | 2026-12-05T01:57:20Z |
-| 67 | [clusterProfiler](https://github.com/YuLab-SMU/clusterProfiler) | 1251 | 269 | R | 211 | :bar_chart: A universal enrichment tool for interpreting omics data | 2026-11-29T00:16:53Z |
-| 68 | [statistics-for-data-scientists](https://github.com/andrewgbruce/statistics-for-data-scientists) | 1238 | 659 | R | 10 | Code and data associated with the book "Statistics for Data Scientists: 50 Essential Concepts" | 2022-12-16T01:16:27Z |
+| 66 | [r-source](https://github.com/wch/r-source) | 1264 | 329 | R | 0 | Read-only mirror of R source code from https://svn.r-project.org/R/, updated hourly. See the build instructions on the wiki page. | 2026-12-05T19:25:56Z |
+| 67 | [clusterProfiler](https://github.com/YuLab-SMU/clusterProfiler) | 1252 | 269 | R | 211 | :bar_chart: A universal enrichment tool for interpreting omics data | 2026-11-29T00:16:53Z |
+| 68 | [statistics-for-data-scientists](https://github.com/andrewgbruce/statistics-for-data-scientists) | 1239 | 659 | R | 10 | Code and data associated with the book "Statistics for Data Scientists: 50 Essential Concepts" | 2022-12-16T01:16:27Z |
 | 69 | [R](https://github.com/TheAlgorithms/R) | 1228 | 361 | R | 0 | Collection of various algorithms implemented in R. | 2026-11-29T22:02:42Z |
 | 70 | [swirl](https://github.com/swirldev/swirl) | 1227 | 594 | R | 309 | :cyclone: Learn R, in R. | 2023-10-27T18:00:31Z |
-| 71 | [gtsummary](https://github.com/ddsjoberg/gtsummary) | 1222 | 153 | R | 5 | Presentation-Ready Data Summary and Analytic Result Tables | 2026-11-28T05:09:17Z |
+| 71 | [gtsummary](https://github.com/ddsjoberg/gtsummary) | 1222 | 154 | R | 5 | Presentation-Ready Data Summary and Analytic Result Tables | 2026-11-28T05:09:17Z |
 | 72 | [advanced-shiny](https://github.com/daattali/advanced-shiny) | 1216 | 377 | R | 0 | 🤹 Shiny tips & tricks for improving your apps and solving common problems | 2025-12-21T05:49:16Z |
 | 73 | [tidytext](https://github.com/juliasilge/tidytext) | 1208 | 184 | R | 8 | Text mining using tidy tools :sparkles::page_facing_up::sparkles: | 2026-11-30T17:48:08Z |
 | 74 | [tinytex](https://github.com/rstudio/tinytex) | 1196 | 129 | R | 23 | A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live | 2026-11-30T16:06:58Z |
 | 75 | [forecast](https://github.com/robjhyndman/forecast) | 1187 | 335 | R | 9 | Forecasting Functions for Time Series and Linear Models | 2026-11-28T04:39:45Z |
 | 76 | [fasteR](https://github.com/matloff/fasteR) | 1175 | 196 | R | 10 | Fast Lane to Learning R! | 2026-01-03T03:37:28Z |
-| 77 | [renv](https://github.com/rstudio/renv) | 1167 | 171 | R | 79 | renv: Project environments for R. | 2026-12-04T00:46:14Z |
-| 78 | [performance](https://github.com/easystats/performance) | 1161 | 112 | R | 63 | :muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...) | 2026-12-04T14:43:08Z |
-| 79 | [easystats](https://github.com/easystats/easystats) | 1161 | 89 | R | 41 | :milky_way: The R easystats-project | 2026-12-04T07:05:37Z |
+| 77 | [renv](https://github.com/rstudio/renv) | 1166 | 171 | R | 79 | renv: Project environments for R. | 2026-12-04T00:46:14Z |
+| 78 | [easystats](https://github.com/easystats/easystats) | 1162 | 90 | R | 41 | :milky_way: The R easystats-project | 2026-12-04T07:05:37Z |
+| 79 | [performance](https://github.com/easystats/performance) | 1161 | 112 | R | 63 | :muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...) | 2026-12-04T14:43:08Z |
 | 80 | [ggraph](https://github.com/thomasp85/ggraph) | 1122 | 114 | R | 51 | Grammar of Graph Graphics | 2025-08-25T06:42:17Z |
 | 81 | [targets](https://github.com/ropensci/targets) | 1108 | 87 | R | 0 | Function-oriented Make-like declarative workflows for R | 2026-11-29T19:27:11Z |
 | 82 | [rstan](https://github.com/stan-dev/rstan) | 1092 | 265 | R | 347 | RStan, the R interface to Stan | 2026-12-04T20:54:59Z |
@@ -93,16 +93,16 @@
 | 86 | [readr](https://github.com/tidyverse/readr) | 1042 | 300 | R | 93 | Read flat files (csv, tsv, fwf) into R | 2026-04-10T16:35:05Z |
 | 87 | [circlize](https://github.com/jokergoo/circlize) | 1031 | 148 | R | 66 | Circular visualization in R  | 2023-11-11T08:34:17Z |
 | 88 | [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) | 1029 | 268 | R | 15 | A great intro dataset for data exploration & visualization (alternative to iris). | 2024-09-19T22:20:38Z |
-| 89 | [stat_rethinking_2026](https://github.com/rmcelreath/stat_rethinking_2026) | 1017 | 118 | R | 2 | Statistical Rethinking Course 2026 | 2026-03-20T11:08:20Z |
-| 90 | [future](https://github.com/futureverse/future) | 1014 | 94 | R | 75 | :rocket: R package: future: Unified Parallel and Distributed Processing in R for Everyone | 2026-12-04T22:08:15Z |
+| 89 | [stat_rethinking_2026](https://github.com/rmcelreath/stat_rethinking_2026) | 1018 | 118 | R | 2 | Statistical Rethinking Course 2026 | 2026-03-20T11:08:20Z |
+| 90 | [future](https://github.com/futureverse/future) | 1014 | 94 | R | 75 | :rocket: R package: future: Unified Parallel and Distributed Processing in R for Everyone | 2026-12-05T07:32:59Z |
 | 91 | [box](https://github.com/klmr/box) | 993 | 49 | R | 66 | Write reusable, composable and modular R code | 2026-08-16T17:07:42Z |
-| 92 | [gptstudio](https://github.com/MichelNivard/gptstudio) | 991 | 115 | R | 10 | GPT RStudio addins that enable GPT assisted coding, writing & analysis | 2026-01-03T18:15:49Z |
+| 92 | [gptstudio](https://github.com/MichelNivard/gptstudio) | 991 | 116 | R | 10 | GPT RStudio addins that enable GPT assisted coding, writing & analysis | 2026-12-06T02:43:04Z |
 | 93 | [httr](https://github.com/r-lib/httr) | 984 | 1950 | R | 8 | httr: a friendly http package for R | 2026-09-01T14:43:58Z |
 | 94 | [magrittr](https://github.com/tidyverse/magrittr) | 971 | 162 | R | 23 | Improve the readability of R code with the pipe | 2026-04-05T05:42:58Z |
 | 95 | [sparklyr](https://github.com/sparklyr/sparklyr) | 970 | 310 | R | 352 | R interface for Apache Spark | 2026-12-04T17:13:56Z |
 | 96 | [awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) | 969 | 109 | R | 5 | A list of awesome resources for Computational Social Science | 2026-10-13T09:06:13Z |
 | 97 | [generativeart](https://github.com/cutterkom/generativeart) | 964 | 160 | R | 5 | Create Generative Art with R | 2022-04-27T07:53:49Z |
-| 98 | [r-pkgs](https://github.com/hadley/r-pkgs) | 959 | 645 | R | 34 | Building R packages | 2026-12-04T07:20:28Z |
+| 98 | [r-pkgs](https://github.com/hadley/r-pkgs) | 959 | 645 | R | 34 | Building R packages | 2026-12-05T07:19:43Z |
 | 99 | [see](https://github.com/easystats/see) | 958 | 49 | R | 21 | :art: Visualisation toolbox for beautiful and publication-ready figures | 2026-12-03T22:03:43Z |
 | 100 | [ggforce](https://github.com/thomasp85/ggforce) | 956 | 110 | R | 60 | Accelerating ggplot2 | 2026-11-25T15:13:15Z |
 

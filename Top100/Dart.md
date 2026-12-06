@@ -5,104 +5,104 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [flutter](https://github.com/flutter/flutter) | 181603 | 31996 | Dart | 12857 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-12-05T03:49:11Z |
-| 2 | [localsend](https://github.com/localsend/localsend) | 102257 | 5946 | Dart | 919 | An open-source cross-platform alternative to AirDrop | 2026-12-02T14:04:20Z |
-| 3 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 79972 | 6430 | Dart | 976 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | 2026-11-15T11:08:51Z |
-| 4 | [FlClash](https://github.com/concord-net/FlClash) | 67437 | 4491 | Dart | 108 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | 2026-11-26T07:58:26Z |
-| 5 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | 62115 | 6959 | Dart | 0 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | 2026-09-03T04:34:54Z |
-| 6 | [Kazumi](https://github.com/Predidit/Kazumi) | 45179 | 1576 | Dart | 681 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | 2026-12-05T03:21:51Z |
-| 7 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 38311 | 1816 | Dart | 1252 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | 2026-12-04T22:45:00Z |
-| 8 | [hiddify-app](https://github.com/hiddify/hiddify-app) | 34789 | 3306 | Dart | 111 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. | 2026-12-04T22:19:33Z |
-| 9 | [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33894 | 4692 | Dart | 26 | All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. | 2026-12-05T03:18:02Z |
-| 10 | [ente](https://github.com/ente/ente) | 30804 | 1964 | Dart | 168 | 💚 End-to-end encrypted cloud for everything. | 2026-12-04T16:25:58Z |
-| 11 | [flutter-go](https://github.com/alibaba/flutter-go) | 23607 | 3737 | Dart | 0 | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | 2023-12-11T20:49:42Z |
-| 12 | [Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | 22874 | 4772 | Dart | 9 | completely free for everyone. Its build-in Flutter Dart. | 2025-12-16T10:59:44Z |
-| 13 | [Obtainium](https://github.com/ImranR98/Obtainium) | 22267 | 728 | Dart | 381 | Get Android app updates straight from the source. | 2026-11-23T20:00:26Z |
-| 14 | [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 21756 | 1785 | Dart | 512 | PiliPlus | 2026-11-14T08:11:52Z |
-| 15 | [FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps) | 21493 | 3755 | Dart | 20 | [Example APPS] Basic Flutter apps, for flutter devs. | 2024-08-09T20:51:30Z |
+| 1 | [flutter](https://github.com/flutter/flutter) | 181624 | 32004 | Dart | 12856 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-12-05T23:24:12Z |
+| 2 | [localsend](https://github.com/localsend/localsend) | 102385 | 5954 | Dart | 916 | An open-source cross-platform alternative to AirDrop | 2026-12-05T23:43:23Z |
+| 3 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80018 | 6437 | Dart | 962 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | 2026-11-15T11:08:51Z |
+| 4 | [FlClash](https://github.com/concord-net/FlClash) | 67636 | 4504 | Dart | 113 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | 2026-11-26T07:58:26Z |
+| 5 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | 62125 | 6963 | Dart | 0 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | 2026-09-03T04:34:54Z |
+| 6 | [Kazumi](https://github.com/Predidit/Kazumi) | 45281 | 1585 | Dart | 682 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | 2026-12-06T03:05:25Z |
+| 7 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39007 | 1873 | Dart | 1280 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | 2026-12-06T04:02:20Z |
+| 8 | [hiddify-app](https://github.com/hiddify/hiddify-app) | 34812 | 3309 | Dart | 65 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. | 2026-12-06T00:08:50Z |
+| 9 | [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33903 | 4692 | Dart | 24 | All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. | 2026-12-05T14:53:32Z |
+| 10 | [ente](https://github.com/ente/ente) | 30863 | 1969 | Dart | 169 | 💚 End-to-end encrypted cloud for everything. | 2026-12-05T19:34:36Z |
+| 11 | [flutter-go](https://github.com/alibaba/flutter-go) | 23608 | 3737 | Dart | 0 | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | 2023-12-11T20:49:42Z |
+| 12 | [Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | 22873 | 4772 | Dart | 9 | completely free for everyone. Its build-in Flutter Dart. | 2025-12-16T10:59:44Z |
+| 13 | [Obtainium](https://github.com/ImranR98/Obtainium) | 22307 | 732 | Dart | 384 | Get Android app updates straight from the source. | 2026-11-23T20:00:26Z |
+| 14 | [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 21804 | 1794 | Dart | 512 | PiliPlus | 2026-11-14T08:11:52Z |
+| 15 | [FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps) | 21491 | 3753 | Dart | 20 | [Example APPS] Basic Flutter apps, for flutter devs. | 2024-08-09T20:51:30Z |
 | 16 | [samples](https://github.com/flutter/samples) | 19297 | 7830 | Dart | 13 | A collection of Flutter examples and demos | 2026-11-17T17:30:30Z |
 | 17 | [plugins](https://github.com/flutter-team-archive/plugins) | 17699 | 9550 | Dart | 0 | Plugins for Flutter maintained by the Flutter team | 2023-02-22T19:12:53Z |
-| 18 | [lantern](https://github.com/getlantern/lantern) | 17038 | 11034 | Dart | 27 | Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux. | 2026-12-04T19:12:38Z |
-| 19 | [karing](https://github.com/KaringX/karing) | 16500 | 1383 | Dart | 76 | Simple & Powerful proxy utility, Support routing rules for clash/sing-box | 2026-12-05T03:41:25Z |
-| 20 | [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) | 16291 | 3252 | Dart | 0 | 简简单单的看直播 | 2026-08-27T12:45:47Z |
-| 21 | [opensource-ecommerce-mobile-app](https://github.com/bagisto/opensource-ecommerce-mobile-app) | 16128 | 343 | Dart | 1 | This open-source mobile ecommerce app seamlessly transforms your Bagisto store into a powerful mobile platform, providing real-time synchronization of products and categories.  | 2026-11-27T13:56:35Z |
+| 18 | [lantern](https://github.com/getlantern/lantern) | 17046 | 11034 | Dart | 27 | Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux. | 2026-12-04T19:12:38Z |
+| 19 | [karing](https://github.com/KaringX/karing) | 16512 | 1385 | Dart | 78 | Simple & Powerful proxy utility, Support routing rules for clash/sing-box | 2026-12-05T03:41:25Z |
+| 20 | [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) | 16295 | 3260 | Dart | 0 | 简简单单的看直播 | 2026-08-27T12:45:47Z |
+| 21 | [opensource-ecommerce-mobile-app](https://github.com/bagisto/opensource-ecommerce-mobile-app) | 16131 | 343 | Dart | 1 | This open-source mobile ecommerce app seamlessly transforms your Bagisto store into a powerful mobile platform, providing real-time synchronization of products and categories.  | 2026-11-27T13:56:35Z |
 | 22 | [gsy_github_app_flutter](https://github.com/CarGuo/gsy_github_app_flutter) | 15516 | 2616 | Dart | 5 | Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。GSYGithubApp 系列的优势：我们目前已经拥有 Flutter、Weex、ReactNative、Kotlin View、Kotlin Jetpack Compose ，Compose MultiPlatform，Harmony ArkUI 七个版本，功能齐全，项目框架内技术涉及面广，完成度高，持续维护，配套文章，适合全面学习，对比参考。 | 2026-10-25T13:24:10Z |
-| 23 | [proxypin](https://github.com/wanghongenpin/proxypin) | 14566 | 1313 | Dart | 71 | Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems | 2026-12-04T15:16:36Z |
-| 24 | [pilipala](https://github.com/guozhigq/pilipala) | 13691 | 1068 | Dart | 774 | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | 2025-05-14T15:37:04Z |
-| 25 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | 13554 | 533 | Dart | 505 | 一个支持免代理直连及查看动图的第三方Pixiv flutter客户端 | 2026-11-30T16:23:39Z |
+| 23 | [proxypin](https://github.com/wanghongenpin/proxypin) | 14571 | 1313 | Dart | 71 | Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems | 2026-12-04T15:16:36Z |
+| 24 | [pilipala](https://github.com/guozhigq/pilipala) | 13685 | 1069 | Dart | 774 | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | 2025-05-14T15:37:04Z |
+| 25 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | 13572 | 536 | Dart | 505 | 一个支持免代理直连及查看动图的第三方Pixiv flutter客户端 | 2026-12-06T01:00:16Z |
 | 26 | [dio](https://github.com/cfug/dio) | 12844 | 1574 | Dart | 31 | A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc. | 2026-11-22T14:53:37Z |
-| 27 | [bloc](https://github.com/felangel/bloc) | 12496 | 3414 | Dart | 62 | A predictable state management library for Dart | 2026-12-01T17:47:01Z |
-| 28 | [venera](https://github.com/venera-app/venera) | 11571 | 709 | Dart | 141 | A comic app | 2026-04-05T04:33:33Z |
-| 29 | [sdk](https://github.com/dart-lang/sdk) | 11374 | 1961 | Dart | 8626 | The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more. | 2026-12-05T01:59:50Z |
+| 27 | [bloc](https://github.com/felangel/bloc) | 12497 | 3412 | Dart | 62 | A predictable state management library for Dart | 2026-12-01T17:47:01Z |
+| 28 | [venera](https://github.com/venera-app/venera) | 11583 | 712 | Dart | 141 | A comic app | 2026-04-05T04:33:33Z |
+| 29 | [sdk](https://github.com/dart-lang/sdk) | 11372 | 1961 | Dart | 8629 | The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more. | 2026-12-05T16:53:22Z |
 | 30 | [getx](https://github.com/jonataslaw/getx) | 11197 | 1847 | Dart | 1077 | Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get. | 2026-10-31T22:43:40Z |
-| 31 | [clashmi](https://github.com/KaringX/clashmi) | 10991 | 677 | Dart | 14 | Clash Mihomo for iOS/MacOS/Android/Windows/Linux | 2026-12-04T08:52:01Z |
-| 32 | [flame](https://github.com/flame-engine/flame) | 10835 | 1072 | Dart | 75 | A Flutter based game engine. | 2026-12-04T16:50:38Z |
-| 33 | [anx-reader](https://github.com/Anxcye/anx-reader) | 9351 | 690 | Dart | 92 | Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.  | 2026-10-17T12:57:09Z |
-| 34 | [flutterfire](https://github.com/firebase/flutterfire) | 9281 | 4135 | Dart | 41 | 🔥 A collection of Firebase plugins for Flutter apps. | 2026-12-04T13:28:20Z |
-| 35 | [flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9140 | 600 | Dart | 8 | ServerBox - high performance server toolbox app & server written in Flutter & Rust. | 2026-12-05T03:56:01Z |
-| 36 | [FlutterStory](https://github.com/justin5229/FlutterStory) | 9093 | 1862 | Dart | 45 | 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。 | 2024-03-20T07:33:11Z |
-| 37 | [AniCh](https://github.com/Sle2p/AniCh) | 8946 | 180 | Dart | 0 | 一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。 | 2026-12-03T00:07:41Z |
+| 31 | [clashmi](https://github.com/KaringX/clashmi) | 10999 | 679 | Dart | 18 | Clash Mihomo for iOS/MacOS/Android/Windows/Linux | 2026-12-04T08:52:01Z |
+| 32 | [flame](https://github.com/flame-engine/flame) | 10834 | 1072 | Dart | 77 | A Flutter based game engine. | 2026-12-05T21:51:55Z |
+| 33 | [anx-reader](https://github.com/Anxcye/anx-reader) | 9368 | 690 | Dart | 92 | Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.  | 2026-10-17T12:57:09Z |
+| 34 | [flutterfire](https://github.com/firebase/flutterfire) | 9280 | 4136 | Dart | 41 | 🔥 A collection of Firebase plugins for Flutter apps. | 2026-12-05T19:43:11Z |
+| 35 | [flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9145 | 600 | Dart | 9 | ServerBox - high performance server toolbox app & server written in Flutter & Rust. | 2026-12-05T16:55:50Z |
+| 36 | [FlutterStory](https://github.com/justin5229/FlutterStory) | 9092 | 1862 | Dart | 45 | 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。 | 2024-03-20T07:33:11Z |
+| 37 | [AniCh](https://github.com/Sle2p/AniCh) | 8991 | 184 | Dart | 0 | 一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。 | 2026-12-03T00:07:41Z |
 | 38 | [flutter_architecture_samples](https://github.com/brianegan/flutter_architecture_samples) | 8930 | 1707 | Dart | 38 | TodoMVC for Flutter | 2025-11-06T22:37:20Z |
-| 39 | [FlutterUnit](https://github.com/toly1994328/FlutterUnit) | 8841 | 1405 | Dart | 71 | All Platform Flutter Experience App  | 2026-11-30T04:38:00Z |
-| 40 | [PicaComic](https://github.com/wgh136/PicaComic) | 8662 | 1110 | Dart | 56 | A comic app built with Flutter, supporting multiple comic sources. | 2024-12-21T09:48:05Z |
+| 39 | [FlutterUnit](https://github.com/toly1994328/FlutterUnit) | 8842 | 1405 | Dart | 71 | All Platform Flutter Experience App  | 2026-11-30T04:38:00Z |
+| 40 | [PicaComic](https://github.com/wgh136/PicaComic) | 8662 | 1111 | Dart | 56 | A comic app built with Flutter, supporting multiple comic sources. | 2024-12-21T09:48:05Z |
 | 41 | [flutter_deer](https://github.com/simplezhli/flutter_deer) | 8630 | 1745 | Dart | 1 | 🦌 Flutter 练习项目(包括集成测试、可访问性测试)。内含完整UI设计图，更贴近真实项目的练习。Flutter practice project (including integration testing and accessibility testing). Contains complete UI design drawings for a more realistic practice project. | 2026-11-15T10:05:18Z |
-| 42 | [pikapika](https://github.com/ComicSparks/pikapika) | 8494 | 491 | Dart | 5 | bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux. | 2026-12-01T03:21:57Z |
-| 43 | [Mornye](https://github.com/mornyeapp/Mornye) | 8417 | 494 | Dart | 364 | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription. | 2026-12-04T19:05:14Z |
+| 42 | [pikapika](https://github.com/ComicSparks/pikapika) | 8498 | 491 | Dart | 5 | bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux. | 2026-12-01T03:21:57Z |
+| 43 | [Mornye](https://github.com/mornyeapp/Mornye) | 8436 | 496 | Dart | 369 | Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription. | 2026-12-05T20:25:50Z |
 | 44 | [fl_chart](https://github.com/imaNNeo/fl_chart) | 7594 | 1972 | Dart | 248 | FL Chart is a highly customizable Flutter chart library that supports Line Chart, Bar Chart, Pie Chart, Scatter Chart, Radar Chart and Candlestick Chart. | 2026-11-27T23:59:40Z |
-| 45 | [riverpod](https://github.com/rrousselGit/riverpod) | 7439 | 1120 | Dart | 148 | A reactive caching and data-binding framework.   Riverpod makes working with asynchronous code a breeze. | 2026-12-02T08:02:29Z |
+| 45 | [riverpod](https://github.com/rrousselGit/riverpod) | 7439 | 1121 | Dart | 148 | A reactive caching and data-binding framework.   Riverpod makes working with asynchronous code a breeze. | 2026-12-05T22:12:28Z |
 | 46 | [fish-redux](https://github.com/alibaba/fish-redux) | 7256 | 826 | Dart | 159 | An assembled flutter application framework. | 2022-02-17T16:21:20Z |
 | 47 | [flutter_boost](https://github.com/alibaba/flutter_boost) | 7192 | 1269 | Dart | 410 | FlutterBoost is a Flutter plugin which enables hybrid integration of Flutter for your existing native apps with minimum efforts | 2026-06-09T11:37:43Z |
-| 48 | [Flutter-Notebook](https://github.com/OpenFlutter/Flutter-Notebook) | 7179 | 1176 | Dart | 0 | FlutterDemo合集，今天你fu了吗 | 2021-04-14T05:45:18Z |
-| 49 | [flutter-examples](https://github.com/nisrulz/flutter-examples) | 7149 | 1624 | Dart | 12 | [Examples] Simple basic isolated apps, for budding flutter devs. | 2026-08-17T23:06:37Z |
+| 48 | [Flutter-Notebook](https://github.com/OpenFlutter/Flutter-Notebook) | 7178 | 1176 | Dart | 0 | FlutterDemo合集，今天你fu了吗 | 2021-04-14T05:45:18Z |
+| 49 | [flutter-examples](https://github.com/nisrulz/flutter-examples) | 7148 | 1624 | Dart | 12 | [Examples] Simple basic isolated apps, for budding flutter devs. | 2026-08-17T23:06:37Z |
 | 50 | [Flutter-Responsive-Admin-Panel-or-Dashboard](https://github.com/abuanwar072/Flutter-Responsive-Admin-Panel-or-Dashboard) | 7121 | 1987 | Dart | 18 | Responsive Admin Panel or Dashboard using Flutter | 2026-07-28T16:33:48Z |
-| 51 | [namida](https://github.com/namidaco/namida) | 7011 | 382 | Dart | 67 | A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter | 2026-12-03T17:45:19Z |
+| 51 | [namida](https://github.com/namidaco/namida) | 7019 | 384 | Dart | 72 | A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter | 2026-12-03T17:45:19Z |
 | 52 | [aidea](https://github.com/mylxsw/aidea) | 6931 | 1038 | Dart | 23 | An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code. | 2026-03-04T15:28:00Z |
-| 53 | [flutter-tips-and-tricks](https://github.com/vandadnp/flutter-tips-and-tricks) | 6786 | 1098 | Dart | 7 | A Collection of Flutter and Dart Tips and Tricks | 2023-09-10T16:58:52Z |
+| 53 | [flutter-tips-and-tricks](https://github.com/vandadnp/flutter-tips-and-tricks) | 6785 | 1098 | Dart | 7 | A Collection of Flutter and Dart Tips and Tricks | 2023-09-10T16:58:52Z |
 | 54 | [HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything) | 6583 | 981 | Dart | 49 | Flutter Launch Timeline Demo | 2021-09-22T19:36:20Z |
-| 55 | [gallery](https://github.com/flutter-team-archive/gallery) | 6570 | 1538 | Dart | 0 | Flutter Gallery was a resource to help developers evaluate and use Flutter | 2026-06-08T15:16:31Z |
+| 55 | [gallery](https://github.com/flutter-team-archive/gallery) | 6568 | 1538 | Dart | 0 | Flutter Gallery was a resource to help developers evaluate and use Flutter | 2026-06-08T15:16:31Z |
 | 56 | [Flutter-UI-Kit](https://github.com/iampawan/Flutter-UI-Kit) | 6290 | 1139 | Dart | 9 | Flutter app for collection of UI in a UIKit | 2022-06-13T15:18:00Z |
-| 57 | [GooglePhotosTakeoutHelper](https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper) | 6017 | 333 | Dart | 68 | Script that organizes the Google Takeout archive into one big chronological folder | 2025-01-29T08:39:52Z |
+| 57 | [GooglePhotosTakeoutHelper](https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper) | 6018 | 333 | Dart | 68 | Script that organizes the Google Takeout archive into one big chronological folder | 2025-01-29T08:39:52Z |
 | 58 | [FlutterScreens](https://github.com/samarthagarwal/FlutterScreens) | 6014 | 1339 | Dart | 7 | A collection of Screens and attractive UIs built with Flutter ready to be used in your applications. No external libraries are used. Just download, add to your project and use. | 2024-02-21T21:27:42Z |
-| 59 | [JHenTai](https://github.com/jiangtian616/JHenTai) | 5941 | 205 | Dart | 144 | A cross-platform manga app made for e-hentai & exhentai by Flutter | 2026-11-15T04:12:22Z |
-| 60 | [flukit](https://github.com/flutterchina/flukit) | 5927 | 660 | Dart | 15 |  A Flutter UI Kit（一个 Flutter UI组件库），包含 ScaleView, Swiper, PullRefresh, WaterMark, GradientCircularProgressIndicator... | 2024-05-20T03:16:39Z |
-| 61 | [miru-app](https://github.com/miru-project/miru-app) | 5838 | 259 | Dart | 131 | 🎉 A versatile application that is free, open-source, and supports extension sources for videos, comics, and novels, available on Android, Windows, and Web platforms. | 2025-12-05T14:04:55Z |
-| 62 | [jasmine](https://github.com/ComicSparks/jasmine) | 5660 | 373 | Dart | 13 | JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.  | 2026-11-30T10:51:33Z |
+| 59 | [JHenTai](https://github.com/jiangtian616/JHenTai) | 5946 | 207 | Dart | 144 | A cross-platform manga app made for e-hentai & exhentai by Flutter | 2026-11-15T04:12:22Z |
+| 60 | [flukit](https://github.com/flutterchina/flukit) | 5926 | 660 | Dart | 15 |  A Flutter UI Kit（一个 Flutter UI组件库），包含 ScaleView, Swiper, PullRefresh, WaterMark, GradientCircularProgressIndicator... | 2024-05-20T03:16:39Z |
+| 61 | [miru-app](https://github.com/miru-project/miru-app) | 5837 | 259 | Dart | 131 | 🎉 A versatile application that is free, open-source, and supports extension sources for videos, comics, and novels, available on Android, Windows, and Web platforms. | 2025-12-05T14:04:55Z |
+| 62 | [jasmine](https://github.com/ComicSparks/jasmine) | 5668 | 373 | Dart | 14 | JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.  | 2026-11-30T10:51:33Z |
 | 63 | [flutter_wanandroid](https://github.com/Sky24n/flutter_wanandroid) | 5654 | 1208 | Dart | 13 | 🔥🔥🔥  基于Google Flutter的WanAndroid客户端，支持Android和iOS。包括BLoC、RxDart 、国际化、主题色、启动页、引导页！ | 2021-05-21T08:53:02Z |
-| 64 | [aves](https://github.com/deckerst/aves) | 5613 | 273 | Dart | 171 | Aves is a gallery and metadata explorer app, built for Android with Flutter. | 2026-12-04T23:00:03Z |
+| 64 | [aves](https://github.com/deckerst/aves) | 5618 | 273 | Dart | 172 | Aves is a gallery and metadata explorer app, built for Android with Flutter. | 2026-12-05T11:37:26Z |
 | 65 | [fvm](https://github.com/btwld/fvm) | 5538 | 287 | Dart | 34 | Flutter Version Management: A simple CLI to manage Flutter SDK versions. | 2026-12-05T00:40:57Z |
-| 66 | [flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) | 5502 | 434 | Dart | 12 | Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple. | 2026-12-04T14:50:35Z |
-| 67 | [Bettbox](https://github.com/appshubcc/Bettbox) | 5468 | 294 | Dart | 14 | Another Better Network Toolbox | 2026-12-03T01:19:55Z |
+| 66 | [flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) | 5502 | 436 | Dart | 10 | Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple. | 2026-12-05T06:40:19Z |
+| 67 | [Bettbox](https://github.com/appshubcc/Bettbox) | 5479 | 295 | Dart | 14 | Another Better Network Toolbox | 2026-12-03T01:19:55Z |
 | 68 | [Flutter-learning](https://github.com/AweiLoveAndroid/Flutter-learning) | 5413 | 825 | Dart | 16 | :octocat::fire: :+1:  :star2:  :star: :star::star: Flutter all you want.Flutter install,flutter samples,Flutter projects,Flutter plugin,Flutter problems,Dart codes,etc.Flutter安装和配置，Flutter开发遇到的难题，Flutter示例代码和模板，Flutter项目实战，Dart语言学习示例代码。 | 2022-02-12T04:00:04Z |
-| 69 | [packages](https://github.com/flutter/packages) | 5353 | 4146 | Dart | 0 | A collection of useful packages maintained by the Flutter team | 2026-12-04T22:21:23Z |
-| 70 | [provider](https://github.com/rrousselGit/provider) | 5248 | 528 | Dart | 35 | InheritedWidgets, but simple | 2026-09-29T17:29:10Z |
-| 71 | [saber](https://github.com/saber-notes/saber) | 5121 | 444 | Dart | 400 | The cross-platform open-source app built for handwriting | 2026-12-04T03:51:46Z |
-| 72 | [Echo-Loop](https://github.com/echo-loop/Echo-Loop) | 5092 | 524 | Dart | 46 | Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。 | 2026-11-29T10:20:58Z |
+| 69 | [packages](https://github.com/flutter/packages) | 5352 | 4149 | Dart | 0 | A collection of useful packages maintained by the Flutter team | 2026-12-06T03:25:36Z |
+| 70 | [provider](https://github.com/rrousselGit/provider) | 5246 | 528 | Dart | 35 | InheritedWidgets, but simple | 2026-09-29T17:29:10Z |
+| 71 | [saber](https://github.com/saber-notes/saber) | 5126 | 445 | Dart | 402 | The cross-platform open-source app built for handwriting | 2026-12-04T03:51:46Z |
+| 72 | [Echo-Loop](https://github.com/echo-loop/Echo-Loop) | 5107 | 527 | Dart | 46 | Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。 | 2026-11-29T10:20:58Z |
 | 73 | [oblivion](https://github.com/bepass-org/oblivion) | 4917 | 648 | Dart | 93 | Unofficial warp client for android | 2026-10-15T13:05:11Z |
-| 74 | [kelivo](https://github.com/Chevey339/kelivo) | 4891 | 566 | Dart | 617 | A Flutter LLM Chat Client. Support Mobile & Desktop. | 2026-12-04T14:46:57Z |
-| 75 | [Cashew](https://github.com/jameskokoska/Cashew) | 4859 | 885 | Dart | 11 | 💸 An app created to help users manage a budget and purchases | 2026-03-09T01:35:16Z |
-| 76 | [E-commerce-Complete-Flutter-UI](https://github.com/abuanwar072/E-commerce-Complete-Flutter-UI) | 4854 | 1983 | Dart | 25 | The FlutterShop template makes it easier to develop an e-commerce app using Flutter. It includes all the necessary pages to build a shopping app for both Android and iOS using flutter. | 2026-09-24T02:06:21Z |
-| 77 | [harmonoid](https://github.com/harmonoid/harmonoid) | 4847 | 266 | Dart | 94 | 🎵 Beautiful music player for desktop & mobile. | 2026-11-25T20:26:20Z |
+| 74 | [kelivo](https://github.com/Chevey339/kelivo) | 4903 | 568 | Dart | 623 | A Flutter LLM Chat Client. Support Mobile & Desktop. | 2026-12-05T13:54:14Z |
+| 75 | [Cashew](https://github.com/jameskokoska/Cashew) | 4861 | 886 | Dart | 12 | 💸 An app created to help users manage a budget and purchases | 2026-03-09T01:35:16Z |
+| 76 | [E-commerce-Complete-Flutter-UI](https://github.com/abuanwar072/E-commerce-Complete-Flutter-UI) | 4855 | 1982 | Dart | 25 | The FlutterShop template makes it easier to develop an e-commerce app using Flutter. It includes all the necessary pages to build a shopping app for both Android and iOS using flutter. | 2026-09-24T02:06:21Z |
+| 77 | [harmonoid](https://github.com/harmonoid/harmonoid) | 4848 | 266 | Dart | 94 | 🎵 Beautiful music player for desktop & mobile. | 2026-11-25T20:26:20Z |
 | 78 | [getwidget](https://github.com/ionicfirebaseapp/getwidget) | 4838 | 646 | Dart | 20 | Most popular and easy to use open source UI library with 1000+ Widgets to build flutter app.  | 2026-05-24T07:18:35Z |
-| 79 | [flutter-tutorials](https://github.com/FilledStacks/flutter-tutorials) | 4767 | 1689 | Dart | 32 | The repo contains the source code for all the tutorials on the FilledStacks Youtube channel. | 2023-04-25T13:56:03Z |
-| 80 | [flutter_vignettes](https://github.com/gskinnerTeam/flutter_vignettes) | 4741 | 1001 | Dart | 4 | A collection of fun Flutter experiments, created by gskinner, in partnership with Google. | 2024-04-30T16:32:31Z |
+| 79 | [flutter-tutorials](https://github.com/FilledStacks/flutter-tutorials) | 4766 | 1688 | Dart | 32 | The repo contains the source code for all the tutorials on the FilledStacks Youtube channel. | 2023-04-25T13:56:03Z |
+| 80 | [flutter_vignettes](https://github.com/gskinnerTeam/flutter_vignettes) | 4739 | 1001 | Dart | 4 | A collection of fun Flutter experiments, created by gskinner, in partnership with Google. | 2024-04-30T16:32:31Z |
 | 81 | [flutter_ui_challenges](https://github.com/lohanidamodar/flutter_ui_challenges) | 4739 | 1379 | Dart | 1 | Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web | 2024-08-18T09:41:16Z |
-| 82 | [finamp](https://github.com/finamp-app/finamp) | 4646 | 343 | Dart | 359 | An open source music player made for Jellyfin | 2026-12-02T20:27:51Z |
-| 83 | [flutter-wonderous-app](https://github.com/gskinnerTeam/flutter-wonderous-app) | 4524 | 1041 | Dart | 30 | A showcase app for the Flutter SDK. Wonderous will educate and entertain as you uncover information about some of the most famous structures in the world. | 2026-12-01T23:16:36Z |
-| 84 | [Musify](https://github.com/gokadzev/Musify) | 4508 | 442 | Dart | 43 | Unlock the full potential of music: Stream effortlessly with one app! | 2026-12-04T06:38:22Z |
-| 85 | [guoapp](https://github.com/Xanerix/guoapp) | 4425 | 587 | Dart | 26 | Flutter 多端独立影视应用 | 2026-12-03T10:54:07Z |
-| 86 | [hive](https://github.com/isar/hive) | 4388 | 446 | Dart | 558 | Lightweight and blazing fast key-value database written in pure Dart. | 2024-06-28T11:57:48Z |
-| 87 | [plezy](https://github.com/edde746/plezy) | 4361 | 537 | Dart | 318 | Modern cross-platform media server client built with Flutter | 2026-12-04T18:09:29Z |
+| 82 | [finamp](https://github.com/finamp-app/finamp) | 4650 | 343 | Dart | 360 | An open source music player made for Jellyfin | 2026-12-05T20:44:23Z |
+| 83 | [flutter-wonderous-app](https://github.com/gskinnerTeam/flutter-wonderous-app) | 4523 | 1041 | Dart | 30 | A showcase app for the Flutter SDK. Wonderous will educate and entertain as you uncover information about some of the most famous structures in the world. | 2026-12-01T23:16:36Z |
+| 84 | [Musify](https://github.com/gokadzev/Musify) | 4509 | 443 | Dart | 43 | Unlock the full potential of music: Stream effortlessly with one app! | 2026-12-05T08:05:47Z |
+| 85 | [guoapp](https://github.com/Xanerix/guoapp) | 4478 | 590 | Dart | 27 | Flutter 多端独立影视应用 | 2026-12-06T03:50:47Z |
+| 86 | [hive](https://github.com/isar/hive) | 4387 | 446 | Dart | 558 | Lightweight and blazing fast key-value database written in pure Dart. | 2024-06-28T11:57:48Z |
+| 87 | [plezy](https://github.com/edde746/plezy) | 4371 | 539 | Dart | 315 | Modern cross-platform media server client built with Flutter | 2026-12-06T03:22:52Z |
 | 88 | [GitJournal](https://github.com/GitJournal/GitJournal) | 4253 | 317 | Dart | 130 | Mobile first Note Taking integrated with Git | 2026-05-26T13:49:39Z |
-| 89 | [dart-sass](https://github.com/sass/dart-sass) | 4242 | 448 | Dart | 62 | The reference implementation of Sass, written in Dart. | 2026-12-02T01:28:18Z |
+| 89 | [dart-sass](https://github.com/sass/dart-sass) | 4243 | 448 | Dart | 62 | The reference implementation of Sass, written in Dart. | 2026-12-02T01:28:18Z |
 | 90 | [flutter_twitter_clone](https://github.com/TheAlphamerc/flutter_twitter_clone) | 4238 | 1150 | Dart | 30 | Fully functional Twitter clone built in  flutter framework using Firebase realtime database and storage | 2024-07-31T04:58:06Z |
-| 91 | [wsa_pacman](https://github.com/alesimula/wsa_pacman) | 4205 | 857 | Dart | 55 | A GUI package manager and package installer for Windows Subsystem for Android (WSA) | 2026-10-28T18:04:22Z |
-| 92 | [wslmanager](https://github.com/bostrot/wslmanager) | 4085 | 187 | Dart | 0 | GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH. | 2026-12-04T23:03:51Z |
+| 91 | [wsa_pacman](https://github.com/alesimula/wsa_pacman) | 4207 | 858 | Dart | 55 | A GUI package manager and package installer for Windows Subsystem for Android (WSA) | 2026-10-28T18:04:22Z |
+| 92 | [wslmanager](https://github.com/bostrot/wslmanager) | 4086 | 187 | Dart | 0 | GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH. | 2026-12-06T00:14:58Z |
 | 93 | [flutter_easy_refresh](https://github.com/xuelongqy/flutter_easy_refresh) | 4072 | 653 | Dart | 6 | A flutter widget that provides pull-down refresh and pull-up load. | 2026-10-23T15:16:48Z |
-| 94 | [flutter_screenutil](https://github.com/OpenFlutter/flutter_screenutil) | 4015 | 509 | Dart | 32 | Flutter screen adaptation, font adaptation, get screen information | 2025-06-23T15:34:53Z |
-| 95 | [isar](https://github.com/isar/isar) | 4013 | 593 | Dart | 173 | Extremely fast, easy to use, and fully async NoSQL database for Flutter | 2025-06-14T08:12:25Z |
+| 94 | [flutter_screenutil](https://github.com/OpenFlutter/flutter_screenutil) | 4015 | 510 | Dart | 32 | Flutter screen adaptation, font adaptation, get screen information | 2025-06-23T15:34:53Z |
+| 95 | [isar](https://github.com/isar/isar) | 4012 | 593 | Dart | 173 | Extremely fast, easy to use, and fully async NoSQL database for Flutter | 2025-06-14T08:12:25Z |
 | 96 | [flutter-folio](https://github.com/gskinnerTeam/flutter-folio) | 3929 | 775 | Dart | 38 | A platform adaptive Flutter app for desktop, mobile and web. | 2022-08-30T18:51:58Z |
-| 97 | [kitchenowl](https://github.com/TomBursch/kitchenowl) | 3914 | 290 | Dart | 320 | KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook. | 2026-11-30T00:02:14Z |
-| 98 | [flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) | 3797 | 2173 | Dart | 124 | A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser window. | 2026-02-10T16:40:46Z |
+| 97 | [kitchenowl](https://github.com/TomBursch/kitchenowl) | 3914 | 291 | Dart | 321 | KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook. | 2026-11-30T00:02:14Z |
+| 98 | [flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) | 3798 | 2174 | Dart | 123 | A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser window. | 2026-02-10T16:40:46Z |
 | 99 | [flutter-ui-nice](https://github.com/FlutterOpen/flutter-ui-nice) | 3796 | 594 | Dart | 9 | More than 130+ pages in this beautiful app and more than 45 developers has contributed to it. | 2023-05-16T03:28:01Z |
 | 100 | [fluro](https://github.com/lukepighetti/fluro) | 3706 | 410 | Dart | 36 | Fluro is a Flutter routing library that adds flexible routing options like wildcards, named parameters and clear route definitions. | 2023-03-22T17:54:12Z |
 
