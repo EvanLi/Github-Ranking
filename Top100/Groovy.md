@@ -5,17 +5,17 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [gradle](https://github.com/gradle/gradle) | 18971 | 5258 | Groovy | 3283 | Adaptable, fast automation for all | 2026-12-05T22:37:00Z |
-| 2 | [devops-resources](https://github.com/bregman-arie/devops-resources) | 9750 | 2428 | Groovy | 16 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP | 2024-07-12T09:40:46Z |
-| 3 | [rundeck](https://github.com/rundeck/rundeck) | 6391 | 992 | Groovy | 25 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | 2026-12-06T01:27:54Z |
-| 4 | [groovy](https://github.com/apache/groovy) | 5499 | 1916 | Groovy | 0 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | 2026-12-06T03:56:56Z |
-| 5 | [pipeline-examples](https://github.com/jenkinsci/pipeline-examples) | 4281 | 3558 | Groovy | 0 | A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin | 2023-08-31T09:25:29Z |
+| 1 | [gradle](https://github.com/gradle/gradle) | 18972 | 5258 | Groovy | 3286 | Adaptable, fast automation for all | 2026-12-07T03:52:36Z |
+| 2 | [devops-resources](https://github.com/bregman-arie/devops-resources) | 9750 | 2429 | Groovy | 16 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP | 2024-07-12T09:40:46Z |
+| 3 | [rundeck](https://github.com/rundeck/rundeck) | 6391 | 992 | Groovy | 25 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | 2026-12-06T10:14:56Z |
+| 4 | [groovy](https://github.com/apache/groovy) | 5500 | 1916 | Groovy | 0 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | 2026-12-06T22:06:42Z |
+| 5 | [pipeline-examples](https://github.com/jenkinsci/pipeline-examples) | 4280 | 3557 | Groovy | 0 | A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin | 2023-08-31T09:25:29Z |
 | 6 | [gradle-versions-plugin](https://github.com/ben-manes/gradle-versions-plugin) | 4092 | 205 | Groovy | 51 | Gradle plugin to discover dependency updates | 2026-11-21T00:12:09Z |
 | 7 | [gradle_plugin_android_aspectjx](https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx) | 3948 | 569 | Groovy | 151 | A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file. | 2021-09-15T07:40:48Z |
-| 8 | [nextflow](https://github.com/nextflow-io/nextflow) | 3541 | 834 | Groovy | 311 | A workflow language for data-driven computational pipelines | 2026-12-05T09:48:20Z |
+| 8 | [nextflow](https://github.com/nextflow-io/nextflow) | 3543 | 833 | Groovy | 312 | A workflow language for data-driven computational pipelines | 2026-12-05T09:48:20Z |
 | 9 | [fat-aar-android](https://github.com/kezong/fat-aar-android) | 3283 | 702 | Groovy | 157 | A gradle plugin that merge dependencies into the final aar file works with AGP 3.+ | 2024-07-25T12:51:00Z |
-| 10 | [grails-core](https://github.com/apache/grails-core) | 2940 | 976 | Groovy | 894 | Grails - the Web Application Framework | 2026-12-06T03:58:49Z |
-| 11 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85734 | Groovy | 73 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
+| 10 | [grails-core](https://github.com/apache/grails-core) | 2940 | 976 | Groovy | 903 | Grails - the Web Application Framework | 2026-12-07T04:03:28Z |
+| 11 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85728 | Groovy | 73 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
 | 12 | [asgard](https://github.com/Netflix/asgard) | 2221 | 389 | Groovy | 0 | [Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments and cloud management in Amazon Web Services (AWS). Binary download: http://github.com/Netflix/asgard/releases | 2023-04-10T10:34:31Z |
 | 13 | [job-dsl-plugin](https://github.com/jenkinsci/job-dsl-plugin) | 1923 | 820 | Groovy | 171 | A Groovy DSL for Jenkins Jobs | 2026-12-05T15:23:47Z |
 | 14 | [protobuf-gradle-plugin](https://github.com/google/protobuf-gradle-plugin) | 1834 | 294 | Groovy | 83 | Protobuf Plugin for Gradle | 2026-11-26T05:07:27Z |
@@ -36,7 +36,7 @@
 | 29 | [docker-registry-ui](https://github.com/atcol/docker-registry-ui) | 891 | 146 | Groovy | 0 | A web frontend/UI for easy private/local Docker Registry integration | 2023-01-17T07:42:53Z |
 | 30 | [gradle-release](https://github.com/researchgate/gradle-release) | 890 | 218 | Groovy | 134 | gradle-release is a plugin for providing a Maven-like release process for projects using Gradle | 2026-10-24T13:21:00Z |
 | 31 | [gradle-test-logger-plugin](https://github.com/radarsh/gradle-test-logger-plugin) | 886 | 41 | Groovy | 24 | A Gradle plugin for printing beautiful logs on the console while running tests | 2026-03-15T23:57:23Z |
-| 32 | [docToolchain](https://github.com/docToolchain/docToolchain) | 878 | 242 | Groovy | 284 | a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation | 2026-11-28T20:21:29Z |
+| 32 | [docToolchain](https://github.com/docToolchain/docToolchain) | 879 | 242 | Groovy | 284 | a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation | 2026-11-28T20:21:29Z |
 | 33 | [gradle-node-plugin](https://github.com/srs/gradle-node-plugin) | 862 | 202 | Groovy | 172 | Gradle plugin for integrating NodeJS in your build. :rocket: | 2021-03-25T18:02:23Z |
 | 34 | [ansible-role-jenkins](https://github.com/geerlingguy/ansible-role-jenkins) | 851 | 756 | Groovy | 1 | Ansible Role - Jenkins CI | 2026-09-08T04:45:34Z |
 | 35 | [groovy-android-gradle-plugin](https://github.com/groovy/groovy-android-gradle-plugin) | 844 | 115 | Groovy | 5 | A Gradle plugin to support the Groovy language for building Android apps | 2020-03-23T17:05:12Z |
@@ -47,12 +47,12 @@
 | 40 | [okreplay](https://github.com/airbnb/okreplay) | 783 | 71 | Groovy | 19 | 📼 Record and replay OkHttp network interaction in your tests. | 2022-08-29T06:31:17Z |
 | 41 | [gogradle](https://github.com/gogradle/gogradle) | 768 | 90 | Groovy | 92 | A Gradle Plugin Providing Full Support for Go | 2021-10-11T18:44:58Z |
 | 42 | [AppJoint](https://github.com/PrototypeZ/AppJoint) | 761 | 118 | Groovy | 15 | 🔧 Cross module Android development made easy! | 2019-08-20T02:52:28Z |
-| 43 | [gradle-docker](https://github.com/palantir/gradle-docker) | 756 | 158 | Groovy | 115 | a Gradle plugin for orchestrating docker builds and pushes. | 2026-12-06T03:30:47Z |
+| 43 | [gradle-docker](https://github.com/palantir/gradle-docker) | 756 | 158 | Groovy | 115 | a Gradle plugin for orchestrating docker builds and pushes. | 2026-12-07T02:01:59Z |
 | 44 | [awesome-groovy](https://github.com/kdabir/awesome-groovy) | 745 | 101 | Groovy | 1 | A curated list of awesome groovy libraries, frameworks and resources | 2024-10-26T11:25:42Z |
 | 45 | [thymeleaf-layout-dialect](https://github.com/ultraq/thymeleaf-layout-dialect) | 744 | 109 | Groovy | 9 | A dialect for Thymeleaf that lets you build layouts and reusable templates in order to improve code reuse | 2026-03-25T03:45:01Z |
-| 46 | [jmh-gradle-plugin](https://github.com/melix/jmh-gradle-plugin) | 724 | 85 | Groovy | 81 | Integrates the JMH benchmarking framework with Gradle | 2026-10-29T13:12:25Z |
+| 46 | [jmh-gradle-plugin](https://github.com/melix/jmh-gradle-plugin) | 724 | 85 | Groovy | 81 | Integrates the JMH benchmarking framework with Gradle | 2026-12-07T01:56:06Z |
 | 47 | [Tinker_imitator](https://github.com/zzz40500/Tinker_imitator) | 720 | 102 | Groovy | 6 | (UNMAINTAINED)微信热更新方案实践 | 2017-02-07T03:40:40Z |
-| 48 | [skills-service](https://github.com/NationalSecurityAgency/skills-service) | 712 | 139 | Groovy | 178 | SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. | 2026-12-06T00:49:30Z |
+| 48 | [skills-service](https://github.com/NationalSecurityAgency/skills-service) | 712 | 140 | Groovy | 178 | SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. | 2026-12-06T00:49:30Z |
 | 49 | [hibeaver](https://github.com/hydraxman/hibeaver) | 708 | 93 | Groovy | 14 | HiBeaver is a gradle plugin for java byte code manipulation and AOP design by modifying project byte code during build of the package, or modifying byte code within Jar independently. | 2026-01-30T10:46:41Z |
 | 50 | [plugins](https://github.com/ihub-pub/plugins) | 703 | 13 | Groovy | 0 | A set of Gradle plugins that greatly simplify project management / 一套极大简化项目管理的Gradle插件集 | 2026-11-27T15:59:22Z |
 | 51 | [lint-cleaner-plugin](https://github.com/marcoRS/lint-cleaner-plugin) | 700 | 102 | Groovy | 9 | A Gradle Plugin that removes unused resources in Android projects. | 2019-02-04T00:08:29Z |
@@ -62,8 +62,8 @@
 | 55 | [gradle-node-plugin](https://github.com/node-gradle/gradle-node-plugin) | 678 | 122 | Groovy | 96 | Gradle plugin for integrating NodeJS in your build. :rocket: | 2026-12-01T21:27:42Z |
 | 56 | [gretty](https://github.com/akhikhl/gretty) | 648 | 179 | Groovy | 229 | Advanced gradle plugin for running web-apps on jetty and tomcat. | 2023-12-28T03:56:50Z |
 | 57 | [gradle-docker](https://github.com/Transmode/gradle-docker) | 648 | 134 | Groovy | 76 | A Gradle plugin to build Docker images from the build script. | 2020-08-20T11:48:11Z |
-| 58 | [axion-release-plugin](https://github.com/allegro/axion-release-plugin) | 642 | 164 | Groovy | 72 | Gradle release & version management plugin. | 2026-11-30T13:52:42Z |
-| 59 | [dict_uk](https://github.com/brown-uk/dict_uk) | 640 | 77 | Groovy | 37 | Project to generate POS tag dictionary for Ukrainian language | 2026-11-09T22:50:23Z |
+| 58 | [axion-release-plugin](https://github.com/allegro/axion-release-plugin) | 643 | 164 | Groovy | 72 | Gradle release & version management plugin. | 2026-11-30T13:52:42Z |
+| 59 | [dict_uk](https://github.com/brown-uk/dict_uk) | 640 | 77 | Groovy | 37 | Project to generate POS tag dictionary for Ukrainian language | 2026-12-06T17:16:20Z |
 | 60 | [lazybones](https://github.com/pledbrook/lazybones) | 616 | 101 | Groovy | 52 | A simple project creation tool that uses packaged project templates. | 2020-10-13T10:40:55Z |
 | 61 | [aem-project-archetype](https://github.com/adobe/aem-project-archetype) | 597 | 425 | Groovy | 132 | Maven template to create best-practice websites on AEM. | 2026-11-25T05:53:41Z |
 | 62 | [DevOps](https://github.com/dqzboy/DevOps) | 584 | 76 | Groovy | 0 | DevOps. Make the project development and release simpler, easier and more efficient. | 2024-07-09T10:53:30Z |
