@@ -5,49 +5,49 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [pandoc](https://github.com/jgm/pandoc) | 47327 | 4096 | Haskell | 971 | Universal markup converter | 2026-12-19T20:27:19Z |
-| 2 | [shellcheck](https://github.com/koalaman/shellcheck) | 40500 | 1996 | Haskell | 1025 | ShellCheck, a static analysis tool for shell scripts | 2026-12-09T15:10:54Z |
-| 3 | [postgrest](https://github.com/PostgREST/postgrest) | 27800 | 1252 | Haskell | 336 | REST API for any Postgres database | 2026-12-18T21:03:11Z |
-| 4 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19921 | 1296 | Haskell | 742 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱! | 2026-12-19T23:38:04Z |
-| 5 | [hadolint](https://github.com/hadolint/hadolint) | 12589 | 523 | Haskell | 168 | Dockerfile linter, validate inline bash, written in Haskell | 2026-12-18T18:23:37Z |
+| 1 | [pandoc](https://github.com/jgm/pandoc) | 47332 | 4097 | Haskell | 975 | Universal markup converter | 2026-12-21T03:01:56Z |
+| 2 | [shellcheck](https://github.com/koalaman/shellcheck) | 40510 | 1998 | Haskell | 1027 | ShellCheck, a static analysis tool for shell scripts | 2026-12-09T15:10:54Z |
+| 3 | [postgrest](https://github.com/PostgREST/postgrest) | 27800 | 1252 | Haskell | 336 | REST API for any Postgres database | 2026-12-20T17:19:45Z |
+| 4 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19926 | 1296 | Haskell | 742 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱! | 2026-12-20T22:56:16Z |
+| 5 | [hadolint](https://github.com/hadolint/hadolint) | 12592 | 523 | Haskell | 168 | Dockerfile linter, validate inline bash, written in Haskell | 2026-12-18T18:23:37Z |
 | 6 | [semantic](https://github.com/github/semantic) | 9040 | 467 | Haskell | 0 | Parsing, analyzing, and comparing source code across many languages | 2025-04-01T16:36:44Z |
 | 7 | [purescript](https://github.com/purescript/purescript) | 8942 | 576 | Haskell | 280 | A strongly-typed language that compiles to JavaScript | 2026-11-15T21:27:54Z |
 | 8 | [compiler](https://github.com/elm/compiler) | 7967 | 693 | Haskell | 284 | Compiler for Elm, a functional language for reliable webapps. | 2026-12-07T15:26:42Z |
-| 9 | [unison](https://github.com/unisonweb/unison) | 6840 | 316 | Haskell | 20 | A friendly programming language from the future | 2026-12-19T18:02:32Z |
-| 10 | [Carp](https://github.com/carp-lang/Carp) | 6131 | 190 | Haskell | 131 | A statically typed lisp, without a GC, for real-time applications. | 2026-11-04T12:50:50Z |
+| 9 | [unison](https://github.com/unisonweb/unison) | 6843 | 316 | Haskell | 20 | A friendly programming language from the future | 2026-12-21T03:17:06Z |
+| 10 | [Carp](https://github.com/carp-lang/Carp) | 6133 | 191 | Haskell | 131 | A statically typed lisp, without a GC, for real-time applications. | 2026-11-04T12:50:50Z |
 | 11 | [ihp](https://github.com/digitallyinduced/ihp) | 5396 | 226 | Haskell | 222 | 🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and programmer happiness | 2026-12-09T15:39:41Z |
-| 12 | [kmonad](https://github.com/kmonad/kmonad) | 5108 | 344 | Haskell | 196 | An advanced keyboard manager | 2026-06-15T12:11:35Z |
-| 13 | [hledger](https://github.com/hledgerorg/hledger) | 4866 | 437 | Haskell | 277 | Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. | 2026-12-19T20:46:03Z |
+| 12 | [kmonad](https://github.com/kmonad/kmonad) | 5109 | 344 | Haskell | 196 | An advanced keyboard manager | 2026-06-15T12:11:35Z |
+| 13 | [hledger](https://github.com/hledgerorg/hledger) | 4868 | 437 | Haskell | 275 | Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. | 2026-12-20T19:43:15Z |
 | 14 | [Haxl](https://github.com/meta/Haxl) | 4370 | 307 | Haskell | 4 | A Haskell library that simplifies access to remote data, such as databases or web-based services.  | 2026-03-15T22:04:40Z |
 | 15 | [duckling](https://github.com/meta/duckling) | 4330 | 737 | Haskell | 125 | Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings. | 2026-03-15T21:59:35Z |
 | 16 | [fp-course](https://github.com/system-f/fp-course) | 4243 | 1193 | Haskell | 15 | Functional Programming Course | 2025-10-07T10:56:27Z |
 | 17 | [stack](https://github.com/commercialhaskell/stack) | 4090 | 857 | Haskell | 603 | The Haskell Tool Stack | 2026-11-25T23:40:43Z |
-| 18 | [Kind](https://github.com/HigherOrderCO/Kind) | 3768 | 153 | Haskell | 3 | A modern proof language | 2025-01-22T16:54:12Z |
+| 18 | [Kind](https://github.com/HigherOrderCO/Kind) | 3769 | 153 | Haskell | 3 | A modern proof language | 2025-01-22T16:54:12Z |
 | 19 | [cardano-sl](https://github.com/input-output-hk/cardano-sl) | 3734 | 606 | Haskell | 184 | Cryptographic currency implementing Ouroboros PoS protocol | 2020-07-30T15:22:04Z |
-| 20 | [xmonad](https://github.com/xmonad/xmonad) | 3621 | 303 | Haskell | 49 | The core of xmonad, a small but functional ICCCM-compliant tiling window manager | 2026-12-13T06:37:36Z |
+| 20 | [xmonad](https://github.com/xmonad/xmonad) | 3622 | 303 | Haskell | 49 | The core of xmonad, a small but functional ICCCM-compliant tiling window manager | 2026-12-13T06:37:36Z |
 | 21 | [Idris-dev](https://github.com/idris-lang/Idris-dev) | 3476 | 631 | Haskell | 690 | A Dependently Typed Functional Programming Language | 2025-02-17T14:08:47Z |
-| 22 | [xdg-ninja](https://github.com/b3nj5m1n/xdg-ninja) | 3431 | 200 | Haskell | 63 | A shell script which checks your $HOME for unwanted files and directories. | 2026-10-04T11:02:39Z |
-| 23 | [ghc](https://github.com/ghc/ghc) | 3290 | 748 | Haskell | 0 | Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.haskell.org/ghc/ghc). First time contributors are encouraged to get started with the newcomers info (https://gitlab.haskell.org/ghc/ghc/wikis/contributing). | 2026-12-20T01:31:34Z |
+| 22 | [xdg-ninja](https://github.com/b3nj5m1n/xdg-ninja) | 3432 | 200 | Haskell | 64 | A shell script which checks your $HOME for unwanted files and directories. | 2026-10-04T11:02:39Z |
+| 23 | [ghc](https://github.com/ghc/ghc) | 3290 | 748 | Haskell | 0 | Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.haskell.org/ghc/ghc). First time contributors are encouraged to get started with the newcomers info (https://gitlab.haskell.org/ghc/ghc/wikis/contributing). | 2026-12-21T03:22:04Z |
 | 24 | [Simula](https://github.com/SimulaVR/Simula) | 3216 | 114 | Haskell | 68 | Linux VR Desktop | 2026-12-16T19:21:03Z |
 | 25 | [echidna](https://github.com/crytic/echidna) | 3214 | 446 | Haskell | 73 | Ethereum smart contract fuzzer | 2026-12-16T22:06:30Z |
-| 26 | [cardano-node](https://github.com/IntersectMBO/cardano-node) | 3172 | 760 | Haskell | 31 | The core component that is used to participate in a Cardano decentralised blockchain. | 2026-12-20T00:04:14Z |
-| 27 | [agda](https://github.com/agda/agda) | 3005 | 441 | Haskell | 967 | Agda is a dependently typed programming language / interactive theorem prover. | 2026-12-19T07:54:58Z |
-| 28 | [haskell-language-server](https://github.com/haskell/haskell-language-server) | 2968 | 480 | Haskell | 489 | Official Haskell IDE support via the language server protocol (LSP) | 2026-12-19T12:40:03Z |
+| 26 | [cardano-node](https://github.com/IntersectMBO/cardano-node) | 3172 | 761 | Haskell | 31 | The core component that is used to participate in a Cardano decentralised blockchain. | 2026-12-20T22:24:25Z |
+| 27 | [agda](https://github.com/agda/agda) | 3005 | 442 | Haskell | 969 | Agda is a dependently typed programming language / interactive theorem prover. | 2026-12-19T07:54:58Z |
+| 28 | [haskell-language-server](https://github.com/haskell/haskell-language-server) | 2968 | 481 | Haskell | 489 | Official Haskell IDE support via the language server protocol (LSP) | 2026-12-19T12:40:03Z |
 | 29 | [hakyll](https://github.com/jaspervdj/hakyll) | 2881 | 428 | Haskell | 104 | A static website compiler library in Haskell | 2026-12-17T19:26:49Z |
 | 30 | [Tidal](https://github.com/tidalcycles/Tidal) | 2845 | 269 | Haskell | 107 | Pattern language | 2025-06-13T19:22:15Z |
-| 31 | [futhark](https://github.com/diku-dk/futhark) | 2827 | 219 | Haskell | 62 | :boom::computer::boom: A data-parallel functional programming language | 2026-12-19T21:55:47Z |
-| 32 | [wire-server](https://github.com/wireapp/wire-server) | 2787 | 335 | Haskell | 52 | 🇪🇺 Wire back-end services | 2026-12-18T22:43:15Z |
+| 31 | [futhark](https://github.com/diku-dk/futhark) | 2827 | 219 | Haskell | 62 | :boom::computer::boom: A data-parallel functional programming language | 2026-12-20T22:20:39Z |
+| 32 | [wire-server](https://github.com/wireapp/wire-server) | 2787 | 335 | Haskell | 52 | 🇪🇺 Wire back-end services | 2026-12-20T18:31:26Z |
 | 33 | [patat](https://github.com/jaspervdj/patat) | 2753 | 66 | Haskell | 20 | Terminal-based presentations using Pandoc | 2026-06-25T17:50:39Z |
 | 34 | [yesod](https://github.com/yesodweb/yesod) | 2730 | 388 | Haskell | 117 | A RESTful Haskell web framework built on WAI. | 2026-12-14T12:56:53Z |
 | 35 | [Functional-Programming](https://github.com/caiorss/Functional-Programming) | 2691 | 155 | Haskell | 5 | Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python | 2019-08-06T22:00:55Z |
 | 36 | [wiwinwlh](https://github.com/sdiehl/wiwinwlh) | 2666 | 241 | Haskell | 0 | What I Wish I Knew When Learning Haskell | 2025-09-13T07:49:50Z |
 | 37 | [eta](https://github.com/typelead/eta) | 2639 | 144 | Haskell | 238 | The Eta Programming Language, a dialect of Haskell on the JVM | 2022-07-31T17:14:19Z |
 | 38 | [ghcjs](https://github.com/ghcjs/ghcjs) | 2615 | 184 | Haskell | 280 | Haskell to JavaScript compiler, based on GHC | 2023-01-21T23:46:36Z |
-| 39 | [nammayatri](https://github.com/nammayatri/nammayatri) | 2601 | 418 | Haskell | 1206 | A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India. | 2026-12-19T18:48:13Z |
-| 40 | [miso](https://github.com/dmjio/miso) | 2455 | 173 | Haskell | 10 | :ramen: A tasty Haskell web and mobile framework | 2026-12-18T23:02:50Z |
+| 39 | [nammayatri](https://github.com/nammayatri/nammayatri) | 2602 | 418 | Haskell | 1206 | A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India. | 2026-12-20T19:48:30Z |
+| 40 | [miso](https://github.com/dmjio/miso) | 2455 | 173 | Haskell | 10 | :ramen: A tasty Haskell web and mobile framework | 2026-12-21T03:43:58Z |
 | 41 | [haskell-ide-engine](https://github.com/haskell/haskell-ide-engine) | 2348 | 203 | Haskell | 294 | The engine for haskell ide-integration. Not an IDE | 2020-12-23T06:21:46Z |
-| 42 | [gitit](https://github.com/jgm/gitit) | 2284 | 232 | Haskell | 189 | A wiki using HAppS, pandoc, and git | 2026-11-14T21:58:19Z |
-| 43 | [monoscope](https://github.com/monoscope-tech/monoscope) | 2252 | 96 | Haskell | 9 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs. | 2026-12-20T03:48:00Z |
+| 42 | [gitit](https://github.com/jgm/gitit) | 2285 | 232 | Haskell | 189 | A wiki using HAppS, pandoc, and git | 2026-11-14T21:58:19Z |
+| 43 | [monoscope](https://github.com/monoscope-tech/monoscope) | 2257 | 96 | Haskell | 9 | Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs. | 2026-12-21T04:02:06Z |
 | 44 | [corrode](https://github.com/jameysharp/corrode) | 2185 | 117 | Haskell | 65 | C to Rust translator | 2019-03-10T01:48:47Z |
 | 45 | [dapptools](https://github.com/dapphub/dapptools) | 2118 | 322 | Haskell | 145 | Dapp, Seth, Hevm, and more | 2025-02-25T19:28:22Z |
 | 46 | [lens](https://github.com/ekmett/lens) | 2108 | 274 | Haskell | 74 | Lenses, Folds, and Traversals - Join us on web.libera.chat #haskell-lens | 2026-12-17T14:11:56Z |
@@ -60,47 +60,47 @@
 | 53 | [taskell](https://github.com/smallhadroncollider/taskell) | 1779 | 74 | Haskell | 0 | Command-line Kanban board/task manager with support for Trello boards and GitHub projects | 2023-10-03T06:57:40Z |
 | 54 | [zsh-git-prompt](https://github.com/olivierverdier/zsh-git-prompt) | 1777 | 390 | Haskell | 35 | Informative git prompt for zsh | 2023-11-08T03:54:12Z |
 | 55 | [scotty](https://github.com/scotty-web/scotty) | 1775 | 135 | Haskell | 27 | Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository) | 2026-06-26T10:50:49Z |
-| 56 | [cabal](https://github.com/haskell/cabal) | 1757 | 777 | Haskell | 1859 | Official upstream development repository for Cabal and cabal-install | 2026-12-20T02:32:11Z |
-| 57 | [nix-output-monitor](https://github.com/maralorn/nix-output-monitor) | 1752 | 62 | Haskell | 106 | Pipe your nix-build output through the nix-output-monitor a.k.a nom to get additional information while building. | 2026-11-17T17:02:53Z |
+| 56 | [cabal](https://github.com/haskell/cabal) | 1758 | 777 | Haskell | 1856 | Official upstream development repository for Cabal and cabal-install | 2026-12-21T03:23:51Z |
+| 57 | [nix-output-monitor](https://github.com/maralorn/nix-output-monitor) | 1753 | 62 | Haskell | 106 | Pipe your nix-build output through the nix-output-monitor a.k.a nom to get additional information while building. | 2026-11-17T17:02:53Z |
 | 58 | [brick](https://github.com/jtdaugherty/brick) | 1747 | 179 | Haskell | 3 | A declarative Unix terminal UI library written in Haskell | 2026-12-15T21:19:11Z |
 | 59 | [dex-lang](https://github.com/google-research/dex-lang) | 1711 | 117 | Haskell | 105 | Research language for array processing in the Haskell/ML family | 2026-01-05T14:37:26Z |
-| 60 | [nixfmt](https://github.com/NixOS/nixfmt) | 1652 | 79 | Haskell | 20 | The official formatter for Nix code | 2026-12-15T17:23:27Z |
+| 60 | [nixfmt](https://github.com/NixOS/nixfmt) | 1653 | 79 | Haskell | 20 | The official formatter for Nix code | 2026-12-15T17:23:27Z |
 | 61 | [HLearn](https://github.com/mikeizbicki/HLearn) | 1645 | 134 | Haskell | 22 | Homomorphic machine learning | 2016-05-29T16:51:53Z |
-| 62 | [clash-compiler](https://github.com/clash-lang/clash-compiler) | 1644 | 174 | Haskell | 379 | Haskell to VHDL/Verilog/SystemVerilog compiler | 2026-12-19T11:35:11Z |
-| 63 | [plutus](https://github.com/IntersectMBO/plutus) | 1636 | 502 | Haskell | 175 | The Plutus language implementation and tools | 2026-12-19T21:12:20Z |
+| 62 | [clash-compiler](https://github.com/clash-lang/clash-compiler) | 1644 | 174 | Haskell | 380 | Haskell to VHDL/Verilog/SystemVerilog compiler | 2026-12-20T20:09:37Z |
+| 63 | [plutus](https://github.com/IntersectMBO/plutus) | 1636 | 502 | Haskell | 175 | The Plutus language implementation and tools | 2026-12-21T03:41:40Z |
 | 64 | [hlint](https://github.com/ndmitchell/hlint) | 1621 | 217 | Haskell | 278 | Haskell source code suggestions | 2026-12-13T01:07:49Z |
 | 65 | [haskell](https://github.com/tensorflow/haskell) | 1601 | 195 | Haskell | 37 | Haskell bindings for TensorFlow | 2024-08-15T15:09:36Z |
 | 66 | [real-world-haskell-cn](https://github.com/huangzworks/real-world-haskell-cn) | 1570 | 225 | Haskell | 16 | 《Real World Haskell》中文翻译项目 | 2022-02-14T13:35:16Z |
-| 67 | [neuron](https://github.com/srid/neuron) | 1563 | 145 | Haskell | 22 | Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote) | 2026-09-28T19:53:33Z |
+| 67 | [neuron](https://github.com/srid/neuron) | 1564 | 145 | Haskell | 22 | Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote) | 2026-09-28T19:53:33Z |
 | 68 | [course-plan](https://github.com/haskell-beginners-2022/course-plan) | 1563 | 64 | Haskell | 0 | 📜 Haskell course info, plan, video lectures, slides | 2023-07-09T14:01:05Z |
 | 69 | [yi](https://github.com/yi-editor/yi) | 1553 | 196 | Haskell | 206 | The Haskell-Scriptable Editor | 2024-11-01T13:05:53Z |
 | 70 | [greenclip](https://github.com/erebe/greenclip) | 1538 | 38 | Haskell | 0 | Simple clipboard manager to be integrated with rofi - Static binary available | 2025-03-22T21:05:18Z |
 | 71 | [fossa-cli](https://github.com/fossas/fossa-cli) | 1537 | 209 | Haskell | 0 | Fast, portable and reliable dependency analysis for any codebase.  Supports license & vulnerability scanning for large monoliths.  Language-agnostic; integrates with 20+ build systems. | 2026-12-18T23:44:33Z |
-| 72 | [reanimate](https://github.com/reanimate/reanimate) | 1528 | 106 | Haskell | 25 | Haskell library for building declarative animations based on SVG graphics | 2025-02-06T18:32:33Z |
+| 72 | [reanimate](https://github.com/reanimate/reanimate) | 1529 | 106 | Haskell | 25 | Haskell library for building declarative animations based on SVG graphics | 2025-02-06T18:32:33Z |
 | 73 | [haste-compiler](https://github.com/valderman/haste-compiler) | 1473 | 105 | Haskell | 63 | A GHC-based Haskell to JavaScript compiler | 2019-03-17T10:49:58Z |
 | 74 | [gifcurry](https://github.com/lettier/gifcurry) | 1459 | 60 | Haskell | 40 | 😎 The open-source, Haskell-built video editor for GIF makers. | 2021-08-13T16:19:41Z |
 | 75 | [grenade](https://github.com/HuwCampbell/grenade) | 1449 | 81 | Haskell | 18 | Deep Learning in Haskell | 2023-12-08T21:23:07Z |
 | 76 | [haskell-trainings](https://github.com/google/haskell-trainings) | 1408 | 110 | Haskell | 4 | Haskell 101 and 102: slides and codelabs | 2023-04-10T00:27:48Z |
 | 77 | [plutus-pioneer-program](https://github.com/input-output-hk/plutus-pioneer-program) | 1361 | 987 | Haskell | 4 | This repository hosts the lectures of the Plutus Pioneers Program. This program is a training course that the IOG Education Team provides to recruit and train software developers in Plutus, the native smart contract language for the Cardano ecosystem. | 2026-10-27T22:56:09Z |
-| 78 | [liquidhaskell](https://github.com/ucsd-progsys/liquidhaskell) | 1349 | 174 | Haskell | 449 | Liquid Types For Haskell | 2026-12-19T23:17:07Z |
+| 78 | [liquidhaskell](https://github.com/ucsd-progsys/liquidhaskell) | 1350 | 175 | Haskell | 449 | Liquid Types For Haskell | 2026-12-21T01:48:03Z |
 | 79 | [elm-format](https://github.com/avh4/elm-format) | 1336 | 149 | Haskell | 220 | elm-format formats Elm source code according to a standard set of rules based on the official Elm Style Guide | 2025-06-19T02:56:33Z |
 | 80 | [aeson](https://github.com/haskell/aeson) | 1308 | 344 | Haskell | 68 | A fast Haskell JSON library | 2026-12-14T19:55:52Z |
 | 81 | [articles](https://github.com/quchen/articles) | 1308 | 89 | Haskell | 0 | Miscellaneous articles. The readme is the table of contents. | 2023-07-12T09:28:11Z |
 | 82 | [fay](https://github.com/faylang/fay) | 1285 | 86 | Haskell | 22 | A proper subset of Haskell that compiles to JavaScript | 2021-06-09T15:10:00Z |
 | 83 | [codeworld](https://github.com/google/codeworld) | 1275 | 202 | Haskell | 303 | Educational computer programming environment using Haskell | 2026-11-13T13:49:35Z |
-| 84 | [cryptol](https://github.com/GaloisInc/cryptol) | 1232 | 131 | Haskell | 250 | Cryptol: The Language of Cryptography | 2026-12-10T19:10:46Z |
+| 84 | [cryptol](https://github.com/GaloisInc/cryptol) | 1233 | 131 | Haskell | 250 | Cryptol: The Language of Cryptography | 2026-12-10T19:10:46Z |
 | 85 | [developers-roadmap](https://github.com/fullstack-development/developers-roadmap) | 1222 | 255 | Haskell | 51 | How to learn front-end or back-end development | 2025-08-26T02:02:21Z |
 | 86 | [hasktorch](https://github.com/hasktorch/hasktorch) | 1219 | 129 | Haskell | 72 | Tensors and neural networks in Haskell | 2026-12-17T01:11:43Z |
 | 87 | [ghcid](https://github.com/ndmitchell/ghcid) | 1205 | 118 | Haskell | 111 | Very low feature GHCi based IDE | 2026-10-31T07:50:11Z |
 | 88 | [kitten](https://github.com/evincarofautumn/kitten) | 1178 | 41 | Haskell | 65 | A statically typed concatenative systems programming language. | 2023-04-10T00:10:33Z |
 | 89 | [matterhorn](https://github.com/matterhorn-chat/matterhorn) | 1169 | 83 | Haskell | 23 | A feature-rich Unix terminal client for the Mattermost chat system | 2026-12-18T18:39:17Z |
-| 90 | [bsc](https://github.com/B-Lang-org/bsc) | 1159 | 193 | Haskell | 250 | Bluespec Compiler (BSC) | 2026-12-16T21:27:34Z |
-| 91 | [cachix](https://github.com/cachix/cachix) | 1148 | 59 | Haskell | 115 | Command line client for Cachix | 2026-12-17T15:16:10Z |
+| 90 | [bsc](https://github.com/B-Lang-org/bsc) | 1160 | 193 | Haskell | 250 | Bluespec Compiler (BSC) | 2026-12-20T22:07:54Z |
+| 91 | [cachix](https://github.com/cachix/cachix) | 1148 | 60 | Haskell | 115 | Command line client for Cachix | 2026-12-17T15:16:10Z |
 | 92 | [haskell-must-watch](https://github.com/hzlmn/haskell-must-watch) | 1141 | 55 | Haskell | 0 | Huge list of  videos, talks, courses for Haskell programming language. | 2017-10-17T13:24:26Z |
-| 93 | [reflex](https://github.com/reflex-frp/reflex) | 1117 | 150 | Haskell | 78 | Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events and time-varying values to describe interactive systems as pure functions. Just like other pure functional code, functional reactive code is easier to get right on the first try, maintain, and reuse. | 2026-12-19T23:09:42Z |
+| 93 | [reflex](https://github.com/reflex-frp/reflex) | 1117 | 150 | Haskell | 79 | Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events and time-varying values to describe interactive systems as pure functions. Just like other pure functional code, functional reactive code is easier to get right on the first try, maintain, and reuse. | 2026-12-20T08:28:46Z |
 | 94 | [software-design-in-haskell](https://github.com/graninas/software-design-in-haskell) | 1115 | 69 | Haskell | 4 | Software Design in Haskell. A structured set of materials. How to build real-world applications in Haskell. | 2024-12-18T11:27:13Z |
 | 95 | [nix-tree](https://github.com/utdemir/nix-tree) | 1095 | 22 | Haskell | 17 | Interactively browse dependency graphs of Nix derivations. | 2026-12-01T15:09:59Z |
-| 96 | [grin](https://github.com/grin-compiler/grin) | 1089 | 41 | Haskell | 26 | GRIN is a compiler back-end for lazy and strict functional languages with whole program optimization support. | 2026-12-15T23:51:26Z |
+| 96 | [grin](https://github.com/grin-compiler/grin) | 1089 | 42 | Haskell | 26 | GRIN is a compiler back-end for lazy and strict functional languages with whole program optimization support. | 2026-12-15T23:51:26Z |
 | 97 | [ormolu](https://github.com/tweag/ormolu) | 1079 | 91 | Haskell | 52 | A formatter for Haskell source code | 2026-12-15T08:02:20Z |
 | 98 | [pandoc-crossref](https://github.com/lierdakil/pandoc-crossref) | 1079 | 82 | Haskell | 93 | Pandoc filter for cross-references | 2026-12-19T17:15:39Z |
 | 99 | [polysemy](https://github.com/polysemy-research/polysemy) | 1078 | 84 | Haskell | 45 | :gemini: higher-order, no-boilerplate monads | 2026-10-10T21:41:40Z |
