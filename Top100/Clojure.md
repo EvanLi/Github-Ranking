@@ -5,27 +5,27 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [FiraCode](https://github.com/tonsky/FiraCode) | 82258 | 3191 | Clojure | 420 | Free monospaced font with programming ligatures | 2026-11-30T21:03:00Z |
-| 2 | [penpot](https://github.com/penpot/penpot) | 63775 | 4597 | Clojure | 814 | Penpot: The open-source design platform for Product teams that need scalable collaboration. | 2026-12-26T00:05:32Z |
-| 3 | [metabase](https://github.com/metabase/metabase) | 51124 | 7180 | Clojure | 3934 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | 2026-12-26T02:42:00Z |
-| 4 | [logseq](https://github.com/logseq/logseq) | 46068 | 2934 | Clojure | 775 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | 2026-12-26T03:58:10Z |
+| 1 | [FiraCode](https://github.com/tonsky/FiraCode) | 82257 | 3190 | Clojure | 420 | Free monospaced font with programming ligatures | 2026-11-30T21:03:00Z |
+| 2 | [penpot](https://github.com/penpot/penpot) | 63806 | 4604 | Clojure | 817 | Penpot: The open-source design platform for Product teams that need scalable collaboration. | 2026-12-26T13:15:42Z |
+| 3 | [metabase](https://github.com/metabase/metabase) | 51139 | 7180 | Clojure | 3934 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | 2026-12-26T23:25:12Z |
+| 4 | [logseq](https://github.com/logseq/logseq) | 46087 | 2935 | Clojure | 774 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | 2026-12-27T03:59:38Z |
 | 5 | [LightTable](https://github.com/LightTable/LightTable) | 11679 | 909 | Clojure | 164 | The Light Table IDE ⛺ | 2022-06-17T00:20:21Z |
-| 6 | [clojurescript](https://github.com/clojure/clojurescript) | 9396 | 788 | Clojure | 0 | Clojure to JS compiler | 2026-12-25T03:33:07Z |
+| 6 | [clojurescript](https://github.com/clojure/clojurescript) | 9396 | 788 | Clojure | 0 | Clojure to JS compiler | 2026-12-26T18:50:20Z |
 | 7 | [jepsen](https://github.com/jepsen-io/jepsen) | 7633 | 758 | Clojure | 67 | A framework for distributed systems verification, with fault injection | 2026-12-23T00:28:34Z |
 | 8 | [leiningen](https://github.com/technomancy/leiningen) | 7287 | 1549 | Clojure | 0 | Moved to Codeberg; this is a temporary convenience mirror | 2026-12-02T19:04:40Z |
 | 9 | [om](https://github.com/omcljs/om) | 6612 | 351 | Clojure | 69 | ClojureScript interface to Facebook's React | 2020-08-17T12:30:25Z |
-| 10 | [athens](https://github.com/athensresearch/athens) | 6297 | 394 | Clojure | 295 | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | 2023-02-03T12:32:15Z |
+| 10 | [athens](https://github.com/athensresearch/athens) | 6296 | 395 | Clojure | 295 | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | 2023-02-03T12:32:15Z |
 | 11 | [overtone](https://github.com/overtone/overtone) | 6246 | 454 | Clojure | 93 | Collaborative Programmable Music  | 2026-01-24T09:04:34Z |
 | 12 | [datascript](https://github.com/tonsky/datascript) | 5802 | 319 | Clojure | 65 | Immutable database and Datalog query engine for Clojure, ClojureScript and JS | 2026-08-15T16:29:25Z |
 | 13 | [re-frame](https://github.com/day8/re-frame) | 5543 | 709 | Clojure | 18 | A ClojureScript framework for building user interfaces, leveraging React | 2026-05-05T15:55:07Z |
 | 14 | [reagent](https://github.com/reagent-project/reagent) | 4900 | 413 | Clojure | 11 | A minimalistic ClojureScript interface to React.js | 2026-12-21T15:35:39Z |
-| 15 | [babashka](https://github.com/babashka/babashka) | 4667 | 290 | Clojure | 25 | Native, fast starting Clojure interpreter for scripting | 2026-12-25T23:30:07Z |
-| 16 | [riemann](https://github.com/riemann/riemann) | 4267 | 501 | Clojure | 28 | A network event stream processing system, in Clojure. | 2026-12-04T02:05:04Z |
-| 17 | [swarm-forge](https://github.com/unclebob/swarm-forge) | 4135 | 410 | Clojure | 28 | A simple tool for coordinating several AI agents. | 2026-09-07T14:45:22Z |
-| 18 | [compojure](https://github.com/weavejester/compojure) | 4116 | 259 | Clojure | 5 | A concise routing library for Ring/Clojure | 2026-12-17T15:55:00Z |
-| 19 | [status-legacy](https://github.com/status-im/status-legacy) | 4018 | 984 | Clojure | 443 | a free (libre) open source, mobile OS for Ethereum | 2026-07-22T12:43:42Z |
+| 15 | [babashka](https://github.com/babashka/babashka) | 4669 | 291 | Clojure | 26 | Native, fast starting Clojure interpreter for scripting | 2026-12-26T10:15:27Z |
+| 16 | [riemann](https://github.com/riemann/riemann) | 4268 | 500 | Clojure | 28 | A network event stream processing system, in Clojure. | 2026-12-04T02:05:04Z |
+| 17 | [swarm-forge](https://github.com/unclebob/swarm-forge) | 4138 | 410 | Clojure | 28 | A simple tool for coordinating several AI agents. | 2026-09-07T14:45:22Z |
+| 18 | [compojure](https://github.com/weavejester/compojure) | 4115 | 259 | Clojure | 5 | A concise routing library for Ring/Clojure | 2026-12-17T15:55:00Z |
+| 19 | [status-legacy](https://github.com/status-im/status-legacy) | 4019 | 984 | Clojure | 443 | a free (libre) open source, mobile OS for Ethereum | 2026-07-22T12:43:42Z |
 | 20 | [ring](https://github.com/ring-clojure/ring) | 3895 | 528 | Clojure | 32 | Clojure HTTP server abstraction | 2026-11-10T14:22:38Z |
-| 21 | [maelstrom](https://github.com/jepsen-io/maelstrom) | 3803 | 216 | Clojure | 15 | A workbench for writing toy implementations of distributed systems. | 2026-07-10T12:13:06Z |
+| 21 | [maelstrom](https://github.com/jepsen-io/maelstrom) | 3805 | 216 | Clojure | 15 | A workbench for writing toy implementations of distributed systems. | 2026-07-10T12:13:06Z |
 | 22 | [clojure-koans](https://github.com/functional-koans/clojure-koans) | 3799 | 2122 | Clojure | 9 | A set of exercises for learning Clojure | 2024-05-28T20:23:52Z |
 | 23 | [icepick](https://github.com/frankiesardo/icepick) | 3713 | 202 | Clojure | 23 | Android Instance State made easy | 2021-05-26T07:01:41Z |
 | 24 | [swarmpit](https://github.com/swarmpit/swarmpit) | 3513 | 313 | Clojure | 169 | Lightweight AI-friendly Docker Swarm management | 2026-12-23T10:13:47Z |
@@ -34,14 +34,14 @@
 | 27 | [quil](https://github.com/quil/quil) | 3055 | 170 | Clojure | 43 | Main repo. Quil source code. | 2026-12-21T09:59:35Z |
 | 28 | [modern-cljs](https://github.com/magomimmo/modern-cljs) | 2909 | 277 | Clojure | 32 | A series of tutorials on ClojureScript | 2020-10-09T18:44:09Z |
 | 29 | [lein-figwheel](https://github.com/bhauman/lein-figwheel) | 2869 | 202 | Clojure | 91 | Figwheel builds your ClojureScript code and hot loads it into the browser as you are coding! | 2024-03-26T22:29:38Z |
-| 30 | [hiccup](https://github.com/weavejester/hiccup) | 2863 | 179 | Clojure | 23 | Fast library for rendering HTML in Clojure | 2025-06-19T14:59:18Z |
+| 30 | [hiccup](https://github.com/weavejester/hiccup) | 2864 | 179 | Clojure | 23 | Fast library for rendering HTML in Clojure | 2025-06-19T14:59:18Z |
 | 31 | [awesome-clojure](https://github.com/razum2um/awesome-clojure) | 2857 | 218 | Clojure | 0 | A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff | 2026-11-27T09:13:01Z |
 | 32 | [instaparse](https://github.com/Engelberg/instaparse) | 2840 | 152 | Clojure | 32 | None | 2026-12-19T09:27:16Z |
 | 33 | [pedestal](https://github.com/pedestal/pedestal) | 2786 | 316 | Clojure | 18 | The Pedestal Server-side Libraries | 2026-12-14T17:30:08Z |
 | 34 | [code-maat](https://github.com/adamtornhill/code-maat) | 2666 | 242 | Clojure | 11 | A command line tool to mine and analyze data from version-control systems | 2025-07-03T11:51:48Z |
 | 35 | [specter](https://github.com/redplanetlabs/specter) | 2628 | 103 | Clojure | 30 | Clojure(Script)'s missing piece | 2025-09-30T05:13:29Z |
 | 36 | [clojure-cookbook](https://github.com/clojure-cookbook/clojure-cookbook) | 2624 | 429 | Clojure | 34 | This is the home of O'Reilly's Clojure Cookbook - http://clojure-cookbook.com | 2024-01-12T10:11:30Z |
-| 37 | [aleph](https://github.com/clj-commons/aleph) | 2589 | 246 | Clojure | 44 | Asynchronous streaming communication for Clojure - web server, web client, and raw TCP/UDP | 2026-12-21T09:39:26Z |
+| 37 | [aleph](https://github.com/clj-commons/aleph) | 2591 | 246 | Clojure | 44 | Asynchronous streaming communication for Clojure - web server, web client, and raw TCP/UDP | 2026-12-21T09:39:26Z |
 | 38 | [schema](https://github.com/plumatic/schema) | 2466 | 252 | Clojure | 25 | Clojure(Script) library for declarative data description and validation | 2026-08-09T20:05:22Z |
 | 39 | [shadow-cljs](https://github.com/thheller/shadow-cljs) | 2409 | 194 | Clojure | 42 | ClojureScript compilation made easy | 2026-12-21T17:52:31Z |
 | 40 | [incanter](https://github.com/incanter/incanter) | 2246 | 282 | Clojure | 69 | Clojure-based, R-like statistical computing and graphics environment for the JVM | 2023-11-10T07:21:02Z |
@@ -50,29 +50,29 @@
 | 43 | [clerk](https://github.com/nextjournal/clerk) | 2097 | 89 | Clojure | 65 | ⚡️ Moldable Live Programming for Clojure | 2026-12-17T22:31:32Z |
 | 44 | [core.async](https://github.com/clojure/core.async) | 2057 | 215 | Clojure | 0 | Facilities for async programming and communication in Clojure | 2026-06-12T14:30:05Z |
 | 45 | [onyx](https://github.com/onyx-platform/onyx) | 2049 | 198 | Clojure | 80 | Distributed, masterless, high performance, fault tolerant data processing | 2026-09-12T07:08:58Z |
-| 46 | [honeysql](https://github.com/seancorfield/honeysql) | 1939 | 180 | Clojure | 2 | Turn Clojure data structures into SQL | 2026-12-25T17:47:46Z |
+| 46 | [honeysql](https://github.com/seancorfield/honeysql) | 1940 | 180 | Clojure | 2 | Turn Clojure data structures into SQL | 2026-12-25T17:47:46Z |
 | 47 | [transit-format](https://github.com/cognitect/transit-format) | 1927 | 37 | Clojure | 11 | A data interchange format. | 2026-02-24T15:12:46Z |
-| 48 | [datahike](https://github.com/replikativ/datahike) | 1894 | 120 | Clojure | 35 | Versioned, fast, distributed Datalog engine for everyone.  | 2026-12-26T03:53:09Z |
-| 49 | [clj-kondo](https://github.com/clj-kondo/clj-kondo) | 1877 | 312 | Clojure | 89 | Static analyzer and linter for Clojure code that sparks joy | 2026-12-25T22:01:23Z |
+| 48 | [datahike](https://github.com/replikativ/datahike) | 1894 | 120 | Clojure | 35 | Versioned, fast, distributed Datalog engine for everyone.  | 2026-12-27T03:15:25Z |
+| 49 | [clj-kondo](https://github.com/clj-kondo/clj-kondo) | 1878 | 312 | Clojure | 89 | Static analyzer and linter for Clojure code that sparks joy | 2026-12-25T22:01:23Z |
 | 50 | [lumo](https://github.com/anmonteiro/lumo) | 1871 | 82 | Clojure | 85 | Fast, cross-platform, standalone ClojureScript environment | 2022-05-16T17:17:30Z |
 | 51 | [lacinia](https://github.com/walmartlabs/lacinia) | 1861 | 166 | Clojure | 9 | GraphQL implementation in pure Clojure | 2026-11-23T03:49:15Z |
-| 52 | [clj-http](https://github.com/dakrone/clj-http) | 1827 | 408 | Clojure | 52 | An idiomatic clojure http client wrapping the apache client. Officially supported version. | 2026-07-30T22:13:14Z |
+| 52 | [clj-http](https://github.com/dakrone/clj-http) | 1828 | 408 | Clojure | 52 | An idiomatic clojure http client wrapping the apache client. Officially supported version. | 2026-07-30T22:13:14Z |
 | 53 | [sente](https://github.com/taoensso/sente) | 1792 | 194 | Clojure | 2 | Realtime web comms library for Clojure/Script | 2026-12-03T04:15:52Z |
-| 54 | [malli](https://github.com/metosin/malli) | 1783 | 252 | Clojure | 117 | High-performance data-driven data specification library for Clojure/Script. | 2026-12-25T18:24:54Z |
+| 54 | [malli](https://github.com/metosin/malli) | 1784 | 252 | Clojure | 117 | High-performance data-driven data specification library for Clojure/Script. | 2026-12-25T18:24:54Z |
 | 55 | [kibit](https://github.com/clj-commons/kibit) | 1754 | 128 | Clojure | 54 | There's a function for that! | 2024-05-22T00:06:30Z |
 | 56 | [boot](https://github.com/boot-clj/boot) | 1750 | 176 | Clojure | 101 | Build tooling for Clojure. | 2021-04-22T20:43:31Z |
 | 57 | [HumbleUI](https://github.com/HumbleUI/HumbleUI) | 1702 | 60 | Clojure | 32 | Clojure Desktop UI framework | 2026-06-17T00:34:28Z |
 | 58 | [Midje](https://github.com/marick/Midje) | 1696 | 128 | Clojure | 43 | Midje provides a migration path from clojure.test to a more flexible, readable, abstract, and gracious style of testing | 2024-01-04T12:07:30Z |
 | 59 | [Arcadia](https://github.com/arcadia-unity/Arcadia) | 1690 | 105 | Clojure | 51 | Clojure in Unity | 2023-02-15T19:05:25Z |
-| 60 | [ClojureDart](https://github.com/Tensegritics/ClojureDart) | 1658 | 120 | Clojure | 113 | Clojure dialect for Flutter and Dart | 2026-12-11T14:27:30Z |
+| 60 | [ClojureDart](https://github.com/Tensegritics/ClojureDart) | 1658 | 121 | Clojure | 113 | Clojure dialect for Flutter and Dart | 2026-12-11T14:27:30Z |
 | 61 | [dactyl-manuform](https://github.com/abstracthat/dactyl-manuform) | 1637 | 173 | Clojure | 12 | None | 2022-09-30T21:33:56Z |
 | 62 | [closh](https://github.com/dundalek/closh) | 1627 | 67 | Clojure | 61 | Bash-like shell based on Clojure | 2022-12-05T02:30:31Z |
 | 63 | [fulcro](https://github.com/fulcrologic/fulcro) | 1618 | 148 | Clojure | 1 | A library for development of single-page full-stack web applications in clj/cljs | 2026-12-01T21:05:07Z |
 | 64 | [enlive](https://github.com/cgrand/enlive) | 1615 | 146 | Clojure | 22 | a selector-based (à la CSS) templating and transformation system for Clojure | 2022-01-17T12:51:48Z |
-| 65 | [reitit](https://github.com/metosin/reitit) | 1603 | 270 | Clojure | 69 | A fast data-driven routing library for Clojure/Script | 2026-12-14T18:58:34Z |
+| 65 | [reitit](https://github.com/metosin/reitit) | 1604 | 270 | Clojure | 69 | A fast data-driven routing library for Clojure/Script | 2026-12-14T18:58:34Z |
 | 66 | [cheshire](https://github.com/dakrone/cheshire) | 1565 | 155 | Clojure | 45 | Clojure JSON and JSON SMILE (binary json format) encoding/decoding | 2026-11-24T21:01:45Z |
 | 67 | [devcards](https://github.com/bhauman/devcards) | 1532 | 105 | Clojure | 26 | Devcards aims to provide a visual REPL experience for ClojureScript | 2023-09-17T15:16:13Z |
-| 68 | [datalevin](https://github.com/datalevin/datalevin) | 1507 | 90 | Clojure | 35 | A simple, fast and versatile Datalog database | 2026-12-25T16:27:24Z |
+| 68 | [datalevin](https://github.com/datalevin/datalevin) | 1507 | 92 | Clojure | 35 | A simple, fast and versatile Datalog database | 2026-12-26T14:56:18Z |
 | 69 | [core.logic](https://github.com/clojure/core.logic) | 1507 | 122 | Clojure | 0 | A logic programming library for Clojure & ClojureScript | 2025-12-30T18:57:45Z |
 | 70 | [plumbing](https://github.com/plumatic/plumbing) | 1503 | 100 | Clojure | 11 | Prismatic's Clojure(Script) utility belt | 2025-07-01T01:21:46Z |
 | 71 | [yesql](https://github.com/krisajenkins/yesql) | 1498 | 108 | Clojure | 0 | A Clojure library for using SQL. | 2026-10-29T01:40:34Z |
@@ -82,9 +82,9 @@
 | 75 | [Korma](https://github.com/korma/Korma) | 1460 | 214 | Clojure | 72 | Tasty SQL for Clojure. | 2020-10-15T17:12:25Z |
 | 76 | [konstellate](https://github.com/jeremykross/konstellate) | 1455 | 81 | Clojure | 14 | Free and Open Source GUI to Visualize Kubernetes Applications. | 2019-07-25T15:08:39Z |
 | 77 | [GokuRakuJoudo](https://github.com/yqrashawn/GokuRakuJoudo) | 1420 | 125 | Clojure | 69 | config karabiner with ease | 2025-08-15T05:38:57Z |
-| 78 | [sci](https://github.com/babashka/sci) | 1404 | 110 | Clojure | 34 | Configurable Clojure/Script interpreter suitable for scripting and Clojure DSLs | 2026-12-24T10:21:22Z |
+| 78 | [sci](https://github.com/babashka/sci) | 1404 | 110 | Clojure | 33 | Configurable Clojure/Script interpreter suitable for scripting and Clojure DSLs | 2026-12-26T10:12:00Z |
 | 79 | [Nightcode](https://github.com/oakes/Nightcode) | 1401 | 125 | Clojure | 32 | An IDE for Clojure | 2021-04-24T06:40:22Z |
-| 80 | [cascalog](https://github.com/nathanmarz/cascalog) | 1374 | 172 | Clojure | 37 | Data processing on Hadoop without the hassle. | 2023-05-18T22:49:55Z |
+| 80 | [cascalog](https://github.com/nathanmarz/cascalog) | 1373 | 172 | Clojure | 37 | Data processing on Hadoop without the hassle. | 2023-05-18T22:49:55Z |
 | 81 | [integrant](https://github.com/weavejester/integrant) | 1372 | 63 | Clojure | 13 | Micro-framework for data-driven architecture | 2026-01-07T12:08:00Z |
 | 82 | [garden](https://github.com/noprompt/garden) | 1369 | 94 | Clojure | 42 | Generate CSS with Clojure | 2024-01-16T21:37:58Z |
 | 83 | [auto-parcel](https://github.com/frankiesardo/auto-parcel) | 1358 | 83 | Clojure | 9 | Android Parcelable models made easy | 2017-02-12T15:10:29Z |
@@ -95,10 +95,10 @@
 | 88 | [cortex](https://github.com/rosejn/cortex) | 1269 | 107 | Clojure | 28 | Machine learning in Clojure | 2018-09-10T20:29:23Z |
 | 89 | [liberator](https://github.com/clojure-liberator/liberator) | 1255 | 126 | Clojure | 52 | Liberator is a Clojure library for building RESTful applications. | 2021-09-28T13:08:50Z |
 | 90 | [mount](https://github.com/tolitius/mount) | 1254 | 88 | Clojure | 28 | managing Clojure and ClojureScript app state since (reset) | 2026-06-11T01:45:59Z |
-| 91 | [cljfmt](https://github.com/weavejester/cljfmt) | 1239 | 140 | Clojure | 38 | A tool for formatting Clojure code | 2026-12-08T17:00:26Z |
+| 91 | [cljfmt](https://github.com/weavejester/cljfmt) | 1240 | 140 | Clojure | 38 | A tool for formatting Clojure code | 2026-12-08T17:00:26Z |
 | 92 | [clara-rules](https://github.com/oracle-samples/clara-rules) | 1236 | 112 | Clojure | 78 | Forward-chaining rules in Clojure(Script) | 2026-04-27T17:59:42Z |
 | 93 | [ultra](https://github.com/venantius/ultra) | 1231 | 34 | Clojure | 5 | A Leiningen plugin for a superior development environment | 2023-02-16T16:23:57Z |
-| 94 | [criterium](https://github.com/hugoduncan/criterium) | 1222 | 52 | Clojure | 21 | Benchmarking library for clojure | 2026-10-26T17:28:19Z |
+| 94 | [criterium](https://github.com/hugoduncan/criterium) | 1222 | 52 | Clojure | 21 | Benchmarking library for clojure | 2026-12-27T03:48:24Z |
 | 95 | [hitchhiker-tree](https://github.com/datacrypt-project/hitchhiker-tree) | 1221 | 63 | Clojure | 14 | Functional, persistent, off-heap, high performance data structure | 2018-07-22T21:01:33Z |
 | 96 | [core.match](https://github.com/clojure/core.match) | 1219 | 62 | Clojure | 0 | An optimized pattern matching library for Clojure | 2025-12-30T19:06:21Z |
 | 97 | [libpython-clj](https://github.com/clj-python/libpython-clj) | 1213 | 74 | Clojure | 33 | Python bindings for Clojure | 2026-08-10T14:30:30Z |
