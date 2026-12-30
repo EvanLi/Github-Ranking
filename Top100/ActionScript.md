@@ -5,9 +5,9 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8076 | 615 | ActionScript | 29 | The source code to VVVVVV! http://thelettervsixtim.es/ | 2026-11-29T20:09:05Z |
-| 2 | [open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7316 | 111 | ActionScript | 25 | Petition to open source Flash and Shockwave spec | 2021-02-24T08:44:01Z |
-| 3 | [Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3145 | 811 | ActionScript | 77 | The Cross Platform Game Engine | 2026-12-11T17:23:59Z |
+| 1 | [VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8077 | 615 | ActionScript | 29 | The source code to VVVVVV! http://thelettervsixtim.es/ | 2026-11-29T20:09:05Z |
+| 2 | [open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7317 | 111 | ActionScript | 25 | Petition to open source Flash and Shockwave spec | 2021-02-24T08:44:01Z |
+| 3 | [Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3146 | 811 | ActionScript | 77 | The Cross Platform Game Engine | 2026-12-11T17:23:59Z |
 | 4 | [webcamjs](https://github.com/jhuckaby/webcamjs) | 2506 | 1090 | ActionScript | 154 | HTML5 Webcam Image Capture Library with Flash Fallback | 2020-04-22T07:50:12Z |
 | 5 | [as3corelib](https://github.com/mikechambers/as3corelib) | 1506 | 451 | ActionScript | 107 |  An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These include classes for MD5 and SHA 1 hashing, Image encoders, and JSON serialization as well as general String, Number and Date APIs. | 2024-08-18T20:22:14Z |
 | 6 | [mapgen2](https://github.com/amitp/mapgen2) | 1383 | 212 | ActionScript | 2 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates island maps with a focus on mountains, rivers, coastlines. | 2025-05-07T23:38:10Z |
@@ -33,7 +33,7 @@
 | 26 | [FlashPunk](https://github.com/useflashpunk/FlashPunk) | 395 | 134 | ActionScript | 61 | A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to prototype and develop your games in. This means that most of the dirty work (timestep, animation, input, and collision to name a few) is already coded for you and ready to go, giving you more time and energy to concentrate on the design and testing of your game.  | 2016-03-31T05:56:47Z |
 | 27 | [Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) | 393 | 38 | ActionScript | 1 | Anodyne 1 Source Code | 2024-06-04T22:57:49Z |
 | 28 | [flump](https://github.com/tconkling/flump) | 384 | 71 | ActionScript | 34 | Exports Flash .FLAs to GPU-friendly formats | 2020-01-27T18:53:00Z |
-| 29 | [royale-asjs](https://github.com/apache/royale-asjs) | 380 | 121 | ActionScript | 250 | Apache Royale ASJS | 2026-12-24T22:45:51Z |
+| 29 | [royale-asjs](https://github.com/apache/royale-asjs) | 380 | 121 | ActionScript | 250 | Apache Royale ASJS | 2026-12-29T10:32:35Z |
 | 30 | [Alternativa3D](https://github.com/AlternativaPlatform/Alternativa3D) | 379 | 125 | ActionScript | 9 | Alternativa3D Flash GPU accelerated 3D engine | 2024-05-03T15:09:55Z |
 | 31 | [flex-sdk](https://github.com/apache/flex-sdk) | 376 | 146 | ActionScript | 0 | Mirror of Apache Flex SDK | 2026-11-04T16:30:59Z |
 | 32 | [Weave](https://github.com/WeaveTeam/Weave) | 366 | 68 | ActionScript | 0 | Weave (Web-based Analysis and Visualization Environment) | 2019-01-06T02:11:59Z |
@@ -45,7 +45,7 @@
 | 38 | [mBlock](https://github.com/Makeblock-official/mBlock) | 330 | 238 | ActionScript | 47 | base on scratch offline v2.0 by MIT, Learn more from Makeblock official website | 2017-02-27T12:06:22Z |
 | 39 | [Starling-Extension-Particle-System](https://github.com/Gamua/Starling-Extension-Particle-System) | 323 | 140 | ActionScript | 0 | A particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com | 2024-07-25T07:28:27Z |
 | 40 | [Spike](https://github.com/SpikeApp/Spike) | 322 | 202 | ActionScript | 42 | Get The Most Out Of Your CGM Transmitter | 2024-11-08T23:13:50Z |
-| 41 | [skyui](https://github.com/schlangster/skyui) | 305 | 162 | ActionScript | 34 | SkyUI interface mod for Skyrim. | 2023-05-11T11:18:05Z |
+| 41 | [skyui](https://github.com/schlangster/skyui) | 305 | 163 | ActionScript | 34 | SkyUI interface mod for Skyrim. | 2023-05-11T11:18:05Z |
 | 42 | [flash](https://github.com/flowplayer/flash) | 281 | 173 | ActionScript | 89 | Flowplayer Flash, the video player for the Web | 2016-01-30T06:52:46Z |
 | 43 | [Starling-Extension-Graphics](https://github.com/StarlingGraphics/Starling-Extension-Graphics) | 281 | 79 | ActionScript | 34 | flash.display.Graphics style extension for the Starling Flash GPU rendering framework | 2017-03-24T17:58:53Z |
 | 44 | [SwiftSuspenders](https://github.com/tschneidereit/SwiftSuspenders) | 277 | 85 | ActionScript | 10 |   NOTE: Find the offical repo at http://github.com/robotlegs/swiftsuspenders | 2013-03-22T00:52:32Z |
@@ -98,8 +98,8 @@
 | 91 | [signals-extensions-CommandSignal](https://github.com/joelhooks/signals-extensions-CommandSignal) | 148 | 41 | ActionScript | 4 | Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands | 2011-09-07T20:42:38Z |
 | 92 | [mockolate](https://github.com/drewbourne/mockolate) | 144 | 25 | ActionScript | 27 | fake chocolate, mock objects and test spies for AS3 | 2012-07-18T02:16:19Z |
 | 93 | [numeric-springing](https://github.com/TheAllenChou/numeric-springing) | 142 | 12 | ActionScript | 0 | Precise & designer-friendly numeric springing algorithms | 2020-04-18T19:20:48Z |
-| 94 | [Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | ActionScript | 284 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apache Royale™, and Feathers development, with Cloud and Desktop support. | 2026-08-19T11:32:48Z |
-| 95 | [BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 139 | 33 | ActionScript | 0 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 | 2026-12-23T03:22:55Z |
+| 94 | [BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) | 140 | 33 | ActionScript | 0 | 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。 | 2026-12-23T03:22:55Z |
+| 95 | [Moonshine-IDE](https://github.com/Moonshine-IDE/Moonshine-IDE) | 140 | 16 | ActionScript | 284 | Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apache Royale™, and Feathers development, with Cloud and Desktop support. | 2026-08-19T11:32:48Z |
 | 96 | [SoundAS](https://github.com/treefortress/SoundAS) | 139 | 43 | ActionScript | 8 | A modern lightweight sound manager for AS3.  | 2023-10-02T01:43:38Z |
 | 97 | [purePDF](https://github.com/sephiroth74/purePDF) | 139 | 59 | ActionScript | 8 | A complete actionscript PDF library | 2019-04-29T09:11:40Z |
 | 98 | [StarlingPunk](https://github.com/asaia/StarlingPunk) | 138 | 28 | ActionScript | 4 | StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D game projects. It’s perfect for rapidly prototyping ideas and promotes code reuse between projects.  As you may have been able to tell from the name, StarlingPunk is heavily inspired by the popular FlashPunk framework, although its not a direct port. | 2017-04-17T03:21:37Z |
