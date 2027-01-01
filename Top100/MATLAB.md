@@ -5,8 +5,8 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18976 | 1796 | MATLAB | 0 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." | 2026-12-01T06:52:43Z |
-| 2 | [deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9966 | 1357 | MATLAB | 31 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511  | 2021-08-02T01:07:44Z |
+| 1 | [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18981 | 1798 | MATLAB | 0 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." | 2026-12-01T06:52:43Z |
+| 2 | [deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9965 | 1357 | MATLAB | 31 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511  | 2021-08-02T01:07:44Z |
 | 3 | [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) | 7850 | 1917 | MATLAB | 343 | OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation. | 2024-06-01T00:44:07Z |
 | 4 | [PRMLT](https://github.com/PRML/PRMLT) | 6199 | 2117 | MATLAB | 0 | Matlab code of machine learning algorithms in book PRML | 2020-03-04T13:50:30Z |
 | 5 | [Math_Model](https://github.com/personqianduixue/Math_Model) | 5457 | 786 | MATLAB | 2 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学建模书籍、常用matlab算法、国赛评阅要点、软件模型算法汇总、智能算法、优化算法、现代的算法 | 2023-12-01T04:43:53Z |
@@ -14,35 +14,35 @@
 | 7 | [DeepLearnToolbox](https://github.com/rasmusbergpalm/DeepLearnToolbox) | 3871 | 2249 | MATLAB | 70 | Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, Convolutional Autoencoders and vanilla Neural Nets. Each method has examples to get you started. | 2018-10-13T18:08:01Z |
 | 8 | [Stanford-CS-229](https://github.com/cycleuser/Stanford-CS-229) | 3465 | 848 | MATLAB | 5 | A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译 | 2026-12-22T07:19:36Z |
 | 9 | [MTCNN_face_detection_alignment](https://github.com/kpzhang93/MTCNN_face_detection_alignment) | 2862 | 977 | MATLAB | 46 | Joint Face Detection and Alignment using Multi-task Cascaded Convolutional Neural Networks | 2022-10-11T07:35:47Z |
-| 10 | [faster_rcnn](https://github.com/ShaoqingRen/faster_rcnn) | 2840 | 1214 | MATLAB | 143 | Faster R-CNN | 2018-07-26T04:26:32Z |
+| 10 | [faster_rcnn](https://github.com/ShaoqingRen/faster_rcnn) | 2839 | 1214 | MATLAB | 143 | Faster R-CNN | 2018-07-26T04:26:32Z |
 | 11 | [eviltransform](https://github.com/googollee/eviltransform) | 2600 | 476 | MATLAB | 9 | Transport coordinate between earth(WGS-84) and mars in china(GCJ-02). | 2024-01-15T01:44:21Z |
 | 12 | [Algorithms_MathModels](https://github.com/HuangCongQing/Algorithms_MathModels) | 2463 | 529 | MATLAB | 1 | 【国赛】【美赛】数学建模相关算法 MATLAB实现（2018年初整理） | 2022-12-25T17:27:52Z |
 | 13 | [rcnn](https://github.com/rbgirshick/rcnn) | 2418 | 968 | MATLAB | 51 | R-CNN: Regions with Convolutional Neural Network Features | 2017-04-03T16:16:14Z |
-| 14 | [MCM-ICM](https://github.com/dick20/MCM-ICM) | 2397 | 392 | MATLAB | 2 | 2004-2020美赛O奖论文 | 2025-07-23T06:26:42Z |
+| 14 | [MCM-ICM](https://github.com/dick20/MCM-ICM) | 2400 | 392 | MATLAB | 2 | 2004-2020美赛O奖论文 | 2025-07-23T06:26:42Z |
 | 15 | [PlatEMO](https://github.com/BIMK/PlatEMO) | 2246 | 530 | MATLAB | 90 | Evolutionary multi-objective optimization platform | 2026-12-30T12:10:47Z |
 | 16 | [OpenTLD](https://github.com/zk00006/OpenTLD) | 2098 | 1248 | MATLAB | 33 | OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no longer under development. For latest version see: http://www.tldvision.com/tld2.html | 2022-05-18T19:06:49Z |
 | 17 | [Machine-Learning-homework](https://github.com/Ayatans/Machine-Learning-homework) | 2025 | 652 | MATLAB | 0 | Matlab Coding homework for Machine Learning | 2020-04-28T02:45:57Z |
 | 18 | [CAM](https://github.com/zhoubolei/CAM) | 1880 | 457 | MATLAB | 20 | Class Activation Mapping | 2022-09-13T14:02:02Z |
 | 19 | [awesome-low-light-image-enhancement](https://github.com/zhihongz/awesome-low-light-image-enhancement) | 1862 | 238 | MATLAB | 0 | This is a resouce list for low light image enhancement | 2026-11-02T02:46:30Z |
-| 20 | [matlab2tikz](https://github.com/matlab2tikz/matlab2tikz) | 1780 | 341 | MATLAB | 251 | This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX. | 2026-05-31T18:16:01Z |
+| 20 | [matlab2tikz](https://github.com/matlab2tikz/matlab2tikz) | 1781 | 341 | MATLAB | 251 | This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX. | 2026-05-31T18:16:01Z |
 | 21 | [DnCNN](https://github.com/cszn/DnCNN) | 1748 | 551 | MATLAB | 39 | Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017) | 2021-10-09T22:04:36Z |
 | 22 | [robotics-toolbox-matlab](https://github.com/petercorke/robotics-toolbox-matlab) | 1595 | 462 | MATLAB | 83 | Robotics Toolbox for MATLAB | 2026-10-01T22:01:33Z |
-| 23 | [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1507 | 167 | MATLAB | 3 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready. | 2026-12-21T19:55:08Z |
+| 23 | [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | 1508 | 167 | MATLAB | 3 | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready. | 2026-12-21T19:55:08Z |
 | 24 | [Coding-Guide](https://github.com/ecmadao/Coding-Guide) | 1454 | 179 | MATLAB | 0 | 自己随手记录的东西 | 2022-07-12T04:03:24Z |
 | 25 | [omniglot](https://github.com/brendenlake/omniglot) | 1428 | 350 | MATLAB | 0 | Omniglot data set for one-shot learning | 2023-02-01T21:28:32Z |
 | 26 | [SPIRIT](https://github.com/SPIRIT-org/SPIRIT) | 1403 | 60 | MATLAB | 37 | Smartphone based on the Raspberry Pi CM 5. | 2026-12-07T07:10:13Z |
-| 27 | [EconometricsResources](https://github.com/zuster/EconometricsResources) | 1371 | 195 | MATLAB | 0 | 经济学相关专业资料集 | 2025-11-19T07:29:19Z |
+| 27 | [EconometricsResources](https://github.com/zuster/EconometricsResources) | 1373 | 195 | MATLAB | 0 | 经济学相关专业资料集 | 2025-11-19T07:29:19Z |
 | 28 | [export_fig](https://github.com/altmany/export_fig) | 1355 | 365 | MATLAB | 26 | A MATLAB toolbox for exporting publication quality figures | 2026-12-17T16:27:33Z |
 | 29 | [crfasrnn](https://github.com/torrvision/crfasrnn) | 1332 | 452 | MATLAB | 46 | This repository contains the source code for the semantic image segmentation method described in the ICCV 2015 paper: Conditional Random Fields as Recurrent Neural Networks. http://crfasrnn.torr.vision/ | 2019-11-30T13:17:39Z |
 | 30 | [matlab-schemer](https://github.com/scottclowe/matlab-schemer) | 1257 | 269 | MATLAB | 13 | Apply and save color schemes in MATLAB with ease. | 2023-12-13T03:58:36Z |
-| 31 | [R-FCN](https://github.com/daijifeng001/R-FCN) | 1246 | 532 | MATLAB | 30 | R-FCN: Object Detection via Region-based Fully Convolutional Networks | 2017-05-05T15:50:59Z |
+| 31 | [R-FCN](https://github.com/daijifeng001/R-FCN) | 1245 | 532 | MATLAB | 30 | R-FCN: Object Detection via Region-based Fully Convolutional Networks | 2017-05-05T15:50:59Z |
 | 32 | [Image-Fusion](https://github.com/Linfeng-Tang/Image-Fusion) | 1225 | 159 | MATLAB | 13 | Deep Learning-based Image Fusion: A Survey | 2026-08-05T02:21:06Z |
 | 33 | [Coursera-Machine-Learning-Stanford](https://github.com/atinesh/Coursera-Machine-Learning-Stanford) | 1185 | 740 | MATLAB | 2 | Machine learning-Stanford University | 2026-06-06T09:33:45Z |
-| 34 | [Signals-and-Systems-course](https://github.com/VipaiLab/Signals-and-Systems-course) | 1172 | 204 | MATLAB | 0 | 浙江大学信电学院2022信号与系统课程资料 | 2022-07-16T04:20:49Z |
-| 35 | [tiny](https://github.com/peiyunh/tiny) | 1144 | 310 | MATLAB | 5 | Tiny Face Detector, CVPR 2017 | 2020-03-21T02:04:30Z |
+| 34 | [Signals-and-Systems-course](https://github.com/VipaiLab/Signals-and-Systems-course) | 1173 | 204 | MATLAB | 0 | 浙江大学信电学院2022信号与系统课程资料 | 2022-07-16T04:20:49Z |
+| 35 | [tiny](https://github.com/peiyunh/tiny) | 1143 | 310 | MATLAB | 5 | Tiny Face Detector, CVPR 2017 | 2020-03-21T02:04:30Z |
 | 36 | [quadrotor](https://github.com/yrlu/quadrotor) | 1132 | 299 | MATLAB | 9 | Quadrotor control, path planning and trajectory optimization | 2024-05-05T00:36:38Z |
 | 37 | [machine-learning-coursera-1](https://github.com/Borye/machine-learning-coursera-1) | 1113 | 879 | MATLAB | 0 | This repo is specially created for all the work done my me as a part of Coursera's Machine Learning Course. | 2019-07-28T13:49:39Z |
-| 38 | [Gait-Tracking-With-x-IMU](https://github.com/xioTechnologies/Gait-Tracking-With-x-IMU) | 1080 | 418 | MATLAB | 22 | None | 2023-10-14T12:00:26Z |
+| 38 | [Gait-Tracking-With-x-IMU](https://github.com/xioTechnologies/Gait-Tracking-With-x-IMU) | 1081 | 418 | MATLAB | 22 | None | 2023-10-14T12:00:26Z |
 | 39 | [SAR-Synthetic-Aperture-Radar](https://github.com/denkywu/SAR-Synthetic-Aperture-Radar) | 1072 | 285 | MATLAB | 0 | 合成孔径雷达 相关。研究生期间学习 SAR/InSAR/PolSAR 相关的代码和总结，毕业后已经离开这个领域了。分享出来，仅此纪念。1）SAR: 成像算法，RD，CS，Radarsat-1数据成像处理。2）InSAR: 人造场景原始回波仿真、成像及干涉处理。包括平地场景和圆锥形场景。3）PolSAR: 极化定标算法，Whitt, PARC, Quegan, Ainsworth。详见 readme.md | 2023-11-19T03:15:56Z |
 | 40 | [MIMO_OFDM](https://github.com/LyricYang/MIMO_OFDM) | 996 | 294 | MATLAB | 1 | 《MIMO-OFDM无线通信技术及MATLAB实现》随书源码 | 2018-05-11T06:28:47Z |
 | 41 | [fieldtrip](https://github.com/fieldtrip/fieldtrip) | 996 | 773 | MATLAB | 93 | The MATLAB toolbox for MEG, EEG and iEEG analysis | 2026-12-17T15:33:53Z |
@@ -54,7 +54,7 @@
 | 47 | [machine-learning-octave](https://github.com/trekhleb/machine-learning-octave) | 904 | 250 | MATLAB | 0 | 🤖 MatLab/Octave examples of popular machine learning algorithms with code examples and mathematics being explained | 2025-11-23T04:28:32Z |
 | 48 | [NTURGB-D](https://github.com/shahroudy/NTURGB-D) | 889 | 177 | MATLAB | 23 | Info and sample codes for "NTU RGB+D Action Recognition Dataset" | 2022-02-18T07:49:02Z |
 | 49 | [lrslibrary](https://github.com/andrewssobral/lrslibrary) | 887 | 376 | MATLAB | 3 | Low-Rank and Sparse Tools for Background Modeling and Subtraction in Videos | 2025-11-22T15:13:28Z |
-| 50 | [hctsa](https://github.com/benfulcher/hctsa) | 873 | 368 | MATLAB | 0 | Highly comparative time-series analysis | 2026-12-30T23:05:24Z |
+| 50 | [hctsa](https://github.com/benfulcher/hctsa) | 873 | 368 | MATLAB | 0 | Highly comparative time-series analysis | 2026-12-31T23:05:11Z |
 | 51 | [toolbox](https://github.com/pdollar/toolbox) | 866 | 493 | MATLAB | 32 | Piotr's Image & Video Matlab Toolbox | 2019-05-06T18:46:16Z |
 | 52 | [VAD](https://github.com/jtkim-kaist/VAD) | 865 | 231 | MATLAB | 30 | Voice activity detection (VAD) toolkit including DNN, bDNN, LSTM and ACAM based VAD. We also provide our directly recorded dataset. | 2021-06-09T07:28:56Z |
 | 53 | [Awesome-Speech-Enhancement](https://github.com/nanahou/Awesome-Speech-Enhancement) | 844 | 151 | MATLAB | 5 | A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s resources for speech enhancement and make them universally accessible and useful. | 2020-12-01T10:20:50Z |
@@ -63,10 +63,10 @@
 | 56 | [edges](https://github.com/pdollar/edges) | 838 | 358 | MATLAB | 17 | Structured Edge Detection Toolbox | 2019-12-02T22:40:33Z |
 | 57 | [Octave](https://github.com/schneems/Octave) | 832 | 490 | MATLAB | 5 | my octave exercises for 2011 stanford machine learning class, posted after the due date of course | 2021-07-02T19:34:38Z |
 | 58 | [gramm](https://github.com/piermorel/gramm) | 829 | 221 | MATLAB | 9 | Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to produce publication-quality plots of complex data with varied statistical visualizations. Gramm is inspired by R's ggplot2 library. | 2026-11-26T15:42:45Z |
-| 59 | [eeglab](https://github.com/sccn/eeglab) | 822 | 283 | MATLAB | 226 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and developed at the SCCN/UCSD | 2026-12-31T02:03:00Z |
-| 60 | [Image-Harmonization-Dataset-iHarmony4](https://github.com/bcmi/Image-Harmonization-Dataset-iHarmony4) | 815 | 96 | MATLAB | 0 | [CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper "DoveNet: Deep Image Harmonization via Domain Verification", CVPR2020. Useful for image harmonization, image composition, etc. | 2026-11-10T04:01:03Z |
-| 61 | [MSS](https://github.com/cybergalactic/MSS) | 802 | 212 | MATLAB | 0 | The Marine Systems Simulator (MSS) is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics and Motion Control," 3rd Edition, by T. I. Fossen, published in 2027 (in progress) by John Wiley & Sons Ltd. | 2026-12-30T17:36:06Z |
-| 62 | [CourseraMachineLearning](https://github.com/vkosuri/CourseraMachineLearning) | 799 | 310 | MATLAB | 0 | Coursera Machine Learning By Prof. Andrew Ng | 2019-08-28T14:44:00Z |
+| 59 | [eeglab](https://github.com/sccn/eeglab) | 822 | 283 | MATLAB | 235 | EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and developed at the SCCN/UCSD | 2027-01-01T01:55:28Z |
+| 60 | [Image-Harmonization-Dataset-iHarmony4](https://github.com/bcmi/Image-Harmonization-Dataset-iHarmony4) | 814 | 96 | MATLAB | 0 | [CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper "DoveNet: Deep Image Harmonization via Domain Verification", CVPR2020. Useful for image harmonization, image composition, etc. | 2026-11-10T04:01:03Z |
+| 61 | [MSS](https://github.com/cybergalactic/MSS) | 802 | 212 | MATLAB | 0 | The Marine Systems Simulator (MSS) is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics and Motion Control," 3rd Edition, by T. I. Fossen, published in 2027 (in progress) by John Wiley & Sons Ltd. | 2026-12-31T14:50:11Z |
+| 62 | [CourseraMachineLearning](https://github.com/vkosuri/CourseraMachineLearning) | 798 | 310 | MATLAB | 0 | Coursera Machine Learning By Prof. Andrew Ng | 2019-08-28T14:44:00Z |
 | 63 | [awesome-matlab-students](https://github.com/mathworks/awesome-matlab-students) | 795 | 93 | MATLAB | 0 | An awesome list of helpful resources for students learning MATLAB & Simulink. List includes tips & tricks, tutorials, videos, cheat sheets, and opportunities to learn MATLAB & Simulink. | 2026-12-01T19:38:17Z |
 | 64 | [IMUCalibration-Gesture](https://github.com/shenshikexmu/IMUCalibration-Gesture) | 793 | 262 | MATLAB | 0 | calibration for Imu and show gesture | 2024-12-12T02:43:34Z |
 | 65 | [Total-Text-Dataset](https://github.com/cs-chan/Total-Text-Dataset) | 768 | 138 | MATLAB | 6 | Total Text Dataset. It consists of 1555 images with more than 3 different text orientations: Horizontal, Multi-Oriented, and Curved, one of a kind. | 2026-09-30T13:16:34Z |
@@ -76,8 +76,8 @@
 | 69 | [face_verification_experiment](https://github.com/AlfredXiangWu/face_verification_experiment) | 720 | 320 | MATLAB | 2 | Original Caffe Version for LightCNN-9. Highly recommend to use PyTorch Version (https://github.com/AlfredXiangWu/LightCNN)  | 2017-02-10T09:19:33Z |
 | 70 | [vgg_face2](https://github.com/ox-vgg/vgg_face2) | 713 | 116 | MATLAB | 5 | None | 2020-02-18T15:30:05Z |
 | 71 | [OptimTraj](https://github.com/MatthewPeterKelly/OptimTraj) | 709 | 220 | MATLAB | 29 | A trajectory optimization library for Matlab | 2023-06-06T00:37:01Z |
-| 72 | [MATLABRobotics](https://github.com/AtsushiSakai/MATLABRobotics) | 700 | 327 | MATLAB | 2 | MATLAB sample codes for mobile robot navigation | 2018-11-10T23:36:18Z |
-| 73 | [chebfun](https://github.com/chebfun/chebfun) | 689 | 165 | MATLAB | 159 | Chebfun:  numerical computing with functions. | 2026-12-30T03:55:31Z |
+| 72 | [MATLABRobotics](https://github.com/AtsushiSakai/MATLABRobotics) | 701 | 327 | MATLAB | 2 | MATLAB sample codes for mobile robot navigation | 2018-11-10T23:36:18Z |
+| 73 | [chebfun](https://github.com/chebfun/chebfun) | 689 | 166 | MATLAB | 158 | Chebfun:  numerical computing with functions. | 2026-12-31T17:48:58Z |
 | 74 | [automated-driving-control](https://github.com/VincentWong3/automated-driving-control) | 688 | 304 | MATLAB | 7 | None | 2020-12-04T13:45:46Z |
 | 75 | [gptoolbox](https://github.com/alecjacobson/gptoolbox) | 685 | 170 | MATLAB | 60 | Matlab toolbox for Geometry Processing. | 2026-10-23T16:11:41Z |
 | 76 | [BeatTheBookie](https://github.com/Lisandro79/BeatTheBookie) | 672 | 150 | MATLAB | 3 | Betting Strategy to Beat the Bookies at Football Games | 2021-10-04T15:11:23Z |
@@ -87,7 +87,7 @@
 | 80 | [Exclusively-Dark-Image-Dataset](https://github.com/cs-chan/Exclusively-Dark-Image-Dataset) | 658 | 116 | MATLAB | 9 | Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images taken in very low-light environments to twilight (i.e 10 different conditions) to-date with image class and object level annotations. | 2026-09-30T13:15:32Z |
 | 81 | [NaveGo](https://github.com/rodralez/NaveGo) | 646 | 223 | MATLAB | 12 | NaveGo: an open-source MATLAB/GNU Octave toolbox for processing integrated navigation systems and performing inertial sensors analysis. | 2024-02-24T15:09:52Z |
 | 82 | [SelfExSR](https://github.com/jbhuang0604/SelfExSR) | 640 | 271 | MATLAB | 9 | Single Image Super-Resolution from Transformed Self-Exemplars (CVPR 2015) | 2016-05-31T16:29:23Z |
-| 83 | [MatlabFunc](https://github.com/ZJULearning/MatlabFunc) | 638 | 267 | MATLAB | 2 | Matlab codes for feature learning | 2020-10-02T15:25:17Z |
+| 83 | [MatlabFunc](https://github.com/ZJULearning/MatlabFunc) | 638 | 266 | MATLAB | 2 | Matlab codes for feature learning | 2020-10-02T15:25:17Z |
 | 84 | [siamese-fc](https://github.com/bertinetto/siamese-fc) | 628 | 217 | MATLAB | 34 | Arbitrary object tracking at 50-100 FPS with Fully Convolutional Siamese networks. | 2019-05-16T10:10:53Z |
 | 85 | [hashing-baseline-for-image-retrieval](https://github.com/willard-yuan/hashing-baseline-for-image-retrieval) | 628 | 249 | MATLAB | 4 | :octocat:Various hashing methods for image retrieval and serves as the baselines | 2022-04-16T14:29:21Z |
 | 86 | [cnn-for-image-retrieval](https://github.com/willard-yuan/cnn-for-image-retrieval) | 627 | 222 | MATLAB | 1 | :sunrise:The code of post "Image retrieval using MatconvNet and pre-trained imageNet" | 2021-01-05T04:45:05Z |
@@ -97,7 +97,7 @@
 | 90 | [matpower](https://github.com/MATPOWER/matpower) | 615 | 188 | MATLAB | 14 | MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave | 2026-12-30T01:17:12Z |
 | 91 | [netvlad](https://github.com/Relja/netvlad) | 614 | 117 | MATLAB | 0 | NetVLAD: CNN architecture for weakly supervised place recognition | 2017-07-22T17:41:15Z |
 | 92 | [IRCNN](https://github.com/cszn/IRCNN) | 611 | 170 | MATLAB | 11 | Learning Deep CNN Denoiser Prior for Image Restoration (CVPR, 2017) (Matlab) | 2021-10-09T22:03:58Z |
-| 93 | [ICNet](https://github.com/hszhao/ICNet) | 609 | 191 | MATLAB | 27 | ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018 | 2022-04-15T20:07:00Z |
+| 93 | [ICNet](https://github.com/hszhao/ICNet) | 608 | 191 | MATLAB | 27 | ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018 | 2022-04-15T20:07:00Z |
 | 94 | [refinenet](https://github.com/guosheng/refinenet) | 607 | 156 | MATLAB | 0 |  RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation | 2019-06-01T05:40:49Z |
 | 95 | [Exposure_Correction](https://github.com/mahmoudnafifi/Exposure_Correction) | 595 | 70 | MATLAB | 7 | Project page of the paper "Learning Multi-Scale Photo Exposure Correction" (CVPR 2021).  | 2023-12-24T01:15:11Z |
 | 96 | [Mathematical-Modeling](https://github.com/ravenxrz/Mathematical-Modeling) | 578 | 68 | MATLAB | 0 | 数学建模算法学习 | 2019-07-17T09:25:30Z |
