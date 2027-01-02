@@ -5,104 +5,104 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [the-algorithm](https://github.com/twitter/the-algorithm) | 74163 | 13190 | Scala | 337 | Source code for the X Recommendation Algorithm | 2025-09-08T18:40:54Z |
-| 2 | [spark](https://github.com/apache/spark) | 44880 | 29595 | Scala | 40 | Apache Spark - A unified analytics engine for large-scale data processing | 2026-12-31T16:32:27Z |
-| 3 | [lila](https://github.com/lichess-org/lila) | 19249 | 2894 | Scala | 1280 | ♞ lichess.org: the forever free, adless and open source chess server ♞ | 2026-12-31T16:55:56Z |
-| 4 | [prisma1](https://github.com/prisma/prisma1) | 16353 | 835 | Scala | 2 | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated] | 2022-09-01T18:57:41Z |
-| 5 | [scala](https://github.com/scala/scala) | 14510 | 3097 | Scala | 0 | Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3 | 2026-12-24T10:44:56Z |
-| 6 | [akka-core](https://github.com/akka/akka-core) | 13297 | 3523 | Scala | 875 | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | 2026-12-29T14:44:04Z |
-| 7 | [playframework](https://github.com/playframework/playframework) | 12626 | 4006 | Scala | 404 | The Community Maintained High Velocity Web Framework For Java and Scala. | 2026-12-28T21:22:15Z |
+| 1 | [the-algorithm](https://github.com/twitter/the-algorithm) | 74164 | 13189 | Scala | 337 | Source code for the X Recommendation Algorithm | 2025-09-08T18:40:54Z |
+| 2 | [spark](https://github.com/apache/spark) | 44886 | 29596 | Scala | 40 | Apache Spark - A unified analytics engine for large-scale data processing | 2027-01-02T03:45:11Z |
+| 3 | [lila](https://github.com/lichess-org/lila) | 19252 | 2894 | Scala | 1273 | ♞ lichess.org: the forever free, adless and open source chess server ♞ | 2027-01-01T11:46:44Z |
+| 4 | [prisma1](https://github.com/prisma/prisma1) | 16352 | 835 | Scala | 2 | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated] | 2022-09-01T18:57:41Z |
+| 5 | [scala](https://github.com/scala/scala) | 14509 | 3097 | Scala | 0 | Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3 | 2026-12-24T10:44:56Z |
+| 6 | [akka-core](https://github.com/akka/akka-core) | 13295 | 3523 | Scala | 875 | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | 2026-12-29T14:44:04Z |
+| 7 | [playframework](https://github.com/playframework/playframework) | 12625 | 4006 | Scala | 404 | The Community Maintained High Velocity Web Framework For Java and Scala. | 2026-12-28T21:22:15Z |
 | 8 | [predictionio](https://github.com/apache/predictionio) | 12523 | 1887 | Scala | 0 | PredictionIO, a machine learning server for developers and ML engineers. | 2021-01-09T10:30:58Z |
 | 9 | [bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) | 12243 | 583 | Scala | 265 | Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala | 2025-01-19T18:52:14Z |
-| 10 | [CMAK](https://github.com/yahoo/CMAK) | 11902 | 2455 | Scala | 499 | CMAK is a tool for managing Apache Kafka clusters | 2023-08-02T19:26:23Z |
-| 11 | [gitbucket](https://github.com/gitbucket/gitbucket) | 9434 | 1263 | Scala | 295 | A Git platform powered by Scala with easy installation, high extensibility & GitHub API compatibility | 2026-12-31T22:44:59Z |
-| 12 | [delta](https://github.com/delta-io/delta) | 9117 | 2256 | Scala | 422 | An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs | 2026-12-31T08:51:54Z |
-| 13 | [finagle](https://github.com/twitter/finagle) | 8867 | 1423 | Scala | 59 | A fault tolerant, protocol-agnostic RPC system | 2026-12-14T20:10:52Z |
+| 10 | [CMAK](https://github.com/yahoo/CMAK) | 11901 | 2455 | Scala | 499 | CMAK is a tool for managing Apache Kafka clusters | 2023-08-02T19:26:23Z |
+| 11 | [gitbucket](https://github.com/gitbucket/gitbucket) | 9433 | 1263 | Scala | 295 | A Git platform powered by Scala with easy installation, high extensibility & GitHub API compatibility | 2026-12-31T22:44:59Z |
+| 12 | [delta](https://github.com/delta-io/delta) | 9117 | 2257 | Scala | 422 | An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs | 2026-12-31T08:51:54Z |
+| 13 | [finagle](https://github.com/twitter/finagle) | 8866 | 1423 | Scala | 59 | A fault tolerant, protocol-agnostic RPC system | 2026-12-14T20:10:52Z |
 | 14 | [snowflake](https://github.com/twitter-archive/snowflake) | 7747 | 1104 | Scala | 2 | Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees. | 2020-07-22T18:08:14Z |
-| 15 | [XiangShan](https://github.com/OpenXiangShan/XiangShan) | 7505 | 1024 | Scala | 302 | Open-source high-performance RISC-V processor | 2027-01-01T03:41:47Z |
+| 15 | [XiangShan](https://github.com/OpenXiangShan/XiangShan) | 7507 | 1024 | Scala | 309 | Open-source high-performance RISC-V processor | 2027-01-02T02:44:43Z |
 | 16 | [snowplow](https://github.com/snowplow/snowplow) | 7059 | 1171 | Scala | 59 | The leader in Customer Data Infrastructure | 2026-12-31T09:05:49Z |
-| 17 | [gatling](https://github.com/gatling/gatling) | 6983 | 1209 | Scala | 10 | Modern Load Testing as Code | 2026-12-15T14:37:14Z |
+| 17 | [gatling](https://github.com/gatling/gatling) | 6981 | 1209 | Scala | 10 | Modern Load Testing as Code | 2026-12-15T14:37:14Z |
 | 18 | [ArnoldC](https://github.com/lhartikk/ArnoldC) | 6879 | 295 | Scala | 69 | Arnold Schwarzenegger based programming language | 2024-01-31T22:40:52Z |
 | 19 | [openwhisk](https://github.com/apache/openwhisk) | 6810 | 1179 | Scala | 410 | Apache OpenWhisk is an open source serverless cloud platform | 2026-11-13T19:15:59Z |
-| 20 | [scala3](https://github.com/scala/scala3) | 6353 | 1209 | Scala | 1740 | The Scala 3 compiler, also known as Dotty. | 2026-12-31T18:46:52Z |
-| 21 | [frontend](https://github.com/guardian/frontend) | 5902 | 567 | Scala | 154 | The Guardian DotCom. | 2026-12-31T10:58:46Z |
-| 22 | [fpinscala](https://github.com/fpinscala/fpinscala) | 5890 | 3028 | Scala | 79 | Code, exercises, answers, and hints to go along with the book "Functional Programming in Scala" | 2024-12-11T18:19:58Z |
-| 23 | [cats](https://github.com/typelevel/cats) | 5486 | 1240 | Scala | 223 | Lightweight, modular, and extensible library for functional programming. | 2026-12-29T02:02:53Z |
+| 20 | [scala3](https://github.com/scala/scala3) | 6353 | 1209 | Scala | 1742 | The Scala 3 compiler, also known as Dotty. | 2027-01-01T21:08:50Z |
+| 21 | [frontend](https://github.com/guardian/frontend) | 5902 | 567 | Scala | 154 | The Guardian DotCom. | 2027-01-01T23:02:20Z |
+| 22 | [fpinscala](https://github.com/fpinscala/fpinscala) | 5890 | 3027 | Scala | 79 | Code, exercises, answers, and hints to go along with the book "Functional Programming in Scala" | 2024-12-11T18:19:58Z |
+| 23 | [cats](https://github.com/typelevel/cats) | 5486 | 1240 | Scala | 223 | Lightweight, modular, and extensible library for functional programming. | 2027-01-01T20:13:19Z |
 | 24 | [linkerd](https://github.com/linkerd/linkerd) | 5297 | 491 | Scala | 134 | Old repo for Linkerd 1.x. See the linkerd2 repo for Linkerd   2.x. | 2023-03-04T18:59:40Z |
 | 25 | [SynapseML](https://github.com/microsoft/SynapseML) | 5268 | 876 | Scala | 145 | Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark | 2026-12-24T02:52:44Z |
-| 26 | [sbt](https://github.com/sbt/sbt) | 4960 | 1054 | Scala | 456 | sbt, the interactive build tool | 2026-12-28T13:35:12Z |
-| 27 | [chisel](https://github.com/chipsalliance/chisel) | 4868 | 675 | Scala | 352 | Chisel: A Modern Hardware Design Language | 2026-12-28T17:58:16Z |
+| 26 | [sbt](https://github.com/sbt/sbt) | 4959 | 1054 | Scala | 456 | sbt, the interactive build tool | 2026-12-28T13:35:12Z |
+| 27 | [chisel](https://github.com/chipsalliance/chisel) | 4867 | 675 | Scala | 352 | Chisel: A Modern Hardware Design Language | 2026-12-28T17:58:16Z |
 | 28 | [aerosolve](https://github.com/airbnb/aerosolve) | 4807 | 557 | Scala | 6 | A machine learning package built for humans. | 2026-12-03T18:29:53Z |
-| 29 | [scala-native](https://github.com/scala-native/scala-native) | 4728 | 413 | Scala | 225 | Your favorite language gets closer to bare metal. | 2027-01-01T03:25:46Z |
-| 30 | [scala-js](https://github.com/scala-js/scala-js) | 4714 | 405 | Scala | 36 | Scala.js, the Scala to JavaScript compiler | 2026-12-28T19:50:35Z |
-| 31 | [scalaz](https://github.com/scalaz/scalaz) | 4669 | 695 | Scala | 122 | Principled Functional Programming in Scala | 2026-12-31T08:19:38Z |
-| 32 | [zio](https://github.com/zio/zio) | 4455 | 1608 | Scala | 242 | ZIO — A type-safe, composable library for async and concurrent programming in Scala | 2027-01-01T03:37:42Z |
+| 29 | [scala-native](https://github.com/scala-native/scala-native) | 4728 | 413 | Scala | 225 | Your favorite language gets closer to bare metal. | 2027-01-02T01:52:53Z |
+| 30 | [scala-js](https://github.com/scala-js/scala-js) | 4713 | 405 | Scala | 36 | Scala.js, the Scala to JavaScript compiler | 2026-12-28T19:50:35Z |
+| 31 | [scalaz](https://github.com/scalaz/scalaz) | 4668 | 695 | Scala | 122 | Principled Functional Programming in Scala | 2026-12-31T08:19:38Z |
+| 32 | [zio](https://github.com/zio/zio) | 4453 | 1608 | Scala | 189 | ZIO — A type-safe, composable library for async and concurrent programming in Scala | 2027-01-02T02:15:16Z |
 | 33 | [chronos](https://github.com/mesos/chronos) | 4368 | 514 | Scala | 210 | Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules | 2022-06-29T19:43:36Z |
-| 34 | [spark-nlp](https://github.com/JohnSnowLabs/spark-nlp) | 4166 | 740 | Scala | 16 | State of the Art Natural Language Processing | 2026-12-31T18:56:33Z |
+| 34 | [spark-nlp](https://github.com/JohnSnowLabs/spark-nlp) | 4165 | 742 | Scala | 16 | State of the Art Natural Language Processing | 2026-12-31T18:56:33Z |
 | 35 | [marathon](https://github.com/d2iq-archive/marathon) | 4013 | 825 | Scala | 27 | Deploy and manage containers (including Docker) on top of Apache Mesos at scale. | 2022-09-08T05:13:23Z |
 | 36 | [TheHive](https://github.com/TheHive-Project/TheHive) | 3953 | 716 | Scala | 821 | TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website: | 2025-07-25T13:57:27Z |
 | 37 | [rocket-chip](https://github.com/chipsalliance/rocket-chip) | 3935 | 1330 | Scala | 327 | Rocket Chip Generator | 2026-11-24T06:15:28Z |
 | 38 | [diffy](https://github.com/twitter-archive/diffy) | 3797 | 361 | Scala | 0 | Find potential bugs in your services with Diffy | 2020-07-01T19:13:06Z |
-| 39 | [joern](https://github.com/joernio/joern) | 3744 | 489 | Scala | 176 | Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc | 2026-12-29T19:03:32Z |
+| 39 | [joern](https://github.com/joernio/joern) | 3743 | 489 | Scala | 176 | Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc | 2026-12-29T19:03:32Z |
 | 40 | [deequ](https://github.com/awslabs/deequ) | 3676 | 579 | Scala | 64 | Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. | 2026-12-29T21:28:13Z |
-| 41 | [atlas](https://github.com/Netflix/atlas) | 3593 | 373 | Scala | 8 | In-memory dimensional time series database. | 2026-12-28T19:00:04Z |
-| 42 | [scalding](https://github.com/twitter/scalding) | 3520 | 694 | Scala | 287 | A Scala API for Cascading | 2023-05-28T19:18:59Z |
+| 41 | [atlas](https://github.com/Netflix/atlas) | 3593 | 373 | Scala | 9 | In-memory dimensional time series database. | 2026-12-28T19:00:04Z |
+| 42 | [scalding](https://github.com/twitter/scalding) | 3519 | 694 | Scala | 287 | A Scala API for Cascading | 2023-05-28T19:18:59Z |
 | 43 | [breeze](https://github.com/scalanlp/breeze) | 3472 | 683 | Scala | 88 | Breeze is/was a numerical processing library for Scala. | 2025-10-04T22:40:06Z |
 | 44 | [CoolplaySpark](https://github.com/lw-lin/CoolplaySpark) | 3470 | 1371 | Scala | 31 | 酷玩 Spark: Spark 源代码解析、Spark 类库等 | 2022-05-18T08:55:54Z |
-| 45 | [shapeless](https://github.com/milessabin/shapeless) | 3403 | 520 | Scala | 28 | Generic programming for Scala | 2026-12-22T08:23:31Z |
+| 45 | [shapeless](https://github.com/milessabin/shapeless) | 3402 | 520 | Scala | 28 | Generic programming for Scala | 2026-12-22T08:23:31Z |
 | 46 | [flockdb](https://github.com/twitter-archive/flockdb) | 3303 | 242 | Scala | 0 | A distributed, fault-tolerant graph database | 2017-03-16T23:11:18Z |
 | 47 | [Spark-The-Definitive-Guide](https://github.com/databricks/Spark-The-Definitive-Guide) | 3157 | 2913 | Scala | 26 | Spark: The Definitive Guide's Code Repository | 2020-08-26T08:17:35Z |
-| 48 | [shadowsocksr-v2ray-trojan-android](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) | 3140 | 369 | Scala | 95 | A simple client for Android | 2024-02-25T00:32:29Z |
-| 49 | [NotProton](https://github.com/NotProtonNot/NotProton) | 3138 | 181 | Scala | 29 | Steam Play for macOS | 2026-12-28T04:03:49Z |
-| 50 | [elasticmq](https://github.com/softwaremill/elasticmq) | 2971 | 207 | Scala | 22 | In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded. | 2026-12-30T09:20:00Z |
+| 48 | [NotProton](https://github.com/NotProtonNot/NotProton) | 3142 | 181 | Scala | 29 | Steam Play for macOS | 2026-12-28T04:03:49Z |
+| 49 | [shadowsocksr-v2ray-trojan-android](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) | 3140 | 369 | Scala | 95 | A simple client for Android | 2024-02-25T00:32:29Z |
+| 50 | [elasticmq](https://github.com/softwaremill/elasticmq) | 2972 | 208 | Scala | 22 | In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded. | 2026-12-30T09:20:00Z |
 | 51 | [spark-jobserver](https://github.com/spark-jobserver/spark-jobserver) | 2835 | 959 | Scala | 108 | REST job server for Apache Spark | 2026-03-03T12:09:21Z |
-| 52 | [mill](https://github.com/com-lihaoyi/mill) | 2813 | 452 | Scala | 189 | A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools | 2026-12-28T10:56:51Z |
+| 52 | [mill](https://github.com/com-lihaoyi/mill) | 2812 | 452 | Scala | 189 | A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools | 2026-12-28T10:56:51Z |
 | 53 | [kestrel](https://github.com/twitter-archive/kestrel) | 2747 | 305 | Scala | 24 | simple, distributed message queue system (inactive) | 2016-01-22T07:54:28Z |
 | 54 | [node2vec](https://github.com/aditya-grover/node2vec) | 2740 | 903 | Scala | 83 | None | 2022-07-21T14:37:25Z |
-| 55 | [util](https://github.com/twitter/util) | 2715 | 563 | Scala | 5 | Wonderful reusable code from Twitter | 2025-12-08T14:10:27Z |
-| 56 | [slick](https://github.com/slick/slick) | 2667 | 612 | Scala | 108 | Slick (Scala Language Integrated Connection Kit) is a modern database query and access library for Scala | 2026-12-31T20:36:09Z |
+| 55 | [util](https://github.com/twitter/util) | 2714 | 563 | Scala | 5 | Wonderful reusable code from Twitter | 2025-12-08T14:10:27Z |
+| 56 | [slick](https://github.com/slick/slick) | 2666 | 612 | Scala | 108 | Slick (Scala Language Integrated Connection Kit) is a modern database query and access library for Scala | 2026-12-31T20:36:09Z |
 | 57 | [scala-exercises](https://github.com/scala-exercises/scala-exercises) | 2650 | 531 | Scala | 49 | The easy way to learn Scala. | 2025-09-23T13:18:05Z |
-| 58 | [scalatra](https://github.com/scalatra/scalatra) | 2649 | 331 | Scala | 65 | Tiny Scala high-performance, async web framework, inspired by Sinatra | 2026-12-26T09:07:12Z |
-| 59 | [scio](https://github.com/spotify/scio) | 2637 | 544 | Scala | 112 | A Scala API for Apache Beam and Google Cloud Dataflow. | 2026-12-22T19:21:34Z |
-| 60 | [http4s](https://github.com/http4s/http4s) | 2629 | 821 | Scala | 260 | A minimal, idiomatic Scala interface for HTTP | 2026-12-29T15:57:28Z |
-| 61 | [lagom](https://github.com/lagom/lagom) | 2629 | 613 | Scala | 446 | Reactive Microservices for the JVM | 2023-08-14T13:43:48Z |
-| 62 | [Ammonite](https://github.com/com-lihaoyi/Ammonite) | 2627 | 362 | Scala | 127 | Scala Scripting | 2026-08-31T03:40:12Z |
-| 63 | [circe](https://github.com/circe/circe) | 2542 | 548 | Scala | 111 | Yet another JSON library for Scala | 2026-12-14T10:35:35Z |
-| 64 | [chipyard](https://github.com/ucb-bar/chipyard) | 2520 | 966 | Scala | 158 | An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more | 2026-12-25T06:21:38Z |
+| 58 | [scalatra](https://github.com/scalatra/scalatra) | 2648 | 331 | Scala | 65 | Tiny Scala high-performance, async web framework, inspired by Sinatra | 2026-12-26T09:07:12Z |
+| 59 | [scio](https://github.com/spotify/scio) | 2636 | 545 | Scala | 112 | A Scala API for Apache Beam and Google Cloud Dataflow. | 2026-12-22T19:21:34Z |
+| 60 | [http4s](https://github.com/http4s/http4s) | 2628 | 821 | Scala | 260 | A minimal, idiomatic Scala interface for HTTP | 2026-12-29T15:57:28Z |
+| 61 | [lagom](https://github.com/lagom/lagom) | 2628 | 613 | Scala | 446 | Reactive Microservices for the JVM | 2023-08-14T13:43:48Z |
+| 62 | [Ammonite](https://github.com/com-lihaoyi/Ammonite) | 2626 | 361 | Scala | 127 | Scala Scripting | 2026-08-31T03:40:12Z |
+| 63 | [circe](https://github.com/circe/circe) | 2541 | 548 | Scala | 111 | Yet another JSON library for Scala | 2026-12-14T10:35:35Z |
+| 64 | [chipyard](https://github.com/ucb-bar/chipyard) | 2521 | 967 | Scala | 158 | An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more | 2026-12-25T06:21:38Z |
 | 65 | [spray](https://github.com/spray/spray) | 2487 | 547 | Scala | 69 | A suite of scala libraries for building and consuming RESTful web services on top of Akka: lightweight, asynchronous, non-blocking, actor-based, testable | 2017-02-21T11:03:37Z |
 | 66 | [metarank](https://github.com/metarank/metarank) | 2473 | 116 | Scala | 90 | A low code Machine Learning personalized ranking service for articles, listings, search results, recommendations that boosts user engagement. A friendly Learn-to-Rank engine | 2026-12-29T14:48:37Z |
 | 67 | [SZT-bigdata](https://github.com/geekyouth/SZT-bigdata) | 2468 | 607 | Scala | 1 | 深圳地铁大数据客流分析系统🚇🚄🌟 | 2026-05-12T06:07:08Z |
-| 68 | [fs2](https://github.com/typelevel/fs2) | 2462 | 633 | Scala | 108 | Compositional, streaming I/O library for Scala | 2026-12-29T00:31:33Z |
-| 69 | [kyuubi](https://github.com/apache/kyuubi) | 2388 | 1064 | Scala | 486 | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. | 2027-01-01T03:52:32Z |
-| 70 | [metals](https://github.com/scalameta/metals) | 2350 | 466 | Scala | 250 | Scala language server with rich IDE features 🚀  | 2026-12-31T14:07:32Z |
-| 71 | [riscv-boom](https://github.com/riscv-boom/riscv-boom) | 2310 | 554 | Scala | 220 | SonicBOOM: The Berkeley Out-of-Order Machine | 2026-12-13T20:08:44Z |
-| 72 | [algebird](https://github.com/twitter/algebird) | 2297 | 344 | Scala | 73 | Abstract Algebra for Scala | 2025-11-21T04:01:23Z |
+| 68 | [fs2](https://github.com/typelevel/fs2) | 2461 | 633 | Scala | 108 | Compositional, streaming I/O library for Scala | 2027-01-01T20:23:42Z |
+| 69 | [kyuubi](https://github.com/apache/kyuubi) | 2388 | 1065 | Scala | 486 | Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses. | 2027-01-01T04:12:31Z |
+| 70 | [metals](https://github.com/scalameta/metals) | 2349 | 466 | Scala | 250 | Scala language server with rich IDE features 🚀  | 2027-01-01T23:26:25Z |
+| 71 | [riscv-boom](https://github.com/riscv-boom/riscv-boom) | 2310 | 554 | Scala | 221 | SonicBOOM: The Berkeley Out-of-Order Machine | 2026-12-13T20:08:44Z |
+| 72 | [algebird](https://github.com/twitter/algebird) | 2297 | 345 | Scala | 73 | Abstract Algebra for Scala | 2025-11-21T04:01:23Z |
 | 73 | [TransmogrifAI](https://github.com/salesforce/TransmogrifAI) | 2281 | 396 | Scala | 35 | TransmogrifAI (pronounced trăns-mŏgˈrə-fī) is an AutoML library for building modular, reusable, strongly typed machine learning workflows on Apache Spark with minimal hand-tuning | 2026-06-02T18:03:07Z |
-| 74 | [finatra](https://github.com/twitter/finatra) | 2269 | 402 | Scala | 16 | Fast, testable, Scala services built on TwitterServer and Finagle | 2025-08-18T21:11:27Z |
-| 75 | [cats-effect](https://github.com/typelevel/cats-effect) | 2256 | 587 | Scala | 191 | The pure asynchronous runtime for Scala | 2027-01-01T01:26:59Z |
+| 74 | [finatra](https://github.com/twitter/finatra) | 2268 | 402 | Scala | 16 | Fast, testable, Scala services built on TwitterServer and Finagle | 2025-08-18T21:11:27Z |
+| 75 | [cats-effect](https://github.com/typelevel/cats-effect) | 2256 | 586 | Scala | 179 | The pure asynchronous runtime for Scala | 2027-01-01T22:48:04Z |
 | 76 | [gizzard](https://github.com/twitter-archive/gizzard) | 2240 | 204 | Scala | 0 | [Archived] A flexible sharding framework for creating eventually-consistent distributed datastores | 2017-03-16T23:21:54Z |
-| 77 | [doobie](https://github.com/typelevel/doobie) | 2228 | 374 | Scala | 125 | Functional JDBC layer for Scala. | 2026-12-31T21:02:26Z |
+| 77 | [doobie](https://github.com/typelevel/doobie) | 2227 | 374 | Scala | 125 | Functional JDBC layer for Scala. | 2027-01-01T20:22:02Z |
 | 78 | [s3_website](https://github.com/laurilehmijoki/s3_website) | 2211 | 174 | Scala | 70 | Manage an S3 website: sync, deliver via CloudFront, benefit from advanced S3 website features. | 2023-03-23T05:42:25Z |
-| 79 | [zio-quill](https://github.com/zio/zio-quill) | 2168 | 356 | Scala | 275 | Compile-time Language Integrated Queries for Scala | 2027-01-01T01:49:57Z |
-| 80 | [coursier](https://github.com/coursier/coursier) | 2146 | 334 | Scala | 383 | Pure Scala Artifact Fetching | 2026-12-31T03:58:15Z |
-| 81 | [summingbird](https://github.com/twitter/summingbird) | 2119 | 253 | Scala | 148 | Streaming MapReduce with Scalding and Storm | 2022-01-19T17:31:02Z |
-| 82 | [scaloid](https://github.com/pocorall/scaloid) | 2085 | 156 | Scala | 17 | Scaloid makes your Android code easy to understand and maintain. | 2026-08-20T07:32:39Z |
+| 79 | [zio-quill](https://github.com/zio/zio-quill) | 2168 | 356 | Scala | 275 | Compile-time Language Integrated Queries for Scala | 2027-01-02T00:24:49Z |
+| 80 | [coursier](https://github.com/coursier/coursier) | 2145 | 334 | Scala | 383 | Pure Scala Artifact Fetching | 2026-12-31T03:58:15Z |
+| 81 | [summingbird](https://github.com/twitter/summingbird) | 2118 | 253 | Scala | 148 | Streaming MapReduce with Scalding and Storm | 2022-01-19T17:31:02Z |
+| 82 | [scaloid](https://github.com/pocorall/scaloid) | 2084 | 156 | Scala | 17 | Scaloid makes your Android code easy to understand and maintain. | 2026-08-20T07:32:39Z |
 | 83 | [SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) | 2074 | 405 | Scala | 135 | Scala based HDL | 2026-12-30T08:47:10Z |
 | 84 | [Vale](https://github.com/ValeLang/Vale) | 2035 | 60 | Scala | 243 | Compiler for the Vale programming language - http://vale.dev/ | 2026-09-23T04:23:25Z |
-| 85 | [scalacheck](https://github.com/typelevel/scalacheck) | 1966 | 392 | Scala | 55 | Property-based testing for Scala | 2026-12-21T04:12:23Z |
-| 86 | [textteaser](https://github.com/MojoJolo/textteaser) | 1965 | 247 | Scala | 5 | TextTeaser is an automatic summarization algorithm. | 2018-02-07T06:42:57Z |
-| 87 | [sangria](https://github.com/sangria-graphql/sangria) | 1961 | 221 | Scala | 51 | Scala GraphQL implementation | 2026-12-20T12:34:52Z |
-| 88 | [cassandra-spark-connector](https://github.com/apache/cassandra-spark-connector) | 1961 | 932 | Scala | 0 | Apache Spark to Apache Cassandra connector | 2025-04-29T09:28:59Z |
+| 85 | [textteaser](https://github.com/MojoJolo/textteaser) | 1965 | 247 | Scala | 5 | TextTeaser is an automatic summarization algorithm. | 2018-02-07T06:42:57Z |
+| 86 | [scalacheck](https://github.com/typelevel/scalacheck) | 1965 | 392 | Scala | 55 | Property-based testing for Scala | 2027-01-01T21:36:32Z |
+| 87 | [cassandra-spark-connector](https://github.com/apache/cassandra-spark-connector) | 1961 | 932 | Scala | 0 | Apache Spark to Apache Cassandra connector | 2025-04-29T09:28:59Z |
+| 88 | [sangria](https://github.com/sangria-graphql/sangria) | 1960 | 221 | Scala | 51 | Scala GraphQL implementation | 2026-12-20T12:34:52Z |
 | 89 | [feathr](https://github.com/feathr-ai/feathr) | 1945 | 245 | Scala | 140 | Feathr – A scalable, unified data and AI engineering platform for enterprise | 2024-04-04T19:17:41Z |
 | 90 | [monix](https://github.com/monix/monix) | 1932 | 242 | Scala | 81 | Asynchronous, Reactive Programming for Scala and Scala.js. | 2026-12-28T09:11:25Z |
 | 91 | [byzer-lang](https://github.com/byzer-org/byzer-lang) | 1827 | 534 | Scala | 113 | Byzer (former MLSQL): A low-code open-source programming language for data pipeline, analytics and AI. | 2024-05-29T08:24:09Z |
-| 92 | [spire](https://github.com/typelevel/spire) | 1773 | 238 | Scala | 133 | Powerful new number types and numeric abstractions for Scala. | 2026-12-21T00:35:11Z |
-| 93 | [OpenComputers](https://github.com/MightyPirates/OpenComputers) | 1753 | 529 | Scala | 130 | Home of the OpenComputers mod for Minecraft. | 2026-08-04T16:07:14Z |
-| 94 | [giter8](https://github.com/foundweekends/giter8) | 1751 | 226 | Scala | 48 | a command line tool to apply templates defined on GitHub  | 2026-12-29T21:36:51Z |
-| 95 | [graphcool-framework](https://github.com/Graphcool/graphcool-framework) | 1751 | 124 | Scala | 498 | None | 2020-09-04T16:57:58Z |
+| 92 | [spire](https://github.com/typelevel/spire) | 1772 | 238 | Scala | 133 | Powerful new number types and numeric abstractions for Scala. | 2027-01-01T20:38:52Z |
+| 93 | [OpenComputers](https://github.com/MightyPirates/OpenComputers) | 1753 | 530 | Scala | 130 | Home of the OpenComputers mod for Minecraft. | 2026-08-04T16:07:14Z |
+| 94 | [graphcool-framework](https://github.com/Graphcool/graphcool-framework) | 1751 | 124 | Scala | 498 | None | 2020-09-04T16:57:58Z |
+| 95 | [giter8](https://github.com/foundweekends/giter8) | 1750 | 226 | Scala | 48 | a command line tool to apply templates defined on GitHub  | 2026-12-29T21:36:51Z |
 | 96 | [OBP-API](https://github.com/OpenBankProject/OBP-API) | 1749 | 491 | Scala | 198 | An open source RESTful API platform for banks that supports Open Banking, XS2A, PSD2 and Open Finance through access to accounts, transactions, counterparties, payments, entitlements and metadata - plus a host of internal banking and management APIs. | 2026-12-31T07:29:51Z |
-| 97 | [refined](https://github.com/fthomas/refined) | 1734 | 150 | Scala | 58 | Refinement types for Scala | 2026-12-09T19:56:36Z |
-| 98 | [Monocle](https://github.com/optics-dev/Monocle) | 1702 | 208 | Scala | 52 | Optics library for Scala | 2026-12-07T21:40:59Z |
-| 99 | [pekko](https://github.com/apache/pekko) | 1689 | 228 | Scala | 132 | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala | 2026-12-31T20:16:40Z |
-| 100 | [skunk](https://github.com/typelevel/skunk) | 1666 | 177 | Scala | 76 | A data access library for Scala + Postgres. | 2026-12-29T00:33:22Z |
+| 97 | [refined](https://github.com/fthomas/refined) | 1733 | 150 | Scala | 58 | Refinement types for Scala | 2026-12-09T19:56:36Z |
+| 98 | [Monocle](https://github.com/optics-dev/Monocle) | 1701 | 208 | Scala | 52 | Optics library for Scala | 2026-12-07T21:40:59Z |
+| 99 | [pekko](https://github.com/apache/pekko) | 1689 | 228 | Scala | 132 | Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala | 2027-01-01T17:31:20Z |
+| 100 | [gemmini](https://github.com/ucb-bar/gemmini) | 1666 | 321 | Scala | 115 | Berkeley's Spatial Array Generator | 2026-12-09T09:15:37Z |
 

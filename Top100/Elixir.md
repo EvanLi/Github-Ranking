@@ -6,55 +6,55 @@
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
 | 1 | [anoma](https://github.com/anoma/anoma) | 33466 | 4112 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15T14:56:43Z |
-| 2 | [analytics](https://github.com/plausible/analytics) | 30279 | 1994 | Elixir | 24 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | 2026-12-31T15:21:24Z |
-| 3 | [symphony](https://github.com/openai/symphony) | 28791 | 2961 | Elixir | 0 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | 2026-09-15T22:14:59Z |
-| 4 | [elixir](https://github.com/elixir-lang/elixir) | 26836 | 3568 | Elixir | 14 | Simple from zero to scale | 2026-12-31T14:14:40Z |
-| 5 | [phoenix](https://github.com/phoenixframework/phoenix) | 23244 | 3153 | Elixir | 18 | Peace of mind from prototype to production | 2026-12-30T12:58:32Z |
+| 2 | [analytics](https://github.com/plausible/analytics) | 30294 | 1994 | Elixir | 25 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | 2027-01-01T04:57:05Z |
+| 3 | [symphony](https://github.com/openai/symphony) | 28813 | 2964 | Elixir | 0 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | 2026-09-15T22:14:59Z |
+| 4 | [elixir](https://github.com/elixir-lang/elixir) | 26838 | 3567 | Elixir | 14 | Simple from zero to scale | 2027-01-02T00:47:21Z |
+| 5 | [phoenix](https://github.com/phoenixframework/phoenix) | 23246 | 3156 | Elixir | 18 | Peace of mind from prototype to production | 2027-01-01T11:15:40Z |
 | 6 | [awesome-elixir](https://github.com/h4cc/awesome-elixir) | 13155 | 1200 | Elixir | 11 | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | 2025-10-12T18:06:13Z |
-| 7 | [teslamate](https://github.com/teslamate-org/teslamate) | 9478 | 1073 | Elixir | 79 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | 2026-12-31T18:02:28Z |
-| 8 | [firezone](https://github.com/firezone/firezone) | 9241 | 471 | Elixir | 312 | Blazing-fast remote access | 2026-12-31T22:45:17Z |
-| 9 | [realtime](https://github.com/supabase/realtime) | 7716 | 506 | Elixir | 50 | Broadcast, Presence, and Postgres Changes via WebSockets | 2026-12-31T15:47:19Z |
-| 10 | [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6845 | 1080 | Elixir | 12 | Rich, real-time user experiences with server-rendered HTML | 2026-12-29T16:02:39Z |
-| 11 | [ecto](https://github.com/elixir-ecto/ecto) | 6514 | 1497 | Elixir | 2 | A toolkit for data mapping and language integrated query. | 2026-12-30T17:35:50Z |
-| 12 | [livebook](https://github.com/livebook-dev/livebook) | 6149 | 558 | Elixir | 16 | Automate code & data workflows with interactive Elixir notebooks | 2027-01-01T00:06:02Z |
-| 13 | [papercups](https://github.com/papercups-io/papercups) | 6120 | 578 | Elixir | 160 | Open-source live customer chat | 2024-02-15T05:21:47Z |
-| 14 | [tuist](https://github.com/tuist/tuist) | 5900 | 793 | Elixir | 195 | Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI. | 2026-12-31T22:23:44Z |
-| 15 | [pinchflat](https://github.com/kieraneglin/pinchflat) | 5522 | 185 | Elixir | 202 | Your next YouTube media manager | 2025-12-16T18:53:22Z |
-| 16 | [credo](https://github.com/rrrene/credo) | 5244 | 470 | Elixir | 22 | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. | 2026-12-30T20:43:28Z |
-| 17 | [blockscout](https://github.com/blockscout/blockscout) | 4810 | 3247 | Elixir | 101 | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.  | 2026-12-31T15:33:43Z |
+| 7 | [teslamate](https://github.com/teslamate-org/teslamate) | 9487 | 1074 | Elixir | 78 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | 2027-01-01T18:43:35Z |
+| 8 | [firezone](https://github.com/firezone/firezone) | 9242 | 471 | Elixir | 313 | Blazing-fast remote access | 2027-01-01T22:03:55Z |
+| 9 | [realtime](https://github.com/supabase/realtime) | 7717 | 506 | Elixir | 50 | Broadcast, Presence, and Postgres Changes via WebSockets | 2026-12-31T15:47:19Z |
+| 10 | [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6845 | 1081 | Elixir | 13 | Rich, real-time user experiences with server-rendered HTML | 2027-01-01T17:10:33Z |
+| 11 | [ecto](https://github.com/elixir-ecto/ecto) | 6515 | 1496 | Elixir | 2 | A toolkit for data mapping and language integrated query. | 2027-01-01T17:05:24Z |
+| 12 | [livebook](https://github.com/livebook-dev/livebook) | 6154 | 558 | Elixir | 16 | Automate code & data workflows with interactive Elixir notebooks | 2027-01-01T00:06:02Z |
+| 13 | [papercups](https://github.com/papercups-io/papercups) | 6121 | 578 | Elixir | 160 | Open-source live customer chat | 2024-02-15T05:21:47Z |
+| 14 | [tuist](https://github.com/tuist/tuist) | 5901 | 795 | Elixir | 196 | Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI. | 2027-01-02T00:03:15Z |
+| 15 | [pinchflat](https://github.com/kieraneglin/pinchflat) | 5524 | 185 | Elixir | 202 | Your next YouTube media manager | 2025-12-16T18:53:22Z |
+| 16 | [credo](https://github.com/rrrene/credo) | 5245 | 471 | Elixir | 22 | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. | 2027-01-01T20:34:59Z |
+| 17 | [blockscout](https://github.com/blockscout/blockscout) | 4813 | 3248 | Elixir | 101 | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.  | 2026-12-31T15:33:43Z |
 | 18 | [elixir_style_guide](https://github.com/christopheradams/elixir_style_guide) | 4426 | 299 | Elixir | 8 | A community driven style guide for Elixir | 2024-05-10T03:55:51Z |
-| 19 | [absinthe](https://github.com/absinthe-graphql/absinthe) | 4402 | 569 | Elixir | 34 | The GraphQL toolkit for Elixir | 2026-12-11T22:02:59Z |
+| 19 | [absinthe](https://github.com/absinthe-graphql/absinthe) | 4403 | 569 | Elixir | 34 | The GraphQL toolkit for Elixir | 2026-12-11T22:02:59Z |
 | 20 | [oban](https://github.com/oban-bg/oban) | 4009 | 385 | Elixir | 2 | 💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL | 2026-12-30T12:11:10Z |
 | 21 | [elixirschool](https://github.com/elixirschool/elixirschool) | 3677 | 1074 | Elixir | 3 | The content behind Elixir School, the premier destination for people seeking to learn and master the Elixir programming language. | 2026-12-03T16:17:28Z |
 | 22 | [guardian](https://github.com/ueberauth/guardian) | 3519 | 387 | Elixir | 3 | Elixir Authentication | 2026-12-29T19:49:09Z |
 | 23 | [magnetissimo](https://github.com/sergiotapia/magnetissimo) | 3135 | 191 | Elixir | 0 | Web application that indexes all popular torrent sites, and saves it to the local database. | 2026-12-19T23:58:25Z |
 | 24 | [30-days-of-elixir](https://github.com/seven1m/30-days-of-elixir) | 3065 | 418 | Elixir | 0 | A walk through the Elixir language in 30 exercises. | 2022-04-13T18:14:27Z |
-| 25 | [plug](https://github.com/elixir-plug/plug) | 3020 | 615 | Elixir | 4 | Compose web applications with functions | 2026-12-22T10:03:17Z |
+| 25 | [plug](https://github.com/elixir-plug/plug) | 3020 | 616 | Elixir | 4 | Compose web applications with functions | 2026-12-22T10:03:17Z |
 | 26 | [distillery](https://github.com/bitwalker/distillery) | 2954 | 397 | Elixir | 44 | Simplify deployments in Elixir with OTP releases! | 2024-08-04T05:50:57Z |
-| 27 | [nx](https://github.com/elixir-nx/nx) | 2931 | 240 | Elixir | 8 | Multi-dimensional arrays (tensors) and numerical definitions for Elixir | 2026-12-31T07:23:20Z |
-| 28 | [changelog.com](https://github.com/thechangelog/changelog.com) | 2777 | 247 | Elixir | 10 | Changelog makes world-class developer pods. This is our open source platform. | 2026-12-28T21:51:20Z |
+| 27 | [nx](https://github.com/elixir-nx/nx) | 2930 | 240 | Elixir | 8 | Multi-dimensional arrays (tensors) and numerical definitions for Elixir | 2026-12-31T07:23:20Z |
+| 28 | [changelog.com](https://github.com/thechangelog/changelog.com) | 2778 | 248 | Elixir | 10 | Changelog makes world-class developer pods. This is our open source platform. | 2026-12-28T21:51:20Z |
 | 29 | [broadway](https://github.com/elixir-broadway/broadway) | 2704 | 182 | Elixir | 4 | Concurrent and multi-stage data ingestion and data processing with Elixir | 2026-11-06T12:35:57Z |
-| 30 | [ash](https://github.com/ash-project/ash) | 2586 | 486 | Elixir | 78 | A declarative, extensible framework for building Elixir applications. | 2026-12-30T20:55:57Z |
-| 31 | [nerves](https://github.com/nerves-project/nerves) | 2522 | 209 | Elixir | 9 | Craft and deploy bulletproof embedded software in Elixir | 2026-12-31T02:49:02Z |
+| 30 | [ash](https://github.com/ash-project/ash) | 2589 | 486 | Elixir | 79 | A declarative, extensible framework for building Elixir applications. | 2027-01-01T23:11:21Z |
+| 31 | [nerves](https://github.com/nerves-project/nerves) | 2523 | 209 | Elixir | 9 | Craft and deploy bulletproof embedded software in Elixir | 2026-12-31T02:49:02Z |
 | 32 | [asciinema-server](https://github.com/asciinema/asciinema-server) | 2512 | 295 | Elixir | 1 | Platform for hosting and sharing terminal session recordings | 2026-12-06T16:26:17Z |
 | 33 | [quantum-core](https://github.com/quantum-elixir/quantum-core) | 2419 | 156 | Elixir | 8 | :watch: Cron-like job scheduler for Elixir | 2026-12-22T11:13:37Z |
 | 34 | [elixir-koans](https://github.com/elixirkoans/elixir-koans) | 2400 | 612 | Elixir | 19 | Elixir learning exercises | 2025-09-23T14:43:16Z |
-| 35 | [supavisor](https://github.com/supabase/supavisor) | 2304 | 138 | Elixir | 36 | A cloud-native, multi-tenant Postgres connection pooler. | 2026-12-31T18:08:17Z |
-| 36 | [keila](https://github.com/pentacent/keila) | 2285 | 194 | Elixir | 81 | Open Source Newsletter Tool. | 2026-12-18T13:53:24Z |
+| 35 | [supavisor](https://github.com/supabase/supavisor) | 2305 | 138 | Elixir | 36 | A cloud-native, multi-tenant Postgres connection pooler. | 2027-01-01T12:12:52Z |
+| 36 | [keila](https://github.com/pentacent/keila) | 2285 | 194 | Elixir | 81 | Open Source Newsletter Tool. | 2027-01-01T15:22:40Z |
 | 37 | [httpoison](https://github.com/edgurgel/httpoison) | 2283 | 350 | Elixir | 29 | Yet Another HTTP client for Elixir powered by hackney | 2026-11-18T01:06:52Z |
-| 38 | [sequin](https://github.com/sequinstream/sequin) | 2244 | 156 | Elixir | 59 | Postgres change data capture to streams, queues, and search indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more | 2026-02-23T23:39:01Z |
+| 38 | [sequin](https://github.com/sequinstream/sequin) | 2243 | 156 | Elixir | 59 | Postgres change data capture to streams, queues, and search indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more | 2026-02-23T23:39:01Z |
 | 39 | [phoenix_live_dashboard](https://github.com/phoenixframework/phoenix_live_dashboard) | 2181 | 210 | Elixir | 9 | Realtime dashboard with metrics, request logging, plus storage, OS and VM insights | 2026-11-25T07:22:20Z |
 | 40 | [libcluster](https://github.com/bitwalker/libcluster) | 2163 | 201 | Elixir | 4 | Automatic cluster formation/healing for Elixir applications | 2026-12-01T11:14:13Z |
 | 41 | [floki](https://github.com/philss/floki) | 2153 | 178 | Elixir | 17 | Floki is a simple HTML parser that enables search for nodes using CSS selectors. | 2026-12-30T19:40:33Z |
 | 42 | [surface](https://github.com/surface-ui/surface) | 2135 | 145 | Elixir | 34 | A server-side rendering component library for Phoenix | 2026-03-25T17:07:50Z |
 | 43 | [tesla](https://github.com/elixir-tesla/tesla) | 2084 | 373 | Elixir | 2 | The flexible HTTP client library for Elixir, with support for middleware and multiple adapters. | 2026-12-30T19:05:55Z |
-| 44 | [expert](https://github.com/expert-lsp/expert) | 2078 | 130 | Elixir | 25 | Official Elixir Language Server Protocol implementation | 2027-01-01T00:29:45Z |
+| 44 | [expert](https://github.com/expert-lsp/expert) | 2078 | 130 | Elixir | 26 | Official Elixir Language Server Protocol implementation | 2027-01-01T00:29:45Z |
 | 45 | [ex_machina](https://github.com/beam-community/ex_machina) | 2066 | 142 | Elixir | 0 | Create test data for Elixir applications | 2027-01-01T00:20:12Z |
 | 46 | [scenic](https://github.com/ScenicFramework/scenic) | 2061 | 140 | Elixir | 23 | Core Scenic library | 2026-11-20T02:53:12Z |
 | 47 | [commanded](https://github.com/commanded/commanded) | 2038 | 260 | Elixir | 12 | Use Commanded to build Elixir CQRS/ES applications | 2026-11-24T03:28:56Z |
-| 48 | [poison](https://github.com/devinus/poison) | 2028 | 216 | Elixir | 27 | An incredibly fast, pure Elixir JSON library | 2024-08-12T12:23:55Z |
+| 48 | [poison](https://github.com/devinus/poison) | 2028 | 215 | Elixir | 27 | An incredibly fast, pure Elixir JSON library | 2024-08-12T12:23:55Z |
 | 49 | [bamboo](https://github.com/beam-community/bamboo) | 1960 | 341 | Elixir | 0 | Testable, composable, and adapter based Elixir email library for devs that love piping. | 2026-12-29T14:20:12Z |
-| 50 | [jido](https://github.com/agentjido/jido) | 1958 | 124 | Elixir | 1 | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. | 2026-12-31T23:44:37Z |
+| 50 | [jido](https://github.com/agentjido/jido) | 1958 | 124 | Elixir | 1 | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. | 2027-01-01T17:40:28Z |
 | 51 | [bandit](https://github.com/mtrudel/bandit) | 1943 | 140 | Elixir | 5 | Bandit is a pure Elixir HTTP server for Plug & WebSock applications | 2026-12-28T19:52:08Z |
 | 52 | [manifold](https://github.com/discord/manifold) | 1868 | 78 | Elixir | 1 | Fast batch message passing between nodes for Erlang/Elixir. | 2026-07-07T13:21:48Z |
 | 53 | [desktop](https://github.com/elixir-desktop/desktop) | 1820 | 66 | Elixir | 3 | Building Local-First apps for Windows, MacOS, Linux, iOS and Android using Phoenix LiveView & Elixir! | 2026-12-24T11:30:18Z |
@@ -62,47 +62,47 @@
 | 55 | [timex](https://github.com/bitwalker/timex) | 1802 | 410 | Elixir | 33 | A complete date/time library for Elixir projects. | 2026-11-30T21:46:24Z |
 | 56 | [sobelow](https://github.com/nccgroup/sobelow) | 1799 | 130 | Elixir | 33 | Security-focused static analysis for the Phoenix Framework | 2024-08-20T20:05:42Z |
 | 57 | [dialyxir](https://github.com/jeremyjh/dialyxir) | 1798 | 166 | Elixir | 70 | Mix tasks to simplify use of Dialyzer in Elixir projects. | 2026-12-15T19:00:07Z |
-| 58 | [elixir-ls](https://github.com/elixir-lsp/elixir-ls) | 1792 | 234 | Elixir | 43 | A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol" | 2026-12-12T09:17:29Z |
+| 58 | [elixir-ls](https://github.com/elixir-lsp/elixir-ls) | 1793 | 234 | Elixir | 43 | A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol" | 2026-12-12T09:17:29Z |
 | 59 | [cachex](https://github.com/whitfin/cachex) | 1748 | 124 | Elixir | 5 | A powerful caching library for Elixir with support for transactions, fallbacks and expirations | 2026-02-10T20:57:03Z |
 | 60 | [ueberauth](https://github.com/ueberauth/ueberauth) | 1712 | 122 | Elixir | 9 | An Elixir Authentication System for Plug-based Web Applications | 2026-12-29T19:50:20Z |
-| 61 | [learn-elixir](https://github.com/dwyl/learn-elixir) | 1700 | 111 | Elixir | 131 | :droplet: Learn the Elixir programming language to build functional, fast, scalable and maintainable web applications! | 2026-06-27T16:28:04Z |
-| 62 | [overalls](https://github.com/ghuntley/overalls) | 1699 | 232 | Elixir | 0 | [experimental] An AI-first developer platform that you own.  | 2026-12-21T05:19:58Z |
-| 63 | [axon](https://github.com/elixir-nx/axon) | 1696 | 137 | Elixir | 5 | Nx-powered Neural Networks | 2026-12-31T22:14:30Z |
+| 61 | [overalls](https://github.com/ghuntley/overalls) | 1703 | 232 | Elixir | 0 | [experimental] An AI-first developer platform that you own.  | 2026-12-21T05:19:58Z |
+| 62 | [learn-elixir](https://github.com/dwyl/learn-elixir) | 1700 | 111 | Elixir | 131 | :droplet: Learn the Elixir programming language to build functional, fast, scalable and maintainable web applications! | 2026-06-27T16:28:04Z |
+| 63 | [axon](https://github.com/elixir-nx/axon) | 1695 | 136 | Elixir | 5 | Nx-powered Neural Networks | 2026-12-31T22:14:30Z |
 | 64 | [jason](https://github.com/michalmuskala/jason) | 1682 | 179 | Elixir | 14 | A blazing fast JSON parser and generator in pure Elixir. | 2026-05-05T14:34:16Z |
-| 65 | [bumblebee](https://github.com/elixir-nx/bumblebee) | 1681 | 158 | Elixir | 25 | Pre-trained Neural Network models in Axon (+ 🤗 Models integration) | 2026-12-30T14:55:53Z |
-| 66 | [semaphore](https://github.com/semaphoreio/semaphore) | 1674 | 114 | Elixir | 114 | All-in-one delivery platform for AI-driven development. | 2026-12-31T16:00:29Z |
-| 67 | [pow](https://github.com/pow-auth/pow) | 1672 | 161 | Elixir | 59 | Robust, modular, and extendable user authentication system | 2025-01-28T22:25:29Z |
+| 65 | [bumblebee](https://github.com/elixir-nx/bumblebee) | 1680 | 157 | Elixir | 25 | Pre-trained Neural Network models in Axon (+ 🤗 Models integration) | 2026-12-30T14:55:53Z |
+| 66 | [semaphore](https://github.com/semaphoreio/semaphore) | 1676 | 115 | Elixir | 114 | All-in-one delivery platform for AI-driven development. | 2026-12-31T16:00:29Z |
+| 67 | [pow](https://github.com/pow-auth/pow) | 1673 | 161 | Elixir | 59 | Robust, modular, and extendable user authentication system | 2025-01-28T22:25:29Z |
 | 68 | [live_svelte](https://github.com/woutdp/live_svelte) | 1660 | 77 | Elixir | 14 | Svelte inside Phoenix LiveView with seamless end-to-end reactivity | 2026-10-02T22:44:33Z |
 | 69 | [sorted_set_nif](https://github.com/discord/sorted_set_nif) | 1655 | 99 | Elixir | 7 | Elixir SortedSet backed by a Rust-based NIF | 2026-05-13T23:58:11Z |
 | 70 | [flow](https://github.com/dashbitco/flow) | 1629 | 89 | Elixir | 0 | Computational parallel flows on top of GenStage | 2026-11-27T11:54:17Z |
-| 71 | [hologram](https://github.com/bartblast/hologram) | 1620 | 122 | Elixir | 381 | Full-stack Elixir web framework that runs your Elixir code in the browser | 2027-01-01T04:03:00Z |
-| 72 | [ex_doc](https://github.com/elixir-lang/ex_doc) | 1617 | 378 | Elixir | 4 | ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects | 2026-12-28T10:40:50Z |
+| 71 | [hologram](https://github.com/bartblast/hologram) | 1621 | 122 | Elixir | 397 | Full-stack Elixir web framework that runs your Elixir code in the browser | 2027-01-02T03:09:21Z |
+| 72 | [ex_doc](https://github.com/elixir-lang/ex_doc) | 1618 | 377 | Elixir | 4 | ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects | 2026-12-28T10:40:50Z |
 | 73 | [gen_stage](https://github.com/elixir-lang/gen_stage) | 1596 | 204 | Elixir | 0 | Producer and consumer actors with back-pressure for Elixir | 2026-12-31T12:31:39Z |
 | 74 | [elixirscript](https://github.com/elixirscript/elixirscript) | 1567 | 68 | Elixir | 19 | Converts Elixir to JavaScript | 2019-08-20T14:46:14Z |
 | 75 | [algora](https://github.com/algora-io/algora) | 1566 | 165 | Elixir | 34 | Hire the top 1% OSS engineers | 2026-07-18T12:35:48Z |
-| 76 | [lanyard](https://github.com/Phineas/lanyard) | 1539 | 200 | Elixir | 2 | 🏷️   Expose your Discord presence and activities to a RESTful API and WebSocket in less than 10 seconds | 2026-12-01T12:12:38Z |
+| 76 | [lanyard](https://github.com/Phineas/lanyard) | 1541 | 200 | Elixir | 2 | 🏷️   Expose your Discord presence and activities to a RESTful API and WebSocket in less than 10 seconds | 2026-12-01T12:12:38Z |
 | 77 | [grpc](https://github.com/elixir-grpc/grpc) | 1531 | 276 | Elixir | 0 | An Elixir implementation of gRPC | 2027-01-01T01:14:51Z |
 | 78 | [exq](https://github.com/akira/exq) | 1531 | 181 | Elixir | 24 | Job processing library for Elixir  - compatible with Resque / Sidekiq | 2026-10-08T04:13:05Z |
-| 79 | [swoosh](https://github.com/swoosh/swoosh) | 1530 | 283 | Elixir | 6 | Compose, deliver and test your emails easily in Elixir | 2026-12-31T12:27:27Z |
+| 79 | [swoosh](https://github.com/swoosh/swoosh) | 1530 | 282 | Elixir | 6 | Compose, deliver and test your emails easily in Elixir | 2027-01-01T06:04:38Z |
 | 80 | [bors-ng](https://github.com/bors-ng/bors-ng) | 1528 | 187 | Elixir | 168 | 👁 A merge bot for GitHub Pull Requests | 2024-04-04T12:24:44Z |
 | 81 | [membrane_core](https://github.com/membraneframework/membrane_core) | 1526 | 51 | Elixir | 89 | The core of Membrane Framework, multimedia processing framework written in Elixir | 2027-01-01T00:23:47Z |
 | 82 | [benchee](https://github.com/bencheeorg/benchee) | 1524 | 72 | Elixir | 22 | Easy and extensible benchmarking in Elixir providing you with lots of statistics! | 2026-11-19T12:48:39Z |
 | 83 | [Elixir-Code-Smells](https://github.com/lucasvegi/Elixir-Code-Smells) | 1511 | 56 | Elixir | 1 | Catalog of Elixir-specific code smells | 2024-09-12T20:04:42Z |
-| 84 | [horde](https://github.com/elixir-horde/horde) | 1510 | 126 | Elixir | 0 | Horde is a distributed Supervisor and Registry backed by CRDT | 2026-12-28T04:33:35Z |
+| 84 | [horde](https://github.com/elixir-horde/horde) | 1510 | 126 | Elixir | 3 | Horde is a distributed Supervisor and Registry backed by CRDT | 2026-12-28T04:33:35Z |
 | 85 | [mint](https://github.com/elixir-mint/mint) | 1421 | 137 | Elixir | 1 | Functional HTTP client for Elixir with support for HTTP/1 and HTTP/2 🌱 | 2026-12-28T14:12:11Z |
 | 86 | [kaffy](https://github.com/aesmail/kaffy) | 1417 | 169 | Elixir | 62 | Powerfully simple admin package for phoenix applications | 2025-10-02T08:44:27Z |
 | 87 | [nebulex](https://github.com/elixir-nebulex/nebulex) | 1406 | 80 | Elixir | 2 | In-memory and distributed caching toolkit for Elixir. | 2026-11-08T15:17:11Z |
 | 88 | [mox](https://github.com/dashbitco/mox) | 1405 | 83 | Elixir | 2 | Mocks and explicit contracts in Elixir | 2026-12-03T15:41:52Z |
-| 89 | [midarr-server](https://github.com/midarrlabs/midarr-server) | 1401 | 39 | Elixir | 1 | 🔥Midarr, the minimal lightweight media server. | 2026-03-03T23:39:40Z |
+| 89 | [midarr-server](https://github.com/midarrlabs/midarr-server) | 1400 | 39 | Elixir | 1 | 🔥Midarr, the minimal lightweight media server. | 2026-03-03T23:39:40Z |
 | 90 | [hound](https://github.com/HashNuke/hound) | 1367 | 140 | Elixir | 73 | Elixir library for writing integration tests and browser automation | 2024-07-09T07:43:58Z |
 | 91 | [finch](https://github.com/sneako/finch) | 1366 | 155 | Elixir | 16 | Elixir HTTP client, focused on performance | 2026-12-02T12:43:58Z |
 | 92 | [live_beats](https://github.com/fly-apps/live_beats) | 1360 | 183 | Elixir | 7 | None | 2024-06-20T21:32:01Z |
-| 93 | [ex_aws](https://github.com/ex-aws/ex_aws) | 1343 | 585 | Elixir | 70 | A flexible, easy to use set of clients AWS APIs for Elixir | 2026-12-21T22:29:17Z |
+| 93 | [ex_aws](https://github.com/ex-aws/ex_aws) | 1343 | 585 | Elixir | 70 | A flexible, easy to use set of clients AWS APIs for Elixir | 2027-01-01T15:09:04Z |
 | 94 | [uneebee](https://github.com/zoonk/uneebee) | 1337 | 91 | Elixir | 0 | Platform for creating interactive courses. | 2025-01-30T17:03:33Z |
 | 95 | [req](https://github.com/wojtekmach/req) | 1334 | 182 | Elixir | 35 | Req is a batteries-included HTTP client for Elixir. | 2026-11-30T12:53:12Z |
 | 96 | [comeonin](https://github.com/riverrun/comeonin) | 1317 | 63 | Elixir | 2 | Password hashing specification for the Elixir programming language | 2025-02-03T22:34:40Z |
 | 97 | [maru](https://github.com/elixir-maru/maru) | 1311 | 86 | Elixir | 15 | Elixir RESTful Framework  | 2019-09-13T14:08:13Z |
 | 98 | [explorer](https://github.com/elixir-explorer/explorer) | 1299 | 161 | Elixir | 43 | Series (one-dimensional) and dataframes (two-dimensional) for fast and elegant data exploration in Elixir | 2026-12-14T22:00:19Z |
 | 99 | [fast-elixir](https://github.com/devonestes/fast-elixir) | 1289 | 43 | Elixir | 3 | :dash: Writing Fast Elixir :heart_eyes: -- Collect Common Elixir idioms. | 2023-11-08T17:04:23Z |
-| 100 | [policr-mini](https://github.com/Hentioe/policr-mini) | 1271 | 115 | Elixir | 9 | 专注于验证的 Telegram 机器人 | 2026-04-17T01:22:42Z |
+| 100 | [policr-mini](https://github.com/Hentioe/policr-mini) | 1272 | 115 | Elixir | 9 | 专注于验证的 Telegram 机器人 | 2026-04-17T01:22:42Z |
 
